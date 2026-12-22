@@ -1,0 +1,85 @@
+import React from 'react';
+import { ArrowRight, Globe2, Landmark, MapPin, ScrollText, ListChecks, BarChart3 } from 'lucide-react';
+import { Brand } from '../components/Brand';
+import { SUBJECTS, countForSubject } from '../lib/practice';
+import type { SubjectId } from '../types';
+
+const ICONS: Record<SubjectId, React.ComponentType<{ className?: string }>> = {
+  geography: Globe2,
+  history: ScrollText,
+  'political-science': Landmark,
+};
+
+export const Home: React.FC<{ onPick: (s: SubjectId) => void }> = ({ onPick }) => {
+  const order: SubjectId[] = ['geography', 'history', 'political-science'];
+  return (
+    <main className="mx-auto max-w-6xl px-4 sm:px-6 pb-16">
+      <section className="py-10 sm:py-16 flex flex-col items-center text-center gap-5">
+        <div className="reveal" style={{ animationDelay: '0ms' }}>
+          <Brand size="lg" />
+        </div>
+        <h1 className="t-h1 max-w-3xl reveal" style={{ animationDelay: '80ms' }}>
+          Practise Class 10 SST maps. <span className="text-primary">No login, no history.</span>
+        </h1>
+        <p className="t-body1 text-on-surface-muted max-w-xl reveal" style={{ animationDelay: '160ms' }}>
+          Pick a subject and chapter, mark places on the India map, and see your score. When you
+          close the page, everything is gone.
+        </p>
+      </section>
+
+      <section aria-label="Subjects" className="grid grid-cols-1 md:grid-cols-3 gap-5">
+        {order.map((id, i) => {
+          const s = SUBJECTS[id];
+          const Icon = ICONS[id];
+          return (
+            <button
+              key={id}
+              type="button"
+              onClick={() => onPick(id)}
+              className="card-interactive reveal flex flex-col gap-4 group"
+              style={{ animationDelay: `${220 + i * 90}ms` }}
+            >
+              <span className="w-12 h-12 rounded-xl bg-primary-subtle text-on-primary-subtle flex items-center justify-center">
+                <Icon className="w-6 h-6" />
+              </span>
+              <span className="flex flex-col gap-1">
+                <span className="t-h3">{s.name}</span>
+                <span className="chip chip-accent self-start">{s.badge}</span>
+              </span>
+              <span className="t-body2 text-on-surface-muted flex-1">{s.description}</span>
+              <span className="flex items-center justify-between">
+                <span className="t-mono text-on-surface-muted">
+                  {countForSubject(id)} {s.mode === 'map' ? 'map items' : 'questions'}
+                </span>
+                <span className="inline-flex items-center gap-1 t-btn text-primary">
+                  Start <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
+                </span>
+              </span>
+            </button>
+          );
+        })}
+      </section>
+
+      <section aria-label="How it works" className="mt-14 grid grid-cols-1 sm:grid-cols-3 gap-5">
+        {[
+          { icon: ListChecks, title: '1. Choose', body: 'Subject, chapter, how many questions.' },
+          { icon: MapPin, title: '2. Practise', body: 'Tap the map to mark a place, or name the marked one.' },
+          { icon: BarChart3, title: '3. Review', body: 'See your score and where each answer really is.' },
+        ].map((step, i) => (
+          <div key={step.title} className="card reveal flex gap-3" style={{ animationDelay: `${520 + i * 90}ms` }}>
+            <step.icon className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+            <div>
+              <h2 className="t-h4">{step.title}</h2>
+              <p className="t-body2 text-on-surface-muted">{step.body}</p>
+            </div>
+          </div>
+        ))}
+      </section>
+
+      <p className="t-body2 text-on-surface-muted text-center mt-12">
+        Map items follow the CBSE Class 10 prescribed list. Locations are approximate on this
+        outline map; check your school’s latest list too.
+      </p>
+    </main>
+  );
+};

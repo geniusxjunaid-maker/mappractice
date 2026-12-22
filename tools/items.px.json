@@ -1,0 +1,1830 @@
+{
+ "anchors": [
+  [
+   "Kanyakumari",
+   8.08,
+   77.55,
+   322,
+   1085
+  ],
+  [
+   "PointCalimere",
+   10.3,
+   79.85,
+   401,
+   1010
+  ],
+  [
+   "Kochi",
+   9.97,
+   76.27,
+   282,
+   1026
+  ],
+  [
+   "Mangalore",
+   12.87,
+   74.84,
+   240,
+   935
+  ],
+  [
+   "Chennai",
+   13.08,
+   80.27,
+   412,
+   915
+  ],
+  [
+   "Vizag",
+   17.69,
+   83.3,
+   493,
+   758
+  ],
+  [
+   "Chilika",
+   19.7,
+   85.3,
+   563,
+   690
+  ],
+  [
+   "Paradip",
+   20.3,
+   86.65,
+   566,
+   660
+  ],
+  [
+   "Haldia",
+   22.03,
+   88.1,
+   628,
+   596
+  ],
+  [
+   "Mumbai",
+   18.95,
+   72.83,
+   182,
+   700
+  ],
+  [
+   "Veraval",
+   20.9,
+   70.4,
+   125,
+   648
+  ],
+  [
+   "Koteshwar",
+   23.7,
+   68.5,
+   50,
+   545
+  ],
+  [
+   "Amritsar",
+   31.63,
+   74.87,
+   252,
+   297
+  ],
+  [
+   "Delhi",
+   28.61,
+   77.21,
+   322,
+   395
+  ],
+  [
+   "Dibrugarh",
+   27.48,
+   94.9,
+   792,
+   418
+  ]
+ ],
+ "chapters": [
+  {
+   "id": "water-resources",
+   "subject": "geography",
+   "title": "Water Resources: Dams",
+   "desc": "Salal, Bhakra Nangal, Tehri, Rana Pratap Sagar, Sardar Sarovar, Hirakud, Nagarjuna Sagar, Tungabhadra.",
+   "cat": "Dam"
+  },
+  {
+   "id": "agriculture",
+   "subject": "geography",
+   "title": "Agriculture: Crops & Producer States",
+   "desc": "Major rice and wheat areas; largest producers of sugarcane, tea, coffee, rubber, cotton and jute.",
+   "cat": "Crop"
+  },
+  {
+   "id": "minerals-energy",
+   "subject": "geography",
+   "title": "Minerals & Energy Resources",
+   "desc": "Iron ore mines, coal mines, oil fields, thermal and nuclear power plants.",
+   "cat": "Mineral"
+  },
+  {
+   "id": "manufacturing",
+   "subject": "geography",
+   "title": "Manufacturing Industries",
+   "desc": "Cotton textile centres, iron and steel plants, software technology parks.",
+   "cat": "Industry"
+  },
+  {
+   "id": "lifelines",
+   "subject": "geography",
+   "title": "Lifelines of National Economy",
+   "desc": "Major sea ports and international airports.",
+   "cat": "Transport"
+  },
+  {
+   "id": "nationalism",
+   "subject": "history",
+   "title": "Nationalism in India",
+   "desc": "INC sessions (Calcutta, Nagpur, Madras) and Gandhian movement centres.",
+   "cat": "History"
+  }
+ ],
+ "items": [
+  {
+   "id": "dam-salal",
+   "ch": "water-resources",
+   "name": "Salal Dam",
+   "alias": [
+    "salal"
+   ],
+   "kind": "Dam",
+   "lat": 33.15,
+   "lon": 74.8,
+   "hint": "Jammu & Kashmir (Chenab River)",
+   "fact": "Salal Dam is on the Chenab River in Reasi district, Jammu & Kashmir.",
+   "px": [
+    249,
+    247
+   ]
+  },
+  {
+   "id": "dam-bhakra",
+   "ch": "water-resources",
+   "name": "Bhakra Nangal Dam",
+   "alias": [
+    "bhakra",
+    "bhakra nangal",
+    "nangal"
+   ],
+   "kind": "Dam",
+   "lat": 31.41,
+   "lon": 76.43,
+   "hint": "Himachal Pradesh\u2013Punjab border (Satluj River)",
+   "fact": "Bhakra Nangal is on the Satluj River at the Himachal Pradesh\u2013Punjab border.",
+   "px": [
+    299,
+    305
+   ]
+  },
+  {
+   "id": "dam-tehri",
+   "ch": "water-resources",
+   "name": "Tehri Dam",
+   "alias": [
+    "tehri"
+   ],
+   "kind": "Dam",
+   "lat": 30.38,
+   "lon": 78.48,
+   "hint": "Uttarakhand (Bhagirathi River)",
+   "fact": "Tehri Dam is on the Bhagirathi River in Uttarakhand.",
+   "px": [
+    360,
+    338
+   ]
+  },
+  {
+   "id": "dam-rps",
+   "ch": "water-resources",
+   "name": "Rana Pratap Sagar Dam",
+   "alias": [
+    "rana pratap sagar",
+    "rana pratap",
+    "rps"
+   ],
+   "kind": "Dam",
+   "lat": 24.91,
+   "lon": 75.58,
+   "hint": "Rajasthan (Chambal River)",
+   "fact": "Rana Pratap Sagar is on the Chambal River in Rajasthan.",
+   "px": [
+    273,
+    511
+   ]
+  },
+  {
+   "id": "dam-sardar",
+   "ch": "water-resources",
+   "name": "Sardar Sarovar Dam",
+   "alias": [
+    "sardar sarovar",
+    "sardar"
+   ],
+   "kind": "Dam",
+   "lat": 21.83,
+   "lon": 73.75,
+   "hint": "Gujarat (Narmada River)",
+   "fact": "Sardar Sarovar is on the Narmada River in Gujarat.",
+   "px": [
+    217,
+    608
+   ]
+  },
+  {
+   "id": "dam-hirakud",
+   "ch": "water-resources",
+   "name": "Hirakud Dam",
+   "alias": [
+    "hirakud"
+   ],
+   "kind": "Dam",
+   "lat": 21.52,
+   "lon": 83.87,
+   "hint": "Odisha (Mahanadi River)",
+   "fact": "Hirakud Dam is on the Mahanadi River near Sambalpur, Odisha.",
+   "px": [
+    521,
+    627
+   ]
+  },
+  {
+   "id": "dam-nagarjuna",
+   "ch": "water-resources",
+   "name": "Nagarjuna Sagar Dam",
+   "alias": [
+    "nagarjuna sagar",
+    "nagarjuna"
+   ],
+   "kind": "Dam",
+   "lat": 16.57,
+   "lon": 79.31,
+   "hint": "Telangana\u2013Andhra Pradesh border (Krishna River)",
+   "fact": "Nagarjuna Sagar is on the Krishna River on the Telangana\u2013Andhra Pradesh border.",
+   "px": [
+    380,
+    796
+   ]
+  },
+  {
+   "id": "dam-tungabhadra",
+   "ch": "water-resources",
+   "name": "Tungabhadra Dam",
+   "alias": [
+    "tungabhadra"
+   ],
+   "kind": "Dam",
+   "lat": 15.27,
+   "lon": 76.34,
+   "hint": "Karnataka (Tungabhadra River)",
+   "fact": "Tungabhadra Dam is near Hosapete in Karnataka on the Tungabhadra River.",
+   "px": [
+    288,
+    843
+   ]
+  },
+  {
+   "id": "crop-rice",
+   "ch": "agriculture",
+   "name": "Rice: major growing areas",
+   "alias": [
+    "rice"
+   ],
+   "kind": "Crop",
+   "targets": [
+    [
+     "West Bengal",
+     23.2,
+     87.8,
+     38
+    ],
+    [
+     "Odisha",
+     20.6,
+     84.6,
+     40
+    ],
+    [
+     "Andhra Pradesh coast",
+     16.3,
+     80.6,
+     34
+    ],
+    [
+     "Punjab",
+     30.9,
+     75.5,
+     26
+    ],
+    [
+     "Uttar Pradesh",
+     26.8,
+     81.0,
+     50
+    ],
+    [
+     "Assam",
+     26.3,
+     92.6,
+     34
+    ]
+   ],
+   "hint": "Plains and deltas with high rainfall or irrigation",
+   "fact": "Rice grows in the Ganga plains, the eastern and southern coastal plains and deltas, Assam and irrigated Punjab.",
+   "px": [
+    [
+     "West Bengal",
+     622,
+     559,
+     38
+    ],
+    [
+     "Odisha",
+     540,
+     658,
+     40
+    ],
+    [
+     "Andhra Pradesh coast",
+     418,
+     805,
+     34
+    ],
+    [
+     "Punjab",
+     271,
+     321,
+     26
+    ],
+    [
+     "Uttar Pradesh",
+     437,
+     452,
+     50
+    ],
+    [
+     "Assam",
+     739,
+     456,
+     34
+    ]
+   ]
+  },
+  {
+   "id": "crop-wheat",
+   "ch": "agriculture",
+   "name": "Wheat: major growing areas",
+   "alias": [
+    "wheat"
+   ],
+   "kind": "Crop",
+   "targets": [
+    [
+     "Punjab",
+     30.9,
+     75.5,
+     26
+    ],
+    [
+     "Haryana",
+     29.1,
+     76.2,
+     24
+    ],
+    [
+     "Uttar Pradesh",
+     26.8,
+     80.5,
+     50
+    ],
+    [
+     "Madhya Pradesh",
+     23.5,
+     78.0,
+     45
+    ],
+    [
+     "Rajasthan",
+     26.5,
+     74.0,
+     40
+    ]
+   ],
+   "hint": "Ganga\u2013Satluj plains and the Deccan black soil belt in the north-west and centre",
+   "fact": "Wheat is a rabi crop grown mainly in the Ganga\u2013Satluj plains (Punjab, Haryana, Uttar Pradesh) and parts of Madhya Pradesh and Rajasthan.",
+   "px": [
+    [
+     "Punjab",
+     271,
+     321,
+     26
+    ],
+    [
+     "Haryana",
+     292,
+     379,
+     24
+    ],
+    [
+     "Uttar Pradesh",
+     422,
+     452,
+     50
+    ],
+    [
+     "Madhya Pradesh",
+     347,
+     558,
+     45
+    ],
+    [
+     "Rajasthan",
+     224,
+     459,
+     40
+    ]
+   ]
+  },
+  {
+   "id": "crop-sugarcane",
+   "ch": "agriculture",
+   "name": "Sugarcane: largest producer",
+   "alias": [
+    "uttar pradesh",
+    "up"
+   ],
+   "kind": "Crop",
+   "targets": [
+    [
+     "Uttar Pradesh",
+     26.8,
+     80.5,
+     50
+    ]
+   ],
+   "hint": "North India",
+   "fact": "Uttar Pradesh is the largest sugarcane producing state of India.",
+   "px": [
+    [
+     "Uttar Pradesh",
+     422,
+     452,
+     50
+    ]
+   ]
+  },
+  {
+   "id": "crop-tea",
+   "ch": "agriculture",
+   "name": "Tea: largest producer",
+   "alias": [
+    "assam"
+   ],
+   "kind": "Crop",
+   "targets": [
+    [
+     "Assam",
+     26.4,
+     93.0,
+     36
+    ]
+   ],
+   "hint": "North-east India (Brahmaputra valley)",
+   "fact": "Assam is the largest tea producing state; tea needs warm, humid climate and well-drained hill slopes.",
+   "px": [
+    [
+     "Assam",
+     748,
+     452,
+     36
+    ]
+   ]
+  },
+  {
+   "id": "crop-coffee",
+   "ch": "agriculture",
+   "name": "Coffee: largest producer",
+   "alias": [
+    "karnataka"
+   ],
+   "kind": "Crop",
+   "targets": [
+    [
+     "Karnataka",
+     14.8,
+     75.9,
+     50
+    ]
+   ],
+   "hint": "Southern plateau (Western Ghats hills)",
+   "fact": "Karnataka (Kodagu, Chikmagalur) is the largest coffee producing state; the Arabica variety is grown on the Baba Budan hills.",
+   "px": [
+    [
+     "Karnataka",
+     274,
+     861,
+     50
+    ]
+   ]
+  },
+  {
+   "id": "crop-rubber",
+   "ch": "agriculture",
+   "name": "Rubber: largest producer",
+   "alias": [
+    "kerala"
+   ],
+   "kind": "Crop",
+   "targets": [
+    [
+     "Kerala",
+     10.4,
+     76.5,
+     30
+    ]
+   ],
+   "hint": "South-west coast",
+   "fact": "Kerala is the largest producer of natural rubber.",
+   "px": [
+    [
+     "Kerala",
+     290,
+     1012,
+     30
+    ]
+   ]
+  },
+  {
+   "id": "crop-cotton",
+   "ch": "agriculture",
+   "name": "Cotton: largest producer",
+   "alias": [
+    "gujarat"
+   ],
+   "kind": "Crop",
+   "targets": [
+    [
+     "Gujarat",
+     22.7,
+     71.8,
+     42
+    ],
+    [
+     "Maharashtra",
+     20.0,
+     76.0,
+     40
+    ]
+   ],
+   "hint": "Black soil (regur) region of west India",
+   "fact": "Gujarat is the largest cotton producer; Maharashtra has the largest cotton area. Cotton grows best in black soil.",
+   "px": [
+    [
+     "Gujarat",
+     161,
+     582,
+     42
+    ],
+    [
+     "Maharashtra",
+     281,
+     670,
+     40
+    ]
+   ]
+  },
+  {
+   "id": "crop-jute",
+   "ch": "agriculture",
+   "name": "Jute: largest producer",
+   "alias": [
+    "west bengal",
+    "bengal"
+   ],
+   "kind": "Crop",
+   "targets": [
+    [
+     "West Bengal",
+     23.5,
+     87.9,
+     38
+    ]
+   ],
+   "hint": "Ganga\u2013Brahmaputra delta region",
+   "fact": "West Bengal is the largest producer of jute, the 'golden fibre'.",
+   "px": [
+    [
+     "West Bengal",
+     626,
+     549,
+     38
+    ]
+   ]
+  },
+  {
+   "id": "min-mayurbhanj",
+   "ch": "minerals-energy",
+   "name": "Mayurbhanj",
+   "alias": [
+    "mayurbhanj"
+   ],
+   "kind": "Iron ore mine",
+   "lat": 21.95,
+   "lon": 86.6,
+   "hint": "Odisha",
+   "fact": "Mayurbhanj\u2013Keonjhar belt in Odisha is a major iron ore mining region.",
+   "px": [
+    584,
+    604
+   ]
+  },
+  {
+   "id": "min-durg",
+   "ch": "minerals-energy",
+   "name": "Durg (Dalli-Rajhara)",
+   "alias": [
+    "durg",
+    "dalli rajhara",
+    "rajhara"
+   ],
+   "kind": "Iron ore mine",
+   "lat": 20.55,
+   "lon": 81.07,
+   "hint": "Chhattisgarh",
+   "fact": "Durg (Dalli-Rajhara) in Chhattisgarh supplies iron ore to the Bhilai Steel Plant.",
+   "px": [
+    439,
+    660
+   ]
+  },
+  {
+   "id": "min-bailadila",
+   "ch": "minerals-energy",
+   "name": "Bailadila",
+   "alias": [
+    "bailadila",
+    "bacheli"
+   ],
+   "kind": "Iron ore mine",
+   "lat": 18.67,
+   "lon": 81.23,
+   "hint": "Southern Chhattisgarh (Bastar)",
+   "fact": "Bailadila range in Bastar, Chhattisgarh, has high-grade hematite ore exported via Visakhapatnam.",
+   "px": [
+    439,
+    725
+   ]
+  },
+  {
+   "id": "min-bellary",
+   "ch": "minerals-energy",
+   "name": "Bellary",
+   "alias": [
+    "bellary",
+    "ballari"
+   ],
+   "kind": "Iron ore mine",
+   "lat": 15.14,
+   "lon": 76.92,
+   "hint": "Karnataka",
+   "fact": "Bellary\u2013Hospet region in Karnataka is a major iron ore belt.",
+   "px": [
+    306,
+    848
+   ]
+  },
+  {
+   "id": "min-kudremukh",
+   "ch": "minerals-energy",
+   "name": "Kudremukh",
+   "alias": [
+    "kudremukh"
+   ],
+   "kind": "Iron ore mine",
+   "lat": 13.2,
+   "lon": 75.25,
+   "hint": "Western Ghats, Karnataka",
+   "fact": "Kudremukh in the Western Ghats of Karnataka has magnetite ore.",
+   "px": [
+    253,
+    922
+   ]
+  },
+  {
+   "id": "min-raniganj",
+   "ch": "minerals-energy",
+   "name": "Raniganj",
+   "alias": [
+    "raniganj"
+   ],
+   "kind": "Coal mine",
+   "lat": 23.62,
+   "lon": 87.13,
+   "hint": "West Bengal",
+   "fact": "Raniganj in West Bengal is the oldest coalfield of India.",
+   "px": [
+    606,
+    546
+   ]
+  },
+  {
+   "id": "min-bokaro",
+   "ch": "minerals-energy",
+   "name": "Bokaro",
+   "alias": [
+    "bokaro"
+   ],
+   "kind": "Coal mine",
+   "lat": 23.78,
+   "lon": 85.87,
+   "hint": "Jharkhand",
+   "fact": "Bokaro coalfield in Jharkhand is in the Damodar valley.",
+   "px": [
+    573,
+    545
+   ]
+  },
+  {
+   "id": "min-talcher",
+   "ch": "minerals-energy",
+   "name": "Talcher",
+   "alias": [
+    "talcher"
+   ],
+   "kind": "Coal mine",
+   "lat": 20.95,
+   "lon": 85.22,
+   "hint": "Odisha",
+   "fact": "Talcher coalfield is in Odisha (Mahanadi valley).",
+   "px": [
+    552,
+    644
+   ]
+  },
+  {
+   "id": "min-neyveli",
+   "ch": "minerals-energy",
+   "name": "Neyveli",
+   "alias": [
+    "neyveli"
+   ],
+   "kind": "Coal mine",
+   "lat": 11.6,
+   "lon": 79.48,
+   "hint": "Tamil Nadu",
+   "fact": "Neyveli in Tamil Nadu is the main lignite (brown coal) field.",
+   "px": [
+    389,
+    967
+   ]
+  },
+  {
+   "id": "min-digboi",
+   "ch": "minerals-energy",
+   "name": "Digboi",
+   "alias": [
+    "digboi"
+   ],
+   "kind": "Oil field",
+   "lat": 27.39,
+   "lon": 95.62,
+   "hint": "Upper Assam",
+   "fact": "Digboi in Assam is one of the oldest oil fields of India.",
+   "px": [
+    810,
+    421
+   ]
+  },
+  {
+   "id": "min-naharkatia",
+   "ch": "minerals-energy",
+   "name": "Naharkatia",
+   "alias": [
+    "naharkatia"
+   ],
+   "kind": "Oil field",
+   "lat": 27.28,
+   "lon": 95.35,
+   "hint": "Upper Assam",
+   "fact": "Naharkatia is an oil field in Assam, close to Digboi.",
+   "px": [
+    803,
+    424
+   ]
+  },
+  {
+   "id": "min-mumbaihigh",
+   "ch": "minerals-energy",
+   "name": "Mumbai High",
+   "alias": [
+    "mumbai high",
+    "bombay high"
+   ],
+   "kind": "Oil field",
+   "lat": 19.3,
+   "lon": 71.3,
+   "hint": "Arabian Sea, off the Mumbai coast",
+   "fact": "Mumbai High is an offshore oil field in the Arabian Sea and India's largest oil producer.",
+   "px": [
+    144,
+    696
+   ]
+  },
+  {
+   "id": "min-bassein",
+   "ch": "minerals-energy",
+   "name": "Bassein",
+   "alias": [
+    "bassein",
+    "bassien",
+    "basin"
+   ],
+   "kind": "Oil field",
+   "lat": 19.3,
+   "lon": 72.2,
+   "hint": "Arabian Sea, off Mumbai",
+   "fact": "Bassein is an offshore oil and gas field off the Mumbai coast.",
+   "px": [
+    167,
+    692
+   ]
+  },
+  {
+   "id": "min-kalol",
+   "ch": "minerals-energy",
+   "name": "Kalol",
+   "alias": [
+    "kalol"
+   ],
+   "kind": "Oil field",
+   "lat": 23.25,
+   "lon": 72.5,
+   "hint": "Gujarat",
+   "fact": "Kalol is an oil field in Gujarat.",
+   "px": [
+    181,
+    563
+   ]
+  },
+  {
+   "id": "min-ankleshwar",
+   "ch": "minerals-energy",
+   "name": "Ankleshwar",
+   "alias": [
+    "ankleshwar",
+    "ankaleshwar"
+   ],
+   "kind": "Oil field",
+   "lat": 21.63,
+   "lon": 73.0,
+   "hint": "Gujarat",
+   "fact": "Ankleshwar is an oil field in Gujarat.",
+   "px": [
+    195,
+    615
+   ]
+  },
+  {
+   "id": "min-namrup",
+   "ch": "minerals-energy",
+   "name": "Namrup",
+   "alias": [
+    "namrup"
+   ],
+   "kind": "Thermal power plant",
+   "lat": 27.18,
+   "lon": 95.32,
+   "hint": "Upper Assam",
+   "fact": "Namrup is a thermal power plant in Assam.",
+   "px": [
+    802,
+    427
+   ]
+  },
+  {
+   "id": "min-singrauli",
+   "ch": "minerals-energy",
+   "name": "Singrauli",
+   "alias": [
+    "singrauli"
+   ],
+   "kind": "Thermal power plant",
+   "lat": 24.2,
+   "lon": 82.67,
+   "hint": "Madhya Pradesh\u2013Uttar Pradesh border",
+   "fact": "Singrauli is a thermal power hub on the Madhya Pradesh\u2013Uttar Pradesh border.",
+   "px": [
+    487,
+    537
+   ]
+  },
+  {
+   "id": "min-ramagundam",
+   "ch": "minerals-energy",
+   "name": "Ramagundam",
+   "alias": [
+    "ramagundam"
+   ],
+   "kind": "Thermal power plant",
+   "lat": 18.75,
+   "lon": 79.5,
+   "hint": "Telangana",
+   "fact": "Ramagundam is a thermal power plant in Telangana.",
+   "px": [
+    388,
+    720
+   ]
+  },
+  {
+   "id": "min-narora",
+   "ch": "minerals-energy",
+   "name": "Narora",
+   "alias": [
+    "narora"
+   ],
+   "kind": "Nuclear power plant",
+   "lat": 28.17,
+   "lon": 78.4,
+   "hint": "Uttar Pradesh",
+   "fact": "Narora Atomic Power Station is in Uttar Pradesh.",
+   "px": [
+    358,
+    409
+   ]
+  },
+  {
+   "id": "min-kakrapara",
+   "ch": "minerals-energy",
+   "name": "Kakrapara",
+   "alias": [
+    "kakrapara"
+   ],
+   "kind": "Nuclear power plant",
+   "lat": 21.23,
+   "lon": 73.35,
+   "hint": "Gujarat",
+   "fact": "Kakrapara Atomic Power Station is in Gujarat.",
+   "px": [
+    205,
+    628
+   ]
+  },
+  {
+   "id": "min-tarapur",
+   "ch": "minerals-energy",
+   "name": "Tarapur",
+   "alias": [
+    "tarapur"
+   ],
+   "kind": "Nuclear power plant",
+   "lat": 19.83,
+   "lon": 72.65,
+   "hint": "Maharashtra",
+   "fact": "Tarapur is India's first nuclear power station, in Maharashtra.",
+   "px": [
+    181,
+    673
+   ]
+  },
+  {
+   "id": "min-kalpakkam",
+   "ch": "minerals-energy",
+   "name": "Kalpakkam",
+   "alias": [
+    "kalpakkam"
+   ],
+   "kind": "Nuclear power plant",
+   "lat": 12.55,
+   "lon": 80.17,
+   "hint": "Tamil Nadu coast",
+   "fact": "Kalpakkam Atomic Power Station is on the Tamil Nadu coast.",
+   "px": [
+    409,
+    933
+   ]
+  },
+  {
+   "id": "ind-mumbai-tex",
+   "ch": "manufacturing",
+   "name": "Mumbai",
+   "alias": [
+    "mumbai",
+    "bombay"
+   ],
+   "kind": "Cotton textile centre",
+   "lat": 19.08,
+   "lon": 72.88,
+   "hint": "Maharashtra coast",
+   "fact": "Mumbai is the leading cotton textile centre of India.",
+   "px": [
+    185,
+    697
+   ]
+  },
+  {
+   "id": "ind-indore",
+   "ch": "manufacturing",
+   "name": "Indore",
+   "alias": [
+    "indore"
+   ],
+   "kind": "Cotton textile centre",
+   "lat": 22.72,
+   "lon": 75.86,
+   "hint": "Madhya Pradesh",
+   "fact": "Indore is a cotton textile centre in Madhya Pradesh.",
+   "px": [
+    281,
+    581
+   ]
+  },
+  {
+   "id": "ind-surat",
+   "ch": "manufacturing",
+   "name": "Surat",
+   "alias": [
+    "surat"
+   ],
+   "kind": "Cotton textile centre",
+   "lat": 21.17,
+   "lon": 72.83,
+   "hint": "Gujarat",
+   "fact": "Surat is a cotton textile and synthetic fabric centre in Gujarat.",
+   "px": [
+    190,
+    630
+   ]
+  },
+  {
+   "id": "ind-kanpur",
+   "ch": "manufacturing",
+   "name": "Kanpur",
+   "alias": [
+    "kanpur"
+   ],
+   "kind": "Cotton textile centre",
+   "lat": 26.45,
+   "lon": 80.35,
+   "hint": "Uttar Pradesh",
+   "fact": "Kanpur is a major cotton textile centre of Uttar Pradesh.",
+   "px": [
+    418,
+    464
+   ]
+  },
+  {
+   "id": "ind-coimbatore",
+   "ch": "manufacturing",
+   "name": "Coimbatore",
+   "alias": [
+    "coimbatore"
+   ],
+   "kind": "Cotton textile centre",
+   "lat": 11.0,
+   "lon": 76.96,
+   "hint": "Tamil Nadu",
+   "fact": "Coimbatore is a cotton textile centre of Tamil Nadu.",
+   "px": [
+    306,
+    992
+   ]
+  },
+  {
+   "id": "ind-durgapur",
+   "ch": "manufacturing",
+   "name": "Durgapur",
+   "alias": [
+    "durgapur"
+   ],
+   "kind": "Iron & steel plant",
+   "lat": 23.55,
+   "lon": 87.32,
+   "hint": "West Bengal",
+   "fact": "Durgapur Steel Plant is in West Bengal.",
+   "px": [
+    611,
+    548
+   ]
+  },
+  {
+   "id": "ind-bokaro-steel",
+   "ch": "manufacturing",
+   "name": "Bokaro",
+   "alias": [
+    "bokaro"
+   ],
+   "kind": "Iron & steel plant",
+   "lat": 23.67,
+   "lon": 86.15,
+   "hint": "Jharkhand",
+   "fact": "Bokaro Steel Plant is in Jharkhand.",
+   "px": [
+    580,
+    547
+   ]
+  },
+  {
+   "id": "ind-jamshedpur",
+   "ch": "manufacturing",
+   "name": "Jamshedpur",
+   "alias": [
+    "jamshedpur",
+    "tisco"
+   ],
+   "kind": "Iron & steel plant",
+   "lat": 22.8,
+   "lon": 86.2,
+   "hint": "Jharkhand",
+   "fact": "Jamshedpur (TISCO) is India's first private-sector iron and steel plant, in Jharkhand.",
+   "px": [
+    579,
+    576
+   ]
+  },
+  {
+   "id": "ind-bhilai",
+   "ch": "manufacturing",
+   "name": "Bhilai",
+   "alias": [
+    "bhilai"
+   ],
+   "kind": "Iron & steel plant",
+   "lat": 21.21,
+   "lon": 81.38,
+   "hint": "Chhattisgarh",
+   "fact": "Bhilai Steel Plant is in Chhattisgarh.",
+   "px": [
+    449,
+    638
+   ]
+  },
+  {
+   "id": "ind-vijayanagar",
+   "ch": "manufacturing",
+   "name": "Vijayanagar",
+   "alias": [
+    "vijayanagar",
+    "vijaynagar"
+   ],
+   "kind": "Iron & steel plant",
+   "lat": 15.17,
+   "lon": 76.65,
+   "hint": "Karnataka",
+   "fact": "Vijayanagar Steel Plant is in Karnataka.",
+   "px": [
+    298,
+    847
+   ]
+  },
+  {
+   "id": "ind-salem",
+   "ch": "manufacturing",
+   "name": "Salem",
+   "alias": [
+    "salem"
+   ],
+   "kind": "Iron & steel plant",
+   "lat": 11.65,
+   "lon": 78.16,
+   "hint": "Tamil Nadu",
+   "fact": "Salem Steel Plant is in Tamil Nadu.",
+   "px": [
+    346,
+    968
+   ]
+  },
+  {
+   "id": "ind-noida",
+   "ch": "manufacturing",
+   "name": "Noida",
+   "alias": [
+    "noida"
+   ],
+   "kind": "Software technology park",
+   "lat": 28.57,
+   "lon": 77.32,
+   "hint": "Near Delhi, Uttar Pradesh",
+   "fact": "Noida is a software technology park near Delhi.",
+   "px": [
+    326,
+    396
+   ]
+  },
+  {
+   "id": "ind-gandhinagar",
+   "ch": "manufacturing",
+   "name": "Gandhinagar",
+   "alias": [
+    "gandhinagar"
+   ],
+   "kind": "Software technology park",
+   "lat": 23.22,
+   "lon": 72.65,
+   "hint": "Gujarat",
+   "fact": "Gandhinagar is a software technology park in Gujarat.",
+   "px": [
+    185,
+    564
+   ]
+  },
+  {
+   "id": "ind-mumbai-stp",
+   "ch": "manufacturing",
+   "name": "Mumbai (STP)",
+   "alias": [
+    "mumbai",
+    "bombay"
+   ],
+   "kind": "Software technology park",
+   "lat": 19.08,
+   "lon": 72.88,
+   "hint": "Maharashtra coast",
+   "fact": "Mumbai has a software technology park.",
+   "px": [
+    185,
+    697
+   ]
+  },
+  {
+   "id": "ind-pune",
+   "ch": "manufacturing",
+   "name": "Pune",
+   "alias": [
+    "pune",
+    "poona"
+   ],
+   "kind": "Software technology park",
+   "lat": 18.52,
+   "lon": 73.86,
+   "hint": "Maharashtra",
+   "fact": "Pune is a software technology park in Maharashtra.",
+   "px": [
+    213,
+    717
+   ]
+  },
+  {
+   "id": "ind-hyderabad",
+   "ch": "manufacturing",
+   "name": "Hyderabad",
+   "alias": [
+    "hyderabad"
+   ],
+   "kind": "Software technology park",
+   "lat": 17.39,
+   "lon": 78.49,
+   "hint": "Telangana",
+   "fact": "Hyderabad is a major software technology park.",
+   "px": [
+    355,
+    766
+   ]
+  },
+  {
+   "id": "ind-bengaluru",
+   "ch": "manufacturing",
+   "name": "Bengaluru",
+   "alias": [
+    "bengaluru",
+    "bangalore"
+   ],
+   "kind": "Software technology park",
+   "lat": 12.97,
+   "lon": 77.59,
+   "hint": "Karnataka",
+   "fact": "Bengaluru is India's leading software technology hub.",
+   "px": [
+    328,
+    924
+   ]
+  },
+  {
+   "id": "ind-chennai",
+   "ch": "manufacturing",
+   "name": "Chennai",
+   "alias": [
+    "chennai",
+    "madras"
+   ],
+   "kind": "Software technology park",
+   "lat": 13.08,
+   "lon": 80.27,
+   "hint": "Tamil Nadu coast",
+   "fact": "Chennai has a software technology park.",
+   "px": [
+    412,
+    915
+   ]
+  },
+  {
+   "id": "ind-tvm",
+   "ch": "manufacturing",
+   "name": "Thiruvananthapuram",
+   "alias": [
+    "thiruvananthapuram",
+    "trivandrum"
+   ],
+   "kind": "Software technology park",
+   "lat": 8.52,
+   "lon": 76.94,
+   "hint": "Kerala",
+   "fact": "Thiruvananthapuram (Technopark) is in Kerala.",
+   "px": [
+    303,
+    1072
+   ]
+  },
+  {
+   "id": "ind-kolkata",
+   "ch": "manufacturing",
+   "name": "Kolkata",
+   "alias": [
+    "kolkata",
+    "calcutta"
+   ],
+   "kind": "Software technology park",
+   "lat": 22.57,
+   "lon": 88.36,
+   "hint": "West Bengal",
+   "fact": "Kolkata has a software technology park.",
+   "px": [
+    635,
+    578
+   ]
+  },
+  {
+   "id": "port-kandla",
+   "ch": "lifelines",
+   "name": "Kandla",
+   "alias": [
+    "kandla"
+   ],
+   "kind": "Sea port",
+   "lat": 23.03,
+   "lon": 70.22,
+   "hint": "Gujarat (Gulf of Kutch)",
+   "fact": "Kandla is a major port in Gujarat, a tidal port.",
+   "px": [
+    111,
+    571
+   ]
+  },
+  {
+   "id": "port-mumbai",
+   "ch": "lifelines",
+   "name": "Mumbai",
+   "alias": [
+    "mumbai",
+    "bombay"
+   ],
+   "kind": "Sea port",
+   "lat": 18.95,
+   "lon": 72.84,
+   "hint": "Maharashtra",
+   "fact": "Mumbai is the biggest port of India with a natural harbour.",
+   "px": [
+    184,
+    702
+   ]
+  },
+  {
+   "id": "port-marmagao",
+   "ch": "lifelines",
+   "name": "Marmagao",
+   "alias": [
+    "marmagao",
+    "mormugao"
+   ],
+   "kind": "Sea port",
+   "lat": 15.4,
+   "lon": 73.8,
+   "hint": "Goa",
+   "fact": "Marmagao in Goa is the premier iron ore exporting port.",
+   "px": [
+    209,
+    837
+   ]
+  },
+  {
+   "id": "port-newmangalore",
+   "ch": "lifelines",
+   "name": "New Mangalore",
+   "alias": [
+    "new mangalore",
+    "mangalore"
+   ],
+   "kind": "Sea port",
+   "lat": 12.93,
+   "lon": 74.81,
+   "hint": "Karnataka",
+   "fact": "New Mangalore in Karnataka exports iron ore from Kudremukh.",
+   "px": [
+    239,
+    932
+   ]
+  },
+  {
+   "id": "port-kochi",
+   "ch": "lifelines",
+   "name": "Kochi",
+   "alias": [
+    "kochi",
+    "cochin"
+   ],
+   "kind": "Sea port",
+   "lat": 9.97,
+   "lon": 76.27,
+   "hint": "Kerala",
+   "fact": "Kochi is a port on the Kerala coast with a natural harbour.",
+   "px": [
+    282,
+    1026
+   ]
+  },
+  {
+   "id": "port-tuticorin",
+   "ch": "lifelines",
+   "name": "Tuticorin",
+   "alias": [
+    "tuticorin",
+    "thoothukudi"
+   ],
+   "kind": "Sea port",
+   "lat": 8.8,
+   "lon": 78.15,
+   "hint": "Tamil Nadu",
+   "fact": "Tuticorin (Thoothukudi) is a major port in Tamil Nadu.",
+   "px": [
+    343,
+    1061
+   ]
+  },
+  {
+   "id": "port-chennai",
+   "ch": "lifelines",
+   "name": "Chennai",
+   "alias": [
+    "chennai",
+    "madras"
+   ],
+   "kind": "Sea port",
+   "lat": 13.1,
+   "lon": 80.3,
+   "hint": "Tamil Nadu",
+   "fact": "Chennai is one of the oldest artificial ports of India.",
+   "px": [
+    413,
+    914
+   ]
+  },
+  {
+   "id": "port-vizag",
+   "ch": "lifelines",
+   "name": "Visakhapatnam",
+   "alias": [
+    "visakhapatnam",
+    "vishakhapatnam",
+    "vizag"
+   ],
+   "kind": "Sea port",
+   "lat": 17.69,
+   "lon": 83.3,
+   "hint": "Andhra Pradesh",
+   "fact": "Visakhapatnam is the deepest landlocked harbour in Andhra Pradesh.",
+   "px": [
+    495,
+    758
+   ]
+  },
+  {
+   "id": "port-paradwip",
+   "ch": "lifelines",
+   "name": "Paradwip",
+   "alias": [
+    "paradwip",
+    "paradip"
+   ],
+   "kind": "Sea port",
+   "lat": 20.3,
+   "lon": 86.65,
+   "hint": "Odisha",
+   "fact": "Paradwip in Odisha is a major port exporting iron ore.",
+   "px": [
+    574,
+    661
+   ]
+  },
+  {
+   "id": "port-haldia",
+   "ch": "lifelines",
+   "name": "Haldia",
+   "alias": [
+    "haldia"
+   ],
+   "kind": "Sea port",
+   "lat": 22.03,
+   "lon": 88.08,
+   "hint": "West Bengal",
+   "fact": "Haldia was developed to relieve congestion at Kolkata port.",
+   "px": [
+    625,
+    596
+   ]
+  },
+  {
+   "id": "port-kolkata",
+   "ch": "lifelines",
+   "name": "Kolkata",
+   "alias": [
+    "kolkata",
+    "calcutta"
+   ],
+   "kind": "Sea port",
+   "lat": 22.55,
+   "lon": 88.3,
+   "hint": "West Bengal",
+   "fact": "Kolkata is a riverine port on the Hugli River.",
+   "px": [
+    633,
+    579
+   ]
+  },
+  {
+   "id": "air-amritsar",
+   "ch": "lifelines",
+   "name": "Amritsar (Raja Sansi)",
+   "alias": [
+    "amritsar",
+    "raja sansi"
+   ],
+   "kind": "International airport",
+   "lat": 31.71,
+   "lon": 74.8,
+   "hint": "Punjab",
+   "fact": "Raja Sansi International Airport is at Amritsar.",
+   "px": [
+    250,
+    294
+   ]
+  },
+  {
+   "id": "air-delhi",
+   "ch": "lifelines",
+   "name": "Delhi (Indira Gandhi)",
+   "alias": [
+    "delhi",
+    "new delhi",
+    "igi"
+   ],
+   "kind": "International airport",
+   "lat": 28.56,
+   "lon": 77.1,
+   "hint": "Delhi",
+   "fact": "Indira Gandhi International Airport is at Delhi.",
+   "px": [
+    319,
+    396
+   ]
+  },
+  {
+   "id": "air-mumbai",
+   "ch": "lifelines",
+   "name": "Mumbai (Chhatrapati Shivaji)",
+   "alias": [
+    "mumbai",
+    "bombay"
+   ],
+   "kind": "International airport",
+   "lat": 19.09,
+   "lon": 72.87,
+   "hint": "Maharashtra",
+   "fact": "Chhatrapati Shivaji International Airport is at Mumbai.",
+   "px": [
+    185,
+    697
+   ]
+  },
+  {
+   "id": "air-chennai",
+   "ch": "lifelines",
+   "name": "Chennai (Meenambakkam)",
+   "alias": [
+    "chennai",
+    "madras",
+    "meenambakkam"
+   ],
+   "kind": "International airport",
+   "lat": 12.99,
+   "lon": 80.17,
+   "hint": "Tamil Nadu",
+   "fact": "Meenambakkam International Airport is at Chennai.",
+   "px": [
+    409,
+    918
+   ]
+  },
+  {
+   "id": "air-kolkata",
+   "ch": "lifelines",
+   "name": "Kolkata (Netaji Subhash Chandra Bose)",
+   "alias": [
+    "kolkata",
+    "calcutta",
+    "dum dum"
+   ],
+   "kind": "International airport",
+   "lat": 22.65,
+   "lon": 88.45,
+   "hint": "West Bengal",
+   "fact": "Netaji Subhas Chandra Bose International Airport is at Kolkata.",
+   "px": [
+    637,
+    575
+   ]
+  },
+  {
+   "id": "air-hyderabad",
+   "ch": "lifelines",
+   "name": "Hyderabad (Rajiv Gandhi)",
+   "alias": [
+    "hyderabad"
+   ],
+   "kind": "International airport",
+   "lat": 17.24,
+   "lon": 78.43,
+   "hint": "Telangana",
+   "fact": "Rajiv Gandhi International Airport is at Hyderabad.",
+   "px": [
+    353,
+    771
+   ]
+  },
+  {
+   "id": "inc-calcutta",
+   "ch": "nationalism",
+   "name": "Calcutta",
+   "alias": [
+    "calcutta",
+    "kolkata"
+   ],
+   "kind": "INC session",
+   "lat": 22.57,
+   "lon": 88.36,
+   "hint": "West Bengal",
+   "fact": "Calcutta session (Sept 1920): the Congress agreed to launch the Non-Cooperation Movement.",
+   "px": [
+    635,
+    578
+   ]
+  },
+  {
+   "id": "inc-nagpur",
+   "ch": "nationalism",
+   "name": "Nagpur",
+   "alias": [
+    "nagpur"
+   ],
+   "kind": "INC session",
+   "lat": 21.15,
+   "lon": 79.09,
+   "hint": "Maharashtra",
+   "fact": "Nagpur session (Dec 1920): the Non-Cooperation programme was adopted.",
+   "px": [
+    379,
+    637
+   ]
+  },
+  {
+   "id": "inc-madras",
+   "ch": "nationalism",
+   "name": "Madras",
+   "alias": [
+    "madras",
+    "chennai"
+   ],
+   "kind": "INC session",
+   "lat": 13.08,
+   "lon": 80.27,
+   "hint": "Tamil Nadu coast",
+   "fact": "Madras session (1927): the Congress decided to boycott the Simon Commission.",
+   "px": [
+    412,
+    915
+   ]
+  },
+  {
+   "id": "mov-champaran",
+   "ch": "nationalism",
+   "name": "Champaran",
+   "alias": [
+    "champaran",
+    "motihari"
+   ],
+   "kind": "Movement centre",
+   "lat": 26.65,
+   "lon": 84.92,
+   "hint": "Bihar",
+   "fact": "Champaran (1917): Gandhi's first Satyagraha, against the oppressive indigo plantation system.",
+   "px": [
+    548,
+    452
+   ]
+  },
+  {
+   "id": "mov-kheda",
+   "ch": "nationalism",
+   "name": "Kheda",
+   "alias": [
+    "kheda",
+    "kaira"
+   ],
+   "kind": "Movement centre",
+   "lat": 22.75,
+   "lon": 72.68,
+   "hint": "Gujarat",
+   "fact": "Kheda (1917): Satyagraha supporting peasants who could not pay revenue after crop failure.",
+   "px": [
+    186,
+    579
+   ]
+  },
+  {
+   "id": "mov-ahmedabad",
+   "ch": "nationalism",
+   "name": "Ahmedabad",
+   "alias": [
+    "ahmedabad"
+   ],
+   "kind": "Movement centre",
+   "lat": 23.02,
+   "lon": 72.57,
+   "hint": "Gujarat",
+   "fact": "Ahmedabad (1918): Satyagraha among cotton mill workers.",
+   "px": [
+    183,
+    571
+   ]
+  },
+  {
+   "id": "mov-amritsar",
+   "ch": "nationalism",
+   "name": "Amritsar",
+   "alias": [
+    "amritsar"
+   ],
+   "kind": "Movement centre",
+   "lat": 31.63,
+   "lon": 74.87,
+   "hint": "Punjab",
+   "fact": "Amritsar: Jallianwala Bagh massacre, 13 April 1919.",
+   "px": [
+    252,
+    297
+   ]
+  },
+  {
+   "id": "mov-chauri",
+   "ch": "nationalism",
+   "name": "Chauri Chaura",
+   "alias": [
+    "chauri chaura"
+   ],
+   "kind": "Movement centre",
+   "lat": 26.65,
+   "lon": 83.58,
+   "hint": "Uttar Pradesh (Gorakhpur)",
+   "fact": "Chauri Chaura (1922): violence led Gandhi to call off the Non-Cooperation Movement.",
+   "px": [
+    511,
+    454
+   ]
+  },
+  {
+   "id": "mov-dandi",
+   "ch": "nationalism",
+   "name": "Dandi",
+   "alias": [
+    "dandi"
+   ],
+   "kind": "Movement centre",
+   "lat": 20.89,
+   "lon": 72.81,
+   "hint": "Gujarat coast",
+   "fact": "Dandi (April 1930): Gandhi broke the salt law, starting the Civil Disobedience Movement.",
+   "px": [
+    189,
+    639
+   ]
+  }
+ ]
+}
