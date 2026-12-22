@@ -25,8 +25,9 @@ npm run dev        # http://localhost:5173
 npm run build      # static output in dist/
 ```
 
-## Deploy (Netlify)
-Build command `npm run build`, publish directory `dist` (already set in `netlify.toml`).
+## Deploy
+- **Cloudflare Pages** (live): connected to this repo, build command `npm run build`, output `dist`. Every push to `main` redeploys automatically. No backend or database is needed.
+- Netlify also works (`netlify.toml` is included).
 
 ## Data
 - `src/data/mapData.ts` – map items with pixel coordinates on the 896x1200 outline map.
