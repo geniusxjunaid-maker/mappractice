@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Minus, Plus, RotateCcw, Type } from 'lucide-react';
 import { MAP_STATES } from '../data/indiaMap';
 import { ringsPath } from '../lib/geo';
@@ -69,6 +69,8 @@ export const MapView: React.FC<MapViewProps> = ({
   ariaLabel = 'India outline map',
 }) => {
   const svgRef = useRef<SVGSVGElement | null>(null);
+  const boxRef = useRef<HTMLDivElement | null>(null);
+  const [box, setBox] = useState<{ w: number; h: number }>({ w: W, h: H });
   const [view, setView] = useState<View>({ zoom: 1, cx: W / 2, cy: H / 2 });
   const [dropKey, setDropKey] = useState(0);
   const [names, setNames] = useState(false);
@@ -78,9 +80,21 @@ export const MapView: React.FC<MapViewProps> = ({
   const pointers = useRef(new Map<number, { x: number; y: number }>());
   const gesture = useRef<{ moved: boolean; pinch: number; start: { x: number; y: number } } | null>(null);
 
+  // measure the frame so the visible window has exactly the frame's aspect ratio (no letterboxing)
+  useLayoutEffect(() => {
+    const el = boxRef.current;
+    if (!el) return;
+    const measure = () => setBox({ w: Math.max(1, el.clientWidth), h: Math.max(1, el.clientHeight) });
+    measure();
+    const ro = new ResizeObserver(measure);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+
   const { zoom } = view;
-  const vw = W / zoom;
-  const vh = H / zoom;
+  const fit = Math.min(box.w / W, box.h / H); // screen px per map unit when fully zoomed out
+  const vw = box.w / (fit * zoom);
+  const vh = box.h / (fit * zoom);
   const vx = clampAxis(view.cx - vw / 2, vw, W);
   const vy = clampAxis(view.cy - vh / 2, vh, H);
 
@@ -205,6 +219,7 @@ export const MapView: React.FC<MapViewProps> = ({
 
   return (
     <div
+      ref={boxRef}
       className={`relative rounded-2xl border border-outline overflow-hidden ${className}`}
       style={{ background: 'var(--map-sea)' }}
     >
