@@ -3,7 +3,7 @@ Run: python3 -I tools/build_pages.py   (from the project root)"""
 import os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://mappractice.pages.dev'
-EMAIL = 'geniusxjunaid@gmail.com'   # public contact address shown on the Contact page
+CONTACT_URL = 'https://thecraftragency.com'   # public contact shown on the Contact page
 UPDATED = '23 December 2026'
 
 PAGES = {
@@ -58,7 +58,7 @@ PAGES = {
 <h2>Changes to this policy</h2>
 <p>If we change how the site works, we will update this page and its date.</p>
 <h2>Contact</h2>
-<p>Questions about this policy? Email <a href="mailto:{EMAIL}">{EMAIL}</a> or see the <a href="/contact">contact page</a>.</p>
+<p>Questions about this policy? Please use the details on the <a href="/contact">contact page</a>.</p>
 '''),
  'terms': ('Terms and Conditions', 'Terms and Conditions | MapPractice',
   'The terms for using MapPractice, a free CBSE Class 10 SST map and quiz practice website.', f'''
@@ -79,13 +79,13 @@ PAGES = {
 <h2>Changes</h2>
 <p>We may change the site or these terms at any time. The date above shows the latest update.</p>
 <h2>Contact</h2>
-<p>Questions? Email <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+<p>Questions? Please use the details on the <a href="/contact">contact page</a>.</p>
 '''),
  'contact': ('Contact', 'Contact MapPractice',
   'Contact MapPractice to report a wrong answer, a misplaced map point or to share feedback.', f'''
 <p>We read every message. The most useful things to send are corrections and ideas that help students revise better.</p>
-<h2>Email</h2>
-<p><a href="mailto:{EMAIL}">{EMAIL}</a></p>
+<h2>How to reach us</h2>
+<p>Visit <a href="{CONTACT_URL}" rel="noopener">thecraftragency.com</a> and use the contact details there. Please mention "MAPpractice" in your message.</p>
 <h2>What to write about</h2>
 <ul>
 <li>A question or answer that looks wrong. Please include the subject, chapter and the question text.</li>
