@@ -10,6 +10,8 @@ import {
   X,
   XCircle,
   CircleAlert,
+  Maximize,
+  RotateCcw,
 } from 'lucide-react';
 import { MapView, type Zone } from '../components/MapView';
 import {
@@ -17,20 +19,34 @@ import {
   correctText,
   formatDuration,
   questionTitle,
+  regionsOf,
   zonesOf,
 } from '../lib/practice';
+import { enterFullscreen, isFullscreen, leaveFullscreen, onFullscreenChange } from '../lib/fullscreen';
 import type { Answer, Point, Question, SessionConfig, SessionResult } from '../types';
 
 interface Props {
   config: SessionConfig;
   questions: Question[];
   /** incremented by the app when the browser Back button is pressed during a test */
-  exitRequest: number;
+  backPresses: number;
+  /** true when this run started because the previous one was abandoned (Esc / Back) */
+  restarted: boolean;
+  /** Throw this attempt away and start again from question 1 with freshly shuffled questions */
+  onRestart: () => void;
   onFinish: (result: SessionResult) => void;
   onExit: () => void;
 }
 
-export const Practice: React.FC<Props> = ({ config, questions, exitRequest, onFinish, onExit }) => {
+export const Practice: React.FC<Props> = ({
+  config,
+  questions,
+  backPresses,
+  restarted,
+  onRestart,
+  onFinish,
+  onExit,
+}) => {
   const [index, setIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<string, Answer>>({});
   const [draftPoint, setDraftPoint] = useState<Point | undefined>();
@@ -38,6 +54,12 @@ export const Practice: React.FC<Props> = ({ config, questions, exitRequest, onFi
   const [seconds, setSeconds] = useState(0);
   const [confirmExit, setConfirmExit] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
+  // after an automatic restart the student must press a button (needed for fullscreen) before the test shows
+  const [waiting, setWaiting] = useState(restarted);
+  const leavingRef = useRef(false);
+  const restartRef = useRef(onRestart);
+  restartRef.current = onRestart;
+  const wasFullscreen = useRef(false);
   const startRef = useRef(Date.now());
 
   const q = questions[index];
@@ -51,9 +73,45 @@ export const Practice: React.FC<Props> = ({ config, questions, exitRequest, onFi
     return () => window.clearInterval(t);
   }, []);
 
+  // Browser Back during a test = the attempt is discarded and the test starts again
+  const backSeen = useRef(backPresses);
   useEffect(() => {
-    if (exitRequest > 0) setConfirmExit(true);
-  }, [exitRequest]);
+    if (backPresses !== backSeen.current) {
+      backSeen.current = backPresses;
+      leavingRef.current = true;
+      restartRef.current();
+    }
+  }, [backPresses]);
+
+  // Leaving fullscreen (Esc / browser UI) during a test = the attempt is discarded and the test starts again
+  useEffect(() => {
+    leavingRef.current = false;
+    if (isFullscreen()) wasFullscreen.current = true;
+    const off = onFullscreenChange(() => {
+      if (isFullscreen()) {
+        wasFullscreen.current = true;
+      } else if (wasFullscreen.current && !leavingRef.current) {
+        leavingRef.current = true;
+        restartRef.current();
+      }
+    });
+    return () => {
+      off();
+      leavingRef.current = true;
+      leaveFullscreen();
+    };
+  }, []);
+
+  const resumeFullscreen = () => {
+    enterFullscreen();
+    setWaiting(false);
+  };
+
+  const leaveTest = () => {
+    leavingRef.current = true;
+    leaveFullscreen();
+    onExit();
+  };
 
   const record = useCallback((a: Answer) => {
     setAnswers((prev) => ({ ...prev, [a.questionId]: a }));
@@ -95,6 +153,8 @@ export const Practice: React.FC<Props> = ({ config, questions, exitRequest, onFi
   const next = useCallback(() => {
     if (!answered) return;
     if (isLast) {
+      leavingRef.current = true;
+      leaveFullscreen();
       onFinish({
         config,
         questions,
@@ -111,7 +171,7 @@ export const Practice: React.FC<Props> = ({ config, questions, exitRequest, onFi
   // keyboard shortcuts: Enter = check / next, 1-4 = choose option
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (confirmExit) return;
+      if (confirmExit || waiting) return;
       const tag = (e.target as HTMLElement | null)?.tagName;
       if (e.key === 'Enter' && tag !== 'BUTTON') {
         e.preventDefault();
@@ -126,12 +186,17 @@ export const Practice: React.FC<Props> = ({ config, questions, exitRequest, onFi
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [answered, next, q, submitLocate, chooseOption, confirmExit]);
+  }, [answered, next, q, submitLocate, chooseOption, confirmExit, waiting]);
 
   const zones: Zone[] = useMemo(() => {
     if (q.kind === 'mcq') return [];
     if (q.kind === 'identify') return zonesOf(q.item);
     return answered ? zonesOf(q.item) : [];
+  }, [q, answered]);
+  const regions: string[] = useMemo(() => {
+    if (q.kind === 'mcq') return [];
+    if (q.kind === 'identify') return regionsOf(q.item);
+    return answered ? regionsOf(q.item) : [];
   }, [q, answered]);
 
   const userState: 'neutral' | 'correct' | 'wrong' | 'near' = !answered
@@ -255,8 +320,8 @@ export const Practice: React.FC<Props> = ({ config, questions, exitRequest, onFi
             {q.kind === 'locate' && answer.userPoint && !answer.skipped && (
               <p className="t-body2 text-on-surface-muted">
                 {answer.correct
-                  ? 'Your marker is inside the accepted zone.'
-                  : 'The green zone on the map shows where it actually is.'}
+                  ? 'Your marker is inside the accepted area.'
+                  : 'The green area on the map shows where it actually is.'}
               </p>
             )}
             <p className="t-body2 text-on-surface-muted">{explanation}</p>
@@ -332,7 +397,7 @@ export const Practice: React.FC<Props> = ({ config, questions, exitRequest, onFi
         {isMap && (
           <MapView
             key={q.id}
-            className="aspect-[896/1200] max-h-[80vh] w-full max-w-[560px] mx-auto lg:max-w-none lg:aspect-auto lg:max-h-none lg:h-[calc(100vh-7rem)] lg:sticky lg:top-5"
+            className="aspect-[896/1014] max-h-[80vh] w-full max-w-[560px] mx-auto lg:max-w-none lg:aspect-auto lg:max-h-none lg:h-[calc(100vh-7rem)] lg:sticky lg:top-5"
             interactive={q.kind === 'locate' && !answered}
             onPlace={(p) => {
               setDraftPoint(p);
@@ -341,12 +406,34 @@ export const Practice: React.FC<Props> = ({ config, questions, exitRequest, onFi
             userPoint={q.kind === 'locate' ? (answered ? answer.userPoint : draftPoint) : undefined}
             userState={userState}
             zones={zones}
+            regions={regions}
             zoneStyle={q.kind === 'identify' && !answered ? 'ask' : 'reveal'}
             showLine={q.kind === 'locate' && answered && !!answer.userPoint && !answer.correct}
             ariaLabel={q.kind === 'locate' ? 'India map. Tap to place your marker.' : 'India map with the marked place'}
           />
         )}
       </main>
+
+      {waiting && (
+        <div className="fixed inset-0 z-[60] bg-surface flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="restart-title">
+          <div className="card max-w-md w-full flex flex-col gap-4 pop-in text-center items-center">
+            <RotateCcw className="w-8 h-8 text-primary" aria-hidden="true" />
+            <h2 id="restart-title" className="t-h2">Test restarted</h2>
+            <p className="t-body2 text-on-surface-muted">
+              You left the full-screen test, so the earlier attempt was discarded. Your {questions.length} questions
+              are freshly shuffled and start again from question 1.
+            </p>
+            <div className="flex flex-wrap gap-3 justify-center">
+              <button type="button" className="btn-primary" onClick={resumeFullscreen} autoFocus>
+                <Maximize className="w-4 h-4" /> Start again full screen
+              </button>
+              <button type="button" className="btn-secondary" onClick={leaveTest}>
+                Leave
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
 
       {confirmExit && (
         <div className="fixed inset-0 z-50 bg-black/60 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="exit-title">
@@ -359,7 +446,7 @@ export const Practice: React.FC<Props> = ({ config, questions, exitRequest, onFi
               <button type="button" className="btn-secondary" onClick={() => setConfirmExit(false)}>
                 Keep practising
               </button>
-              <button type="button" className="btn-primary" onClick={onExit}>
+              <button type="button" className="btn-primary" onClick={leaveTest}>
                 Leave test
               </button>
             </div>

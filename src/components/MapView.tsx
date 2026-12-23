@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
-import { Minus, Plus, RotateCcw } from 'lucide-react';
-import mapSrc from '../assets/images/india-map.jpg';
+import { Minus, Plus, RotateCcw, Type } from 'lucide-react';
+import { MAP_STATES } from '../data/indiaMap';
+import { ringsPath } from '../lib/geo';
 import { MAP_VIEWBOX, type Point } from '../types';
 
 export interface Zone {
@@ -19,6 +20,8 @@ interface MapViewProps {
   userState?: 'neutral' | 'correct' | 'wrong' | 'near';
   /** Zones that are drawn on the map (answer reveal, or the question in identify mode) */
   zones?: Zone[];
+  /** States to shade (crop / soil questions) */
+  regions?: string[];
   /** 'reveal' = green answer zone, 'ask' = pulsing "?" marker shown while the question is open */
   zoneStyle?: 'reveal' | 'ask';
   showLine?: boolean;
@@ -33,6 +36,10 @@ const STATE_COLOR: Record<NonNullable<MapViewProps['userState']>, string> = {
   near: 'var(--color-near)',
 };
 
+const STATE_PATHS: Record<string, string> = Object.fromEntries(
+  Object.keys(MAP_STATES).map((s) => [s, ringsPath(s)]),
+);
+
 const MIN_ZOOM = 1;
 const MAX_ZOOM = 3.5;
 
@@ -42,6 +49,7 @@ export const MapView: React.FC<MapViewProps> = ({
   userPoint,
   userState = 'neutral',
   zones = [],
+  regions = [],
   zoneStyle = 'reveal',
   showLine = false,
   className = '',
@@ -53,6 +61,7 @@ export const MapView: React.FC<MapViewProps> = ({
   const [zoom, setZoom] = useState(1);
   const [box, setBox] = useState({ w: 400, h: 560 });
   const [dropKey, setDropKey] = useState(0);
+  const [names, setNames] = useState(false);
 
   // fit the map into the available box at zoom = 1
   useLayoutEffect(() => {
@@ -165,17 +174,21 @@ export const MapView: React.FC<MapViewProps> = ({
           <RotateCcw className="w-4 h-4" />
         </button>
       </div>
-      <span className="chip absolute top-3 left-3 z-10 t-mono">{Math.round(zoom * 100)}%</span>
+      <div className="absolute top-3 left-3 z-10 flex items-center gap-2">
+        <span className="chip t-mono">{Math.round(zoom * 100)}%</span>
+        <button
+          type="button"
+          aria-pressed={names}
+          onClick={() => setNames((n) => !n)}
+          className={`chip ${names ? 'chip-primary' : ''} inline-flex items-center gap-1`}
+        >
+          <Type className="w-3.5 h-3.5" /> State names
+        </button>
+      </div>
 
       <div ref={wrapRef} className="w-full h-full">
         <div ref={scrollRef} className="w-full h-full overflow-auto overscroll-contain">
           <div className="relative mx-auto" style={{ width: mapW, height: mapH }}>
-            <img
-              src={mapSrc}
-              alt=""
-              draggable={false}
-              className="india-map-img absolute inset-0 w-full h-full select-none pointer-events-none"
-            />
             <svg
               ref={svgRef}
               viewBox={`0 0 ${MAP_VIEWBOX.width} ${MAP_VIEWBOX.height}`}
@@ -187,6 +200,47 @@ export const MapView: React.FC<MapViewProps> = ({
               onClick={handleClick}
               onKeyDown={handleKey}
             >
+              <rect width={MAP_VIEWBOX.width} height={MAP_VIEWBOX.height} fill="var(--map-sea)" />
+              {Object.keys(MAP_STATES).map((s) => (
+                <path
+                  key={s}
+                  d={STATE_PATHS[s]}
+                  fill="var(--map-land)"
+                  stroke="var(--map-border)"
+                  strokeWidth={0.8}
+                  vectorEffect="non-scaling-stroke"
+                  strokeLinejoin="round"
+                  fillRule="evenodd"
+                />
+              ))}
+              {regions.map((s) => (
+                <path
+                  key={`r-${s}`}
+                  d={STATE_PATHS[s]}
+                  fill={zoneStyle === 'reveal' ? 'var(--color-correct)' : 'var(--color-accent)'}
+                  fillOpacity={zoneStyle === 'reveal' ? 0.42 : 0.4}
+                  stroke={zoneStyle === 'reveal' ? 'var(--color-correct)' : 'var(--color-accent)'}
+                  strokeWidth={2}
+                  vectorEffect="non-scaling-stroke"
+                  fillRule="evenodd"
+                  className={zoneStyle === 'ask' ? 'pulse-fill' : undefined}
+                />
+              ))}
+              {names &&
+                Object.entries(MAP_STATES).map(([s, v]) => (
+                  <text
+                    key={`t-${s}`}
+                    x={v.label[0]}
+                    y={v.label[1]}
+                    textAnchor="middle"
+                    fontSize={8 / Math.sqrt(zoom)}
+                    fill="var(--color-on-surface-muted)"
+                    pointerEvents="none"
+                  >
+                    {s.replace('Andaman and Nicobar Islands', 'A&N').replace('Jammu and Kashmir', 'J&K')}
+                  </text>
+                ))}
+
               {/* answer / question zones */}
               {zones.map((z, i) => (
                 <g key={i}>

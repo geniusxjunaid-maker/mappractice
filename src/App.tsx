@@ -6,13 +6,14 @@ import { Setup } from './screens/Setup';
 import { Practice } from './screens/Practice';
 import { Results } from './screens/Results';
 import { buildQuestions } from './lib/practice';
+import { enterFullscreen } from './lib/fullscreen';
 import type { Question, SessionConfig, SessionResult, SubjectId } from './types';
 
 type Screen =
   | { name: 'home' }
   | { name: 'chapters'; subject: SubjectId }
   | { name: 'setup'; subject: SubjectId; chapterId: string | 'all' }
-  | { name: 'practice'; config: SessionConfig; questions: Question[]; run: number }
+  | { name: 'practice'; config: SessionConfig; questions: Question[]; run: number; restarted: boolean; backPresses: number }
   | { name: 'results'; result: SessionResult };
 
 /**
@@ -26,7 +27,6 @@ export default function App() {
       : true,
   );
   const [screen, setScreen] = useState<Screen>({ name: 'home' });
-  const [exitRequest, setExitRequest] = useState(0);
   const stack = useRef<Screen[]>([{ name: 'home' }]);
   const screenRef = useRef(screen);
   screenRef.current = screen;
@@ -46,10 +46,11 @@ export default function App() {
     history.replaceState({ i: 0 }, '');
     const onPop = (e: PopStateEvent) => {
       const i: number = e.state?.i ?? 0;
-      if (screenRef.current.name === 'practice') {
-        // do not silently lose a running test: stay and ask first
+      const cur = screenRef.current;
+      if (cur.name === 'practice') {
+        // Back during a test: stay on the test, but it restarts from question 1
         history.pushState({ i: Math.max(stack.current.length - 1, 0) }, '');
-        setExitRequest((n) => n + 1);
+        setScreen({ ...cur, backPresses: cur.backPresses + 1 });
         return;
       }
       const target = stack.current[i] ?? { name: 'home' as const };
@@ -62,9 +63,26 @@ export default function App() {
   }, []);
 
   const start = (config: SessionConfig, only?: Question[]) => {
+    enterFullscreen(); // called from a click handler, as browsers require
     const questions = buildQuestions(config, only);
-    go({ name: 'practice', config, questions, run: Date.now() });
+    go({ name: 'practice', config, questions, run: Date.now(), restarted: false, backPresses: 0 });
   };
+
+  // abandoned attempt (Esc / Back): throw it away, reshuffle and begin again
+  const restartPractice = useCallback(() => {
+    const cur = screenRef.current;
+    if (cur.name !== 'practice') return;
+    const next: Screen = {
+      name: 'practice',
+      config: cur.config,
+      questions: buildQuestions({ ...cur.config, count: cur.questions.length }),
+      run: Date.now(),
+      restarted: true,
+      backPresses: 0,
+    };
+    screenRef.current = next;
+    setScreen(next);
+  }, []);
 
   const goHome = () => go({ name: 'home' });
 
@@ -98,7 +116,9 @@ export default function App() {
           key={screen.run}
           config={screen.config}
           questions={screen.questions}
-          exitRequest={exitRequest}
+          backPresses={screen.backPresses}
+          restarted={screen.restarted}
+          onRestart={restartPractice}
           onFinish={(result) => go({ name: 'results', result })}
           onExit={() => go({ name: 'chapters', subject: screen.config.subject })}
         />

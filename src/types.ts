@@ -1,29 +1,15 @@
-export type SubjectId = 'geography' | 'history' | 'political-science';
+export type SubjectId = 'geography' | 'history' | 'political-science' | 'economics';
 export type PracticeMode = 'locate' | 'identify' | 'mixed';
 
-export const MAP_VIEWBOX = { width: 896, height: 1200 } as const;
+import { MAP_HEIGHT, MAP_WIDTH } from './data/indiaMap';
 
-export interface MapChapter {
+export const MAP_VIEWBOX = { width: MAP_WIDTH, height: MAP_HEIGHT } as const;
+
+export interface Chapter {
   id: string;
   subject: SubjectId;
   title: string;
   description: string;
-  mode: 'map';
-}
-export interface QuizChapter {
-  id: string;
-  subject: SubjectId;
-  title: string;
-  description: string;
-  mode: 'mcq';
-}
-export type Chapter = MapChapter | QuizChapter;
-
-export interface MapTarget {
-  label: string;
-  x: number;
-  y: number;
-  r: number;
 }
 
 export interface MapItem {
@@ -36,13 +22,15 @@ export interface MapItem {
   alias: string[];
   hint: string;
   fact: string;
-  /** Prompt override for area/state questions */
+  /** Prompt override for state-based "locate" questions */
   ask?: string;
-  /** Single point location */
+  /** Prompt override for state-based "identify" questions */
+  askIdentify?: string;
+  /** Single point location (map pixels) */
   x?: number;
   y?: number;
-  /** Area / state locations (any one counts) */
-  targets?: MapTarget[];
+  /** State-based items (crops, soils): tapping inside any of these states is correct */
+  states?: string[];
 }
 
 export interface QuizQuestion {
@@ -77,9 +65,14 @@ export interface Answer {
   skipped?: boolean;
 }
 
+/** What a test is made of: map questions, objective questions, or both */
+export type Content = 'map' | 'quiz' | 'both';
+
 export interface SessionConfig {
   subject: SubjectId;
   chapterId: string | 'all';
+  content: Content;
+  /** Style of the map questions (ignored for quiz-only tests) */
   mode: PracticeMode;
   count: number;
 }

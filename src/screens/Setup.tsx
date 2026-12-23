@@ -1,7 +1,7 @@
-import React, { useMemo, useState } from 'react';
-import { ArrowLeft, Crosshair, Play, Shuffle, Tags } from 'lucide-react';
-import { SUBJECTS, chapterById, poolSize } from '../lib/practice';
-import type { PracticeMode, SessionConfig, SubjectId } from '../types';
+import React, { useEffect, useMemo, useState } from 'react';
+import { ArrowLeft, Crosshair, ListChecks, Map as MapIcon, Play, Shuffle, Tags, Layers } from 'lucide-react';
+import { MIN_QUESTIONS, SUBJECTS, capacity, chapterById, contentChoices, countsFor } from '../lib/practice';
+import type { Content, PracticeMode, SessionConfig, SubjectId } from '../types';
 
 interface Props {
   subject: SubjectId;
@@ -9,6 +9,12 @@ interface Props {
   onBack: () => void;
   onStart: (config: SessionConfig) => void;
 }
+
+const CONTENTS: Record<Content, { title: string; body: string; icon: React.ComponentType<{ className?: string }> }> = {
+  both: { title: 'Map + Quiz', body: 'Map questions and MCQs mixed together.', icon: Layers },
+  map: { title: 'Map only', body: 'Only map pointing and identifying.', icon: MapIcon },
+  quiz: { title: 'Quiz only', body: 'Only multiple choice questions.', icon: ListChecks },
+};
 
 const MODES: { id: PracticeMode; title: string; body: string; icon: React.ComponentType<{ className?: string }> }[] = [
   { id: 'locate', title: 'Locate', body: 'You get a name. Tap the map to mark it.', icon: Crosshair },
@@ -19,16 +25,23 @@ const MODES: { id: PracticeMode; title: string; body: string; icon: React.Compon
 export const Setup: React.FC<Props> = ({ subject, chapterId, onBack, onStart }) => {
   const meta = SUBJECTS[subject];
   const chapter = chapterId === 'all' ? undefined : chapterById(chapterId);
-  const pool = poolSize({ subject, chapterId });
-  const isMap = meta.mode === 'map';
+  const choices = contentChoices(subject, chapterId);
+  const counts = countsFor(subject, chapterId);
 
+  const [content, setContent] = useState<Content>(choices[0]);
+  const [mode, setMode] = useState<PracticeMode>('mixed');
+  const [count, setCount] = useState<number>(MIN_QUESTIONS);
+
+  const cap = capacity({ subject, chapterId, content });
   const options = useMemo(() => {
-    const base = [5, 10, 15, 20].filter((n) => n < pool);
-    return [...base, pool];
-  }, [pool]);
-
-  const [mode, setMode] = useState<PracticeMode>('locate');
-  const [count, setCount] = useState<number>(Math.min(10, pool));
+    const base = [10, 15, 20, 30, 50].filter((n) => n <= cap);
+    if (cap <= 50 && !base.includes(cap)) base.push(cap);
+    return base.length ? base : [Math.max(cap, 1)];
+  }, [cap]);
+  useEffect(() => {
+    setCount((c) => (options.includes(c) ? c : options[0]));
+  }, [options]);
+  const showMode = content !== 'quiz';
 
   return (
     <main className="mx-auto max-w-3xl px-4 sm:px-6 py-8 pb-16 flex flex-col gap-8">
@@ -43,9 +56,37 @@ export const Setup: React.FC<Props> = ({ subject, chapterId, onBack, onStart }) 
         </p>
       </div>
 
-      {isMap && (
+      {choices.length > 1 && (
+        <fieldset className="flex flex-col gap-3 reveal" style={{ animationDelay: '60ms' }}>
+          <legend className="t-h4 mb-1">What do you want to practise?</legend>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            {choices.map((id) => {
+              const c = CONTENTS[id];
+              const active = content === id;
+              return (
+                <button
+                  key={id}
+                  type="button"
+                  role="radio"
+                  aria-checked={active}
+                  onClick={() => setContent(id)}
+                  className={`card-interactive flex flex-col gap-2 !p-4 ${
+                    active ? '!border-primary bg-primary-subtle !text-on-primary-subtle' : ''
+                  }`}
+                >
+                  <c.icon className={`w-5 h-5 ${active ? '' : 'text-primary'}`} />
+                  <span className="t-h4">{c.title}</span>
+                  <span className={`t-body2 ${active ? '' : 'text-on-surface-muted'}`}>{c.body}</span>
+                </button>
+              );
+            })}
+          </div>
+        </fieldset>
+      )}
+
+      {showMode && (
         <fieldset className="flex flex-col gap-3 reveal" style={{ animationDelay: '80ms' }}>
-          <legend className="t-h4 mb-1">How do you want to practise?</legend>
+          <legend className="t-h4 mb-1">How should map questions be asked?</legend>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
             {MODES.map((m) => {
               const active = mode === m.id;
@@ -71,7 +112,7 @@ export const Setup: React.FC<Props> = ({ subject, chapterId, onBack, onStart }) 
       )}
 
       <fieldset className="flex flex-col gap-3 reveal" style={{ animationDelay: '160ms' }}>
-        <legend className="t-h4 mb-1">Number of questions</legend>
+        <legend className="t-h4 mb-1">Number of questions (minimum {MIN_QUESTIONS})</legend>
         <div className="flex flex-wrap gap-3">
           {options.map((n) => {
             const active = count === n;
@@ -84,7 +125,7 @@ export const Setup: React.FC<Props> = ({ subject, chapterId, onBack, onStart }) 
                 onClick={() => setCount(n)}
                 className={active ? 'btn-primary' : 'btn-secondary'}
               >
-                {n === pool ? `All (${n})` : n}
+                {n === cap && cap <= 50 && cap > 10 && ![10, 15, 20, 30, 50].includes(cap) ? `All (${n})` : n}
               </button>
             );
           })}
@@ -93,14 +134,15 @@ export const Setup: React.FC<Props> = ({ subject, chapterId, onBack, onStart }) 
 
       <div className="card flex flex-col sm:flex-row sm:items-center justify-between gap-4 reveal" style={{ animationDelay: '240ms' }}>
         <p className="t-body2 text-on-surface-muted">
-          {count} question{count === 1 ? '' : 's'}
-          {isMap ? ` · ${MODES.find((m) => m.id === mode)?.title} mode` : ' · multiple choice'} · questions
-          are shuffled every time. Your score is shown at the end and is not stored.
+          {count} questions · {counts.map > 0 ? `${counts.map} map items` : ''}
+          {counts.map > 0 && counts.quiz > 0 ? ' + ' : ''}
+          {counts.quiz > 0 ? `${counts.quiz} MCQs` : ''} available. The test opens in full screen and restarts from
+          question 1 if you leave full screen or press Back. Nothing is saved.
         </p>
         <button
           type="button"
           className="btn-primary"
-          onClick={() => onStart({ subject, chapterId, mode: isMap ? mode : 'locate', count })}
+          onClick={() => onStart({ subject, chapterId, content, mode, count })}
         >
           <Play className="w-4 h-4" /> Start practice
         </button>

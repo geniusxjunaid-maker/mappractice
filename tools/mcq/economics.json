@@ -1,0 +1,902 @@
+[
+ {
+  "chapterId": "development",
+  "prompt": "According to NCERT, which developmental goal would a landless rural labourer most likely have?",
+  "options": [
+   "Assured high prices for the crops grown",
+   "More days of work and better wages",
+   "Admission to a costly private college",
+   "Permission to build a large factory"
+  ],
+  "answer": "More days of work and better wages",
+  "explanation": "A landless labourer depends on wage work, so more days of work and better wages are the goals NCERT mentions."
+ },
+ {
+  "chapterId": "development",
+  "prompt": "According to NCERT, which goal would prosperous farmers from Punjab most likely look for?",
+  "options": [
+   "Assured high prices for their crops",
+   "More days of work in the village",
+   "Higher wages for landless labourers",
+   "Free meals for all school children"
+  ],
+  "answer": "Assured high prices for their crops",
+  "explanation": "NCERT says prosperous farmers want assured high prices for their crops."
+ },
+ {
+  "chapterId": "development",
+  "prompt": "Which conclusion does NCERT draw about the developmental goals of different people?",
+  "options": [
+   "They are the same for every person in a country",
+   "They depend only on how much a person earns",
+   "They are always decided by the government alone",
+   "They can differ, and what is development for one may not be development for another"
+  ],
+  "answer": "They can differ, and what is development for one may not be development for another",
+  "explanation": "People have different, even conflicting, goals, so development means different things to different people."
+ },
+ {
+  "chapterId": "development",
+  "prompt": "Apart from higher income, which of these do people also seek as developmental goals?",
+  "options": [
+   "A higher rate of interest on bank loans",
+   "A lower tariff on imported goods",
+   "Equal treatment, freedom, security and respect",
+   "A larger share of the tertiary sector in GDP"
+  ],
+  "answer": "Equal treatment, freedom, security and respect",
+  "explanation": "NCERT notes that people seek regular work, equal treatment, freedom, security and respect along with better income."
+ },
+ {
+  "chapterId": "development",
+  "prompt": "How is the per capita income of a country calculated?",
+  "options": [
+   "Total income of the country divided by number of workers",
+   "Total income of the country divided by its total population",
+   "Income of the richest group divided by its population",
+   "Total exports of the country divided by its imports"
+  ],
+  "answer": "Total income of the country divided by its total population",
+  "explanation": "Per capita (average) income is the total income of a country divided by its total population."
+ },
+ {
+  "chapterId": "development",
+  "prompt": "Why is average income not a complete measure when comparing the development of countries?",
+  "options": [
+   "It does not show how income is distributed among the people",
+   "It counts only the income from agriculture",
+   "It cannot be calculated for large countries",
+   "It includes only the income of the poorest people"
+  ],
+  "answer": "It does not show how income is distributed among the people",
+  "explanation": "Averages hide inequality; two countries can have the same average income but very different distribution."
+ },
+ {
+  "chapterId": "development",
+  "prompt": "On what basis does the World Bank classify countries as high-income or low-income countries?",
+  "options": [
+   "Literacy rate",
+   "Total area of the country",
+   "Number of industries",
+   "Per capita income"
+  ],
+  "answer": "Per capita income",
+  "explanation": "The World Bank classifies countries mainly by their per capita income."
+ },
+ {
+  "chapterId": "development",
+  "prompt": "Which organisation publishes the Human Development Report?",
+  "options": [
+   "World Bank",
+   "International Monetary Fund",
+   "United Nations Development Programme",
+   "Reserve Bank of India"
+  ],
+  "answer": "United Nations Development Programme",
+  "explanation": "UNDP publishes the Human Development Report that ranks countries on human development."
+ },
+ {
+  "chapterId": "development",
+  "prompt": "Which of the following is NOT one of the three things on which the UNDP compares countries in the Human Development Report?",
+  "options": [
+   "Health status of people",
+   "Forest cover of the country",
+   "Educational levels of people",
+   "Per capita income"
+  ],
+  "answer": "Forest cover of the country",
+  "explanation": "UNDP compares countries on education, health and per capita income, not on forest cover."
+ },
+ {
+  "chapterId": "development",
+  "prompt": "What does life expectancy at birth denote?",
+  "options": [
+   "Average expected length of life of a person at the time of birth",
+   "Maximum age any person in the country has lived",
+   "Number of years a person spends in school",
+   "Number of deaths per thousand people in a year"
+  ],
+  "answer": "Average expected length of life of a person at the time of birth",
+  "explanation": "Life expectancy at birth is the average expected span of life at birth."
+ },
+ {
+  "chapterId": "development",
+  "prompt": "What is the Infant Mortality Rate (IMR)?",
+  "options": [
+   "Number of children dying before the age of five years per 1000 children",
+   "Number of infants dying per 1000 of the total population in a year",
+   "Number of babies born per 1000 married women in a year",
+   "Number of children dying before the age of one year per 1000 live births in that year"
+  ],
+  "answer": "Number of children dying before the age of one year per 1000 live births in that year",
+  "explanation": "IMR is deaths of children below one year per 1000 live births in a particular year."
+ },
+ {
+  "chapterId": "development",
+  "prompt": "What does the Net Attendance Ratio measure?",
+  "options": [
+   "Children enrolled in school as a percentage of all schools",
+   "Teachers present in a school per hundred students",
+   "Children of a given age group attending school as a percentage of all children in that age group",
+   "Adults who can read and write as a percentage of all adults"
+  ],
+  "answer": "Children of a given age group attending school as a percentage of all children in that age group",
+  "explanation": "Net Attendance Ratio is the share of children of an age group who attend school."
+ },
+ {
+  "chapterId": "development",
+  "prompt": "Kerala has a lower per capita income than Haryana, yet it ranks higher in human development. Which reason explains this?",
+  "options": [
+   "Kerala has more large industries than Haryana",
+   "Kerala has better health and education, with lower infant mortality and higher literacy",
+   "Kerala has a much larger population than Haryana",
+   "Kerala receives more foreign investment than Haryana"
+  ],
+  "answer": "Kerala has better health and education, with lower infant mortality and higher literacy",
+  "explanation": "Income is not the only measure; Kerala does better on health and education indicators."
+ },
+ {
+  "chapterId": "development",
+  "prompt": "Which of these, according to NCERT, cannot be bought by an individual with money alone?",
+  "options": [
+   "Protection from infectious diseases",
+   "A television set",
+   "A packet of wheat flour",
+   "A pair of shoes"
+  ],
+  "answer": "Protection from infectious diseases",
+  "explanation": "Some things, like protection from disease or a pollution-free environment, need community or public facilities, not just money."
+ },
+ {
+  "chapterId": "development",
+  "prompt": "What does sustainable development mean?",
+  "options": [
+   "Development that aims only at raising per capita income",
+   "Development carried out only by the government",
+   "Development that avoids using any natural resource",
+   "Development that meets present needs without harming the ability of future generations to meet theirs"
+  ],
+  "answer": "Development that meets present needs without harming the ability of future generations to meet theirs",
+  "explanation": "Sustainability means development that can continue for future generations."
+ },
+ {
+  "chapterId": "development",
+  "prompt": "Which of the following is a non-renewable resource?",
+  "options": [
+   "Sunlight",
+   "Wind",
+   "Crude oil",
+   "Flowing river water"
+  ],
+  "answer": "Crude oil",
+  "explanation": "Crude oil gets exhausted after use and cannot be replenished, unlike sunlight or wind."
+ },
+ {
+  "chapterId": "development",
+  "prompt": "How is the Body Mass Index (BMI) calculated?",
+  "options": [
+   "Height in metres divided by weight in kilograms",
+   "Weight in kilograms divided by the square of height in metres",
+   "Weight in kilograms multiplied by height in metres",
+   "Weight in kilograms divided by height in centimetres"
+  ],
+  "answer": "Weight in kilograms divided by the square of height in metres",
+  "explanation": "BMI is weight (kg) divided by height (m) squared."
+ },
+ {
+  "chapterId": "development",
+  "prompt": "According to NCERT, a person with a Body Mass Index below 18.5 is considered to be",
+  "options": [
+   "Undernourished",
+   "Overweight",
+   "Well nourished",
+   "Obese"
+  ],
+  "answer": "Undernourished",
+  "explanation": "NCERT states that a BMI less than 18.5 means the person is undernourished."
+ },
+ {
+  "chapterId": "sectors-of-the-indian-economy",
+  "prompt": "Which sector produces goods by directly using natural resources, such as agriculture, dairy and fishing?",
+  "options": [
+   "Secondary sector",
+   "Tertiary sector",
+   "Public sector",
+   "Primary sector"
+  ],
+  "answer": "Primary sector",
+  "explanation": "Activities based on natural products form the primary sector."
+ },
+ {
+  "chapterId": "sectors-of-the-indian-economy",
+  "prompt": "Why is the secondary sector also called the industrial sector?",
+  "options": [
+   "It provides services such as banking and transport",
+   "It produces goods directly from nature without processing",
+   "Natural products are changed into other forms through manufacturing",
+   "It is owned and run only by the government"
+  ],
+  "answer": "Natural products are changed into other forms through manufacturing",
+  "explanation": "The secondary sector turns natural products into other goods through manufacturing, so it is the industrial sector."
+ },
+ {
+  "chapterId": "sectors-of-the-indian-economy",
+  "prompt": "Which of the following is an activity of the tertiary sector?",
+  "options": [
+   "Dairy farming",
+   "Banking",
+   "Cotton cultivation",
+   "Sugar manufacturing"
+  ],
+  "answer": "Banking",
+  "explanation": "Banking is a service; dairy and cotton are primary, sugar making is secondary."
+ },
+ {
+  "chapterId": "sectors-of-the-indian-economy",
+  "prompt": "Why are tertiary activities also called support services?",
+  "options": [
+   "They help in the production process of the primary and secondary sectors",
+   "They supply the raw materials for industry",
+   "They convert raw materials into finished goods",
+   "They are paid for only by the government"
+  ],
+  "answer": "They help in the production process of the primary and secondary sectors",
+  "explanation": "Tertiary activities do not produce goods themselves but aid the production process of other sectors."
+ },
+ {
+  "chapterId": "sectors-of-the-indian-economy",
+  "prompt": "What does GDP measure?",
+  "options": [
+   "The value of all goods and services, including intermediate ones, sold in a year",
+   "The total value of goods exported by a country in a year",
+   "The total income earned by the government in a year",
+   "The value of all final goods and services produced within a country in a particular year"
+  ],
+  "answer": "The value of all final goods and services produced within a country in a particular year",
+  "explanation": "GDP is the value of all final goods and services produced within a country in a year."
+ },
+ {
+  "chapterId": "sectors-of-the-indian-economy",
+  "prompt": "What are intermediate goods?",
+  "options": [
+   "Goods bought by consumers for their own use",
+   "Goods exported to other countries",
+   "Goods used up in producing final goods and services",
+   "Goods produced only by the government"
+  ],
+  "answer": "Goods used up in producing final goods and services",
+  "explanation": "Intermediate goods, such as wheat used to make flour, are used up in producing final goods."
+ },
+ {
+  "chapterId": "sectors-of-the-indian-economy",
+  "prompt": "Why are only final goods and services counted while calculating GDP?",
+  "options": [
+   "Because intermediate goods are never produced in a country",
+   "To avoid double counting, as the value of intermediate goods is already in the final goods",
+   "Because intermediate goods have no value",
+   "Because final goods are always produced by the government"
+  ],
+  "answer": "To avoid double counting, as the value of intermediate goods is already in the final goods",
+  "explanation": "Counting intermediate goods as well would count the same value many times."
+ },
+ {
+  "chapterId": "sectors-of-the-indian-economy",
+  "prompt": "In developed countries, which sequence describes the historical change in the sector that contributed most to production and employment?",
+  "options": [
+   "Primary, then secondary, then tertiary",
+   "Tertiary, then secondary, then primary",
+   "Secondary, then primary, then tertiary",
+   "Primary, then tertiary, then secondary"
+  ],
+  "answer": "Primary, then secondary, then tertiary",
+  "explanation": "Over time agriculture gave way to industry, and later services became most important."
+ },
+ {
+  "chapterId": "sectors-of-the-indian-economy",
+  "prompt": "Which sector has grown the most and become the largest producing sector in India's GDP?",
+  "options": [
+   "Primary sector",
+   "Secondary sector",
+   "Public sector",
+   "Tertiary sector"
+  ],
+  "answer": "Tertiary sector",
+  "explanation": "In India the tertiary sector has grown fastest and now contributes the largest share of GDP."
+ },
+ {
+  "chapterId": "sectors-of-the-indian-economy",
+  "prompt": "In India, which sector employs the largest number of people?",
+  "options": [
+   "Secondary sector",
+   "Tertiary sector",
+   "Primary sector",
+   "Manufacturing and services equally"
+  ],
+  "answer": "Primary sector",
+  "explanation": "Although its share in GDP has fallen, most Indian workers are still employed in agriculture."
+ },
+ {
+  "chapterId": "sectors-of-the-indian-economy",
+  "prompt": "Five members of a farming family all work on a small plot where two people could do all the work. What is this situation called?",
+  "options": [
+   "Seasonal unemployment",
+   "Disguised unemployment",
+   "Open unemployment",
+   "Frictional unemployment"
+  ],
+  "answer": "Disguised unemployment",
+  "explanation": "People seem employed but their removal would not reduce output; this is disguised unemployment or underemployment."
+ },
+ {
+  "chapterId": "sectors-of-the-indian-economy",
+  "prompt": "Which feature is typical of jobs in the organised sector?",
+  "options": [
+   "Secure jobs with paid leave and other benefits",
+   "Daily-wage work with no paid leave",
+   "Irregular work with no fixed terms",
+   "Work that is outside government rules"
+  ],
+  "answer": "Secure jobs with paid leave and other benefits",
+  "explanation": "Organised sector jobs are regular and come with benefits like paid leave, provident fund and gratuity."
+ },
+ {
+  "chapterId": "sectors-of-the-indian-economy",
+  "prompt": "Which description fits the unorganised sector?",
+  "options": [
+   "Enterprises registered with the government that follow rules",
+   "Units that must follow laws such as the Factories Act",
+   "Businesses owned only by the government",
+   "Small and scattered units, largely outside government control"
+  ],
+  "answer": "Small and scattered units, largely outside government control",
+  "explanation": "The unorganised sector has small, scattered units largely outside government control, with low-paid, irregular jobs."
+ },
+ {
+  "chapterId": "sectors-of-the-indian-economy",
+  "prompt": "Under the Mahatma Gandhi National Rural Employment Guarantee Act 2005, how many days of work per year are guaranteed to every rural household that asks for it?",
+  "options": [
+   "50 days",
+   "150 days",
+   "100 days",
+   "200 days"
+  ],
+  "answer": "100 days",
+  "explanation": "The Act guarantees 100 days of employment in a year to rural households."
+ },
+ {
+  "chapterId": "sectors-of-the-indian-economy",
+  "prompt": "Under NREGA 2005, what happens if the government fails to provide employment to those who ask for it?",
+  "options": [
+   "The workers lose their right to apply again",
+   "The government must pay unemployment allowances",
+   "The workers must pay a fine to the government",
+   "The scheme is cancelled in that district"
+  ],
+  "answer": "The government must pay unemployment allowances",
+  "explanation": "NREGA provides that people are paid unemployment allowances if work is not given."
+ },
+ {
+  "chapterId": "sectors-of-the-indian-economy",
+  "prompt": "Which of the following is an example of a public sector enterprise?",
+  "options": [
+   "Indian Railways",
+   "Tata Iron and Steel Company (TISCO)",
+   "Reliance Industries Limited",
+   "Tata Motors"
+  ],
+  "answer": "Indian Railways",
+  "explanation": "In the public sector the government owns the assets; Railways is a standard example."
+ },
+ {
+  "chapterId": "sectors-of-the-indian-economy",
+  "prompt": "Which of these is one reason for the growing importance of the tertiary sector in India?",
+  "options": [
+   "Demand for services falls as people's incomes rise",
+   "Primary and secondary sectors do not use any services",
+   "The government has banned new factories",
+   "Growth of agriculture and industry raises demand for services like transport and trade"
+  ],
+  "answer": "Growth of agriculture and industry raises demand for services like transport and trade",
+  "explanation": "Development of agriculture and industry increases the demand for services such as transport, trade and storage."
+ },
+ {
+  "chapterId": "sectors-of-the-indian-economy",
+  "prompt": "Which of the following could help create more employment in rural areas, according to NCERT?",
+  "options": [
+   "Closing small village industries",
+   "Reducing the supply of agricultural credit",
+   "Building dams and canals so that more land can be irrigated and cropped",
+   "Stopping the building of roads and storage facilities"
+  ],
+  "answer": "Building dams and canals so that more land can be irrigated and cropped",
+  "explanation": "More irrigation allows more cropping and work, and so reduces underemployment."
+ },
+ {
+  "chapterId": "sectors-of-the-indian-economy",
+  "prompt": "What kind of support do small farmers in the unorganised sector need, according to NCERT?",
+  "options": [
+   "Permanent government jobs for all family members",
+   "Timely supply of seeds and credit, along with storage and marketing facilities",
+   "Reservation of seats in factories",
+   "Exemption from all taxes on land"
+  ],
+  "answer": "Timely supply of seeds and credit, along with storage and marketing facilities",
+  "explanation": "NCERT says small farmers need timely inputs, credit, storage and marketing outlets."
+ },
+ {
+  "chapterId": "money-and-credit",
+  "prompt": "In a barter system, what must happen for an exchange to take place?",
+  "options": [
+   "Each person must have what the other wants and be willing to exchange it",
+   "Both persons must accept payment in coins",
+   "A bank must supervise the exchange",
+   "Both persons must want to sell the same good"
+  ],
+  "answer": "Each person must have what the other wants and be willing to exchange it",
+  "explanation": "This is the double coincidence of wants, which makes barter difficult."
+ },
+ {
+  "chapterId": "money-and-credit",
+  "prompt": "How does money solve the problem of the double coincidence of wants?",
+  "options": [
+   "It acts as a type of debt owed by the buyer",
+   "It acts as a form of tax paid to the state",
+   "It makes selling and buying of goods unnecessary",
+   "It acts as a medium of exchange accepted by everyone"
+  ],
+  "answer": "It acts as a medium of exchange accepted by everyone",
+  "explanation": "Money is the intermediate step that removes the need for a double coincidence of wants."
+ },
+ {
+  "chapterId": "money-and-credit",
+  "prompt": "Which are the modern forms of money?",
+  "options": [
+   "Gold and silver coins and grain",
+   "Share certificates and bonds",
+   "Currency and deposits with banks",
+   "Land and buildings"
+  ],
+  "answer": "Currency and deposits with banks",
+  "explanation": "NCERT says modern forms of money include currency (notes and coins) and deposits with banks."
+ },
+ {
+  "chapterId": "money-and-credit",
+  "prompt": "Why are currency notes accepted as a medium of exchange?",
+  "options": [
+   "The paper they are printed on is very valuable",
+   "They are authorised by the government of the country",
+   "They can be exchanged for gold at any bank",
+   "Private traders agree on their value every year"
+  ],
+  "answer": "They are authorised by the government of the country",
+  "explanation": "Currency is accepted because it is authorised by the government, not because of its own value."
+ },
+ {
+  "chapterId": "money-and-credit",
+  "prompt": "Which institution issues currency notes in India on behalf of the central government?",
+  "options": [
+   "Reserve Bank of India",
+   "State Bank of India",
+   "Ministry of Commerce",
+   "Any commercial bank"
+  ],
+  "answer": "Reserve Bank of India",
+  "explanation": "In India the RBI issues currency notes on behalf of the central government."
+ },
+ {
+  "chapterId": "money-and-credit",
+  "prompt": "Why is the Indian rupee called legal tender in India?",
+  "options": [
+   "Only banks are allowed to accept rupees",
+   "Rupees can be used only to pay government dues",
+   "Rupees are accepted only in cities",
+   "The law says no one can legally refuse a payment made in rupees"
+  ],
+  "answer": "The law says no one can legally refuse a payment made in rupees",
+  "explanation": "Under Indian law, no individual can refuse a payment made in rupees."
+ },
+ {
+  "chapterId": "money-and-credit",
+  "prompt": "Why are deposits in bank accounts called demand deposits?",
+  "options": [
+   "Banks demand extra interest on them",
+   "They can be withdrawn only after a fixed period",
+   "They can be withdrawn from the bank on demand",
+   "The government demands them from banks"
+  ],
+  "answer": "They can be withdrawn from the bank on demand",
+  "explanation": "Account holders can demand their money back whenever needed."
+ },
+ {
+  "chapterId": "money-and-credit",
+  "prompt": "What is a cheque?",
+  "options": [
+   "A note issued by the RBI in place of currency",
+   "A paper instructing the bank to pay a specific amount from one's account to the person named on it",
+   "A document promising to repay a loan with interest",
+   "A paper giving the bank the right to sell one's land"
+  ],
+  "answer": "A paper instructing the bank to pay a specific amount from one's account to the person named on it",
+  "explanation": "A cheque is an instruction to the bank to pay a given sum from the account of the person issuing it."
+ },
+ {
+  "chapterId": "money-and-credit",
+  "prompt": "Why are demand deposits accepted as money even though they are not currency?",
+  "options": [
+   "Payments can be made directly through cheques without cash",
+   "Banks print them as paper notes",
+   "They are declared legal tender by law",
+   "They always earn a fixed rate of interest"
+  ],
+  "answer": "Payments can be made directly through cheques without cash",
+  "explanation": "Cheques allow payment from a bank deposit without using cash, so such deposits work as money."
+ },
+ {
+  "chapterId": "money-and-credit",
+  "prompt": "How do banks mainly earn a profit?",
+  "options": [
+   "They charge depositors a fee on each cheque only",
+   "They print currency and sell it to the public",
+   "They receive a fixed share of the government's taxes",
+   "They charge a higher interest on loans than the interest they pay on deposits"
+  ],
+  "answer": "They charge a higher interest on loans than the interest they pay on deposits",
+  "explanation": "The difference between interest on loans and interest on deposits is the main income of banks."
+ },
+ {
+  "chapterId": "money-and-credit",
+  "prompt": "Which statement about the formal sector of loans is correct?",
+  "options": [
+   "Their lenders can charge any interest rate they like",
+   "No organisation controls how they lend",
+   "Their lending activities are supervised by the Reserve Bank of India",
+   "They include moneylenders and traders"
+  ],
+  "answer": "Their lending activities are supervised by the Reserve Bank of India",
+  "explanation": "The RBI monitors banks and cooperatives, unlike informal lenders who are not supervised."
+ },
+ {
+  "chapterId": "money-and-credit",
+  "prompt": "Which of the following are informal sources of credit?",
+  "options": [
+   "Commercial banks and cooperatives",
+   "Moneylenders, traders and relatives",
+   "The Reserve Bank of India and its branches",
+   "Public sector banks"
+  ],
+  "answer": "Moneylenders, traders and relatives",
+  "explanation": "Banks and cooperatives are formal; moneylenders, traders, employers and relatives are informal."
+ },
+ {
+  "chapterId": "money-and-credit",
+  "prompt": "Compared with formal sources, the interest rate charged by informal lenders is generally",
+  "options": [
+   "Much higher",
+   "Much lower",
+   "Exactly the same",
+   "Fixed by the RBI"
+  ],
+  "answer": "Much higher",
+  "explanation": "Informal lenders are not supervised and usually charge a much higher interest rate."
+ },
+ {
+  "chapterId": "money-and-credit",
+  "prompt": "Which of the following is NOT one of the terms of credit?",
+  "options": [
+   "Interest rate",
+   "Collateral",
+   "Mode of repayment",
+   "Rate of GDP growth"
+  ],
+  "answer": "Rate of GDP growth",
+  "explanation": "Terms of credit include interest rate, collateral, documentation requirement and mode of repayment."
+ },
+ {
+  "chapterId": "money-and-credit",
+  "prompt": "What is collateral?",
+  "options": [
+   "The interest paid on a loan each year",
+   "A document listing the repayment instalments",
+   "An asset owned by the borrower, used as a guarantee until the loan is repaid",
+   "A loan taken from friends without any interest"
+  ],
+  "answer": "An asset owned by the borrower, used as a guarantee until the loan is repaid",
+  "explanation": "If the borrower fails to repay, the lender can sell the collateral to recover the loan."
+ },
+ {
+  "chapterId": "money-and-credit",
+  "prompt": "What is a debt trap?",
+  "options": [
+   "A loan given at zero interest to the poor",
+   "A situation in which credit pushes the borrower into a position from which recovery is very difficult",
+   "A bank rule that every loan needs collateral",
+   "A loan that is repaid before the due date"
+  ],
+  "answer": "A situation in which credit pushes the borrower into a position from which recovery is very difficult",
+  "explanation": "In a debt trap the borrower cannot repay and ends up worse off than before."
+ },
+ {
+  "chapterId": "money-and-credit",
+  "prompt": "In which country is the Grameen Bank, known for giving loans to the rural poor at reasonable rates, located?",
+  "options": [
+   "Bangladesh",
+   "Nepal",
+   "Sri Lanka",
+   "Pakistan"
+  ],
+  "answer": "Bangladesh",
+  "explanation": "Grameen Bank of Bangladesh is NCERT's example of providing credit to the poor at reasonable rates."
+ },
+ {
+  "chapterId": "money-and-credit",
+  "prompt": "How many members does a typical Self Help Group have, according to NCERT?",
+  "options": [
+   "5 to 8",
+   "50 to 60",
+   "100 to 120",
+   "15 to 20"
+  ],
+  "answer": "15 to 20",
+  "explanation": "A Self Help Group usually has 15-20 members from a neighbourhood who save regularly."
+ },
+ {
+  "chapterId": "money-and-credit",
+  "prompt": "When a Self Help Group saves regularly and applies for a bank loan, in whose name is the loan sanctioned?",
+  "options": [
+   "In the name of its oldest member",
+   "In the name of the village head",
+   "In the name of the group",
+   "In the name of the bank manager"
+  ],
+  "answer": "In the name of the group",
+  "explanation": "Bank loans to Self Help Groups are sanctioned in the name of the group."
+ },
+ {
+  "chapterId": "globalisation",
+  "prompt": "What is globalisation?",
+  "options": [
+   "A policy of closing the borders to all foreign goods",
+   "The process of rapid integration or interconnection between countries",
+   "Government control over all industries in a country",
+   "The movement of people from villages to cities"
+  ],
+  "answer": "The process of rapid integration or interconnection between countries",
+  "explanation": "Globalisation is the rapid integration between countries, through trade, investment and technology."
+ },
+ {
+  "chapterId": "globalisation",
+  "prompt": "What is a multinational corporation (MNC)?",
+  "options": [
+   "A company that owns or controls production in more than one nation",
+   "A company that sells goods only in foreign markets",
+   "A company owned jointly by several governments",
+   "A company that produces only for its home market"
+  ],
+  "answer": "A company that owns or controls production in more than one nation",
+  "explanation": "An MNC owns or controls production in more than one country."
+ },
+ {
+  "chapterId": "globalisation",
+  "prompt": "Why do MNCs set up production in a particular region?",
+  "options": [
+   "Wages are very high and labour unions are strong",
+   "There are no other firms and no government rules",
+   "Raw materials must be imported from far away",
+   "It is close to markets and has low-cost labour and favourable government policies"
+  ],
+  "answer": "It is close to markets and has low-cost labour and favourable government policies",
+  "explanation": "MNCs look for nearness to markets, cheap skilled and unskilled labour, and supportive policies."
+ },
+ {
+  "chapterId": "globalisation",
+  "prompt": "What is the money spent by MNCs to buy land, buildings, machines and equipment in another country called?",
+  "options": [
+   "Foreign aid",
+   "Import duty",
+   "Foreign investment",
+   "Export subsidy"
+  ],
+  "answer": "Foreign investment",
+  "explanation": "Investment made by MNCs in assets abroad is called foreign investment."
+ },
+ {
+  "chapterId": "globalisation",
+  "prompt": "What do local companies gain from joint production with an MNC?",
+  "options": [
+   "Protection from every kind of competition",
+   "Money for additional investment and the latest technology",
+   "Full control over the MNC's profits",
+   "Freedom from paying any taxes"
+  ],
+  "answer": "Money for additional investment and the latest technology",
+  "explanation": "In joint ventures MNCs can provide funds and latest technology, and local firms bring local knowledge."
+ },
+ {
+  "chapterId": "globalisation",
+  "prompt": "Which of the following is an example of an MNC buying up a local company?",
+  "options": [
+   "Cargill Foods buying over Parakh Foods",
+   "Ford Motors building its own plant near Chennai",
+   "Indian garment makers exporting clothes abroad",
+   "A local shop selling imported chocolates"
+  ],
+  "answer": "Cargill Foods buying over Parakh Foods",
+  "explanation": "NCERT gives Cargill Foods buying Parakh Foods as an example of MNCs acquiring local companies."
+ },
+ {
+  "chapterId": "globalisation",
+  "prompt": "How have improvements in transport technology helped globalisation?",
+  "options": [
+   "They made all imported goods free of tax",
+   "They banned the import of foreign goods",
+   "They removed the need for foreign trade",
+   "They lowered the cost and time of moving goods over long distances"
+  ],
+  "answer": "They lowered the cost and time of moving goods over long distances",
+  "explanation": "Better transport, such as containers, made long-distance movement of goods faster and cheaper."
+ },
+ {
+  "chapterId": "globalisation",
+  "prompt": "Which advances in technology have helped to spread production across countries through faster communication?",
+  "options": [
+   "Tariffs, quotas and licences",
+   "Ploughs and tractors",
+   "Telecommunications, computers and the internet",
+   "Quotas on imports"
+  ],
+  "answer": "Telecommunications, computers and the internet",
+  "explanation": "Information and communication technology allows production and services to be coordinated across countries."
+ },
+ {
+  "chapterId": "globalisation",
+  "prompt": "What is a tax on imports called?",
+  "options": [
+   "Quota",
+   "Tariff",
+   "Subsidy",
+   "Dividend"
+  ],
+  "answer": "Tariff",
+  "explanation": "A tax on imports is a trade barrier known as a tariff."
+ },
+ {
+  "chapterId": "globalisation",
+  "prompt": "What is a quota on imports?",
+  "options": [
+   "A limit on the number of goods that can be imported",
+   "A tax on each imported good",
+   "A payment given to exporters by the government",
+   "A ban on all exports"
+  ],
+  "answer": "A limit on the number of goods that can be imported",
+  "explanation": "A quota sets a limit on how much of a good can be imported."
+ },
+ {
+  "chapterId": "globalisation",
+  "prompt": "What is the removal of barriers or restrictions set by the government on trade and investment called?",
+  "options": [
+   "Nationalisation",
+   "Taxation",
+   "Rationing",
+   "Liberalisation"
+  ],
+  "answer": "Liberalisation",
+  "explanation": "Liberalisation means freeing trade and investment from government-imposed restrictions."
+ },
+ {
+  "chapterId": "globalisation",
+  "prompt": "Around which year did India begin large-scale liberalisation of its trade and investment policies?",
+  "options": [
+   "1947",
+   "1965",
+   "1991",
+   "2005"
+  ],
+  "answer": "1991",
+  "explanation": "India removed many barriers to foreign trade and investment from around 1991."
+ },
+ {
+  "chapterId": "globalisation",
+  "prompt": "Why did India place barriers on foreign trade and investment after Independence?",
+  "options": [
+   "To attract more MNCs into the country",
+   "To protect domestic producers from foreign competition",
+   "To make imported goods cheaper",
+   "To end all domestic production"
+  ],
+  "answer": "To protect domestic producers from foreign competition",
+  "explanation": "Barriers were placed so that Indian producers could develop without being hurt by foreign competition."
+ },
+ {
+  "chapterId": "globalisation",
+  "prompt": "Which statement about Special Economic Zones (SEZs) is correct?",
+  "options": [
+   "Firms in them get world-class facilities and need not pay taxes for an initial period of five years",
+   "Firms in them must pay double taxes for the first five years",
+   "They are areas closed to foreign companies",
+   "They are areas where only the government can set up units"
+  ],
+  "answer": "Firms in them get world-class facilities and need not pay taxes for an initial period of five years",
+  "explanation": "SEZs offer world-class facilities and a tax holiday of an initial five years to attract investment."
+ },
+ {
+  "chapterId": "globalisation",
+  "prompt": "How does foreign trade help producers?",
+  "options": [
+   "It stops them from selling abroad",
+   "It forces them to sell only to the government",
+   "It limits them to a single buyer",
+   "It lets them reach markets beyond their own country"
+  ],
+  "answer": "It lets them reach markets beyond their own country",
+  "explanation": "Foreign trade lets producers sell beyond domestic markets, and buyers get a wider choice of goods."
+ },
+ {
+  "chapterId": "globalisation",
+  "prompt": "As a result of foreign trade, what happens to the prices of the same goods in different countries?",
+  "options": [
+   "They become more different",
+   "They stay fixed for years",
+   "They tend to become similar",
+   "They double in every country"
+  ],
+  "answer": "They tend to become similar",
+  "explanation": "Foreign trade connects markets, so prices of similar goods in different countries tend to become equal."
+ },
+ {
+  "chapterId": "globalisation",
+  "prompt": "Ford Motors, which set up a large plant near Chennai, is a company of which country?",
+  "options": [
+   "Japan",
+   "The United States of America",
+   "Germany",
+   "The United Kingdom"
+  ],
+  "answer": "The United States of America",
+  "explanation": "NCERT describes Ford Motors as an American MNC that set up a plant near Chennai."
+ },
+ {
+  "chapterId": "globalisation",
+  "prompt": "Large MNCs place orders for goods like garments and footwear with small producers. What do the MNCs then do?",
+  "options": [
+   "Sell the goods under their own brand names",
+   "Destroy the goods to keep prices high",
+   "Hand the goods over to the government",
+   "Use the goods only inside the producers' country"
+  ],
+  "answer": "Sell the goods under their own brand names",
+  "explanation": "MNCs get goods made cheaply by small producers and sell them under their own brands."
+ },
+ {
+  "chapterId": "globalisation",
+  "prompt": "Why does a government use trade barriers?",
+  "options": [
+   "To fix the price of every domestic good",
+   "To stop all domestic firms from exporting",
+   "To make MNCs leave the country",
+   "To increase or decrease foreign trade and decide what and how much comes into the country"
+  ],
+  "answer": "To increase or decrease foreign trade and decide what and how much comes into the country",
+  "explanation": "Trade barriers let governments regulate the volume and kind of foreign trade."
+ }
+]

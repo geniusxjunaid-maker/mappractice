@@ -1,0 +1,686 @@
+[
+ {
+  "chapterId": "power-sharing",
+  "prompt": "Approximately what percentage of Sri Lanka's population consists of Sinhala-speakers?",
+  "options": [
+   "59%",
+   "74%",
+   "18%",
+   "40%"
+  ],
+  "answer": "74%",
+  "explanation": "NCERT states that Sinhala-speakers form about 74 per cent of Sri Lanka's population and Tamil-speakers about 18 per cent."
+ },
+ {
+  "chapterId": "power-sharing",
+  "prompt": "In Belgium, which rule applies to the Central Government regarding its ministers?",
+  "options": [
+   "Dutch-speaking ministers must always outnumber French-speaking ones",
+   "Only the German-speaking community may appoint ministers",
+   "All ministers are chosen from the Brussels region alone",
+   "The number of Dutch-speaking and French-speaking ministers is equal"
+  ],
+  "answer": "The number of Dutch-speaking and French-speaking ministers is equal",
+  "explanation": "Belgian leaders gave equal representation to the two major communities in the Central Government to accommodate both."
+ },
+ {
+  "chapterId": "power-sharing",
+  "prompt": "Which language is spoken by about 80 per cent of the people in Brussels, the capital of Belgium?",
+  "options": [
+   "French",
+   "Dutch",
+   "German",
+   "English"
+  ],
+  "answer": "French",
+  "explanation": "In Brussels, 80 per cent of the people speak French and 20 per cent speak Dutch, which is why the Dutch-speaking community felt insecure."
+ },
+ {
+  "chapterId": "power-sharing",
+  "prompt": "In what year did Sri Lanka become an independent country, as mentioned in NCERT?",
+  "options": [
+   "1947",
+   "1956",
+   "1948",
+   "1935"
+  ],
+  "answer": "1948",
+  "explanation": "Sri Lanka became independent in 1948; the later majoritarian measures led to tensions between Sinhala and Tamil communities."
+ },
+ {
+  "chapterId": "power-sharing",
+  "prompt": "Reserved constituencies in assemblies and Parliament for socially weaker sections are an example of power being shared among:",
+  "options": [
+   "Different organs of government",
+   "Different social groups",
+   "Different levels of government",
+   "Competing political parties"
+  ],
+  "answer": "Different social groups",
+  "explanation": "NCERT describes this reservation as power sharing among different social groups such as religious and linguistic communities."
+ },
+ {
+  "chapterId": "power-sharing",
+  "prompt": "The division of power between the central government and the state governments is called:",
+  "options": [
+   "Vertical division of power",
+   "Horizontal division of power",
+   "Community government",
+   "Coalition government"
+  ],
+  "answer": "Vertical division of power",
+  "explanation": "Power shared among governments at different levels (Union, State, local) is vertical division of power."
+ },
+ {
+  "chapterId": "federalism",
+  "prompt": "Which of the following is an example of a 'coming together' federation?",
+  "options": [
+   "India",
+   "Spain",
+   "Australia",
+   "Belgium"
+  ],
+  "answer": "Australia",
+  "explanation": "The USA, Switzerland and Australia are coming-together federations, while India, Spain and Belgium are holding-together federations."
+ },
+ {
+  "chapterId": "federalism",
+  "prompt": "Which of these states was created to recognise differences of culture, ethnicity or geography rather than language?",
+  "options": [
+   "Kerala",
+   "Uttarakhand",
+   "Karnataka",
+   "Gujarat"
+  ],
+  "answer": "Uttarakhand",
+  "explanation": "NCERT lists Nagaland, Uttarakhand and Jharkhand as states created on grounds of culture, ethnicity or geography, not language."
+ },
+ {
+  "chapterId": "federalism",
+  "prompt": "Hindi is the mother tongue of roughly what share of India's people, according to NCERT?",
+  "options": [
+   "About 25 per cent",
+   "About 55 per cent",
+   "About 70 per cent",
+   "About 40 per cent"
+  ],
+  "answer": "About 40 per cent",
+  "explanation": "Only about 40 per cent of Indians have Hindi as their mother tongue, so the Constitution did not give Hindi the status of national language."
+ },
+ {
+  "chapterId": "federalism",
+  "prompt": "What status does the Indian Constitution give to the Hindi language?",
+  "options": [
+   "Official language, but not a national language",
+   "The only national language",
+   "The only language of the courts",
+   "A regional language of the northern states only"
+  ],
+  "answer": "Official language, but not a national language",
+  "explanation": "The Constitution did not give any one language the status of national language; Hindi is the official language."
+ },
+ {
+  "chapterId": "federalism",
+  "prompt": "Who are the members of the Gram Sabha?",
+  "options": [
+   "Only the elected Panchayat members",
+   "All the voters in the village",
+   "Only the Sarpanch and officials",
+   "Only the landowners of the village"
+  ],
+  "answer": "All the voters in the village",
+  "explanation": "The Gram Sabha consists of all voters in the area of a Gram Panchayat and meets to review its working."
+ },
+ {
+  "chapterId": "federalism",
+  "prompt": "Which term describes giving power from the Central and State governments to local governments?",
+  "options": [
+   "Centralisation",
+   "Secession",
+   "Decentralisation",
+   "Federation of states"
+  ],
+  "answer": "Decentralisation",
+  "explanation": "NCERT defines decentralisation as taking power from Central and State governments and giving it to local governments."
+ },
+ {
+  "chapterId": "federalism",
+  "prompt": "Which problem with local governments existed before the constitutional amendment of 1992?",
+  "options": [
+   "Elections to local bodies were not held regularly",
+   "They had too many reserved seats",
+   "They controlled the Union List subjects",
+   "They were run directly by the President"
+  ],
+  "answer": "Elections to local bodies were not held regularly",
+  "explanation": "Before 1992, local government elections were not held regularly and local bodies had no real powers or resources."
+ },
+ {
+  "chapterId": "federalism",
+  "prompt": "Which of these is a Union Territory of India?",
+  "options": [
+   "Goa",
+   "Sikkim",
+   "Meghalaya",
+   "Lakshadweep"
+  ],
+  "answer": "Lakshadweep",
+  "explanation": "NCERT mentions Chandigarh, Lakshadweep and the capital Delhi as areas too small to become states, run by the Central Government."
+ },
+ {
+  "chapterId": "federalism",
+  "prompt": "In a federation, the fundamental provisions of the Constitution can be changed only with:",
+  "options": [
+   "The consent of both levels of government",
+   "The approval of the Supreme Court alone",
+   "The decision of the central government alone",
+   "A vote of the local governments"
+  ],
+  "answer": "The consent of both levels of government",
+  "explanation": "One level of government cannot unilaterally change the fundamental provisions; changes need consent of both levels."
+ },
+ {
+  "chapterId": "federalism",
+  "prompt": "What happened to federalism in India after the 1990s?",
+  "options": [
+   "States lost many powers to the Union Government",
+   "Regional parties and coalition governments made the Union Government share power with states",
+   "Local governments were abolished",
+   "The Concurrent List was removed"
+  ],
+  "answer": "Regional parties and coalition governments made the Union Government share power with states",
+  "explanation": "The rise of regional parties and coalition governments forced the Union Government to respect state autonomy, strengthening federalism."
+ },
+ {
+  "chapterId": "gender-religion-caste",
+  "prompt": "The sexual division of labour refers to a system in which:",
+  "options": [
+   "Most household work is done by women while men work outside the home",
+   "Men and women share household work equally",
+   "Women are not allowed to work outside the home by law",
+   "Men are paid less than women for the same work"
+  ],
+  "answer": "Most household work is done by women while men work outside the home",
+  "explanation": "NCERT says that women do most of the household work while men mostly do work outside the home."
+ },
+ {
+  "chapterId": "gender-religion-caste",
+  "prompt": "What was a major demand of the early feminist movements in different countries?",
+  "options": [
+   "Free education for all children",
+   "Abolition of private property",
+   "The right to vote for women",
+   "Reservation in government jobs for minorities"
+  ],
+  "answer": "The right to vote for women",
+  "explanation": "Early women's movements agitated for the right to vote, and later for better education, careers and equality in family life."
+ },
+ {
+  "chapterId": "gender-religion-caste",
+  "prompt": "According to NCERT, how much longer does an average Indian woman work each day than an average man?",
+  "options": [
+   "About three hours",
+   "About one hour",
+   "About half an hour",
+   "She works the same hours"
+  ],
+  "answer": "About one hour",
+  "explanation": "An average Indian woman works one hour more than an average man every day, but much of her work is unpaid."
+ },
+ {
+  "chapterId": "gender-religion-caste",
+  "prompt": "The Equal Wages Act provides that:",
+  "options": [
+   "Women must be paid more than men",
+   "Only women can work in factories",
+   "Wages are fixed by the Panchayat",
+   "Equal wages should be paid for equal work"
+  ],
+  "answer": "Equal wages should be paid for equal work",
+  "explanation": "The Equal Wages Act demands equal pay for equal work for both men and women, though discrimination persists in practice."
+ },
+ {
+  "chapterId": "gender-religion-caste",
+  "prompt": "Which practice is cited by NCERT as a cause of the declining child sex ratio in India?",
+  "options": [
+   "Sex-selective abortion",
+   "Lack of schools in cities",
+   "Migration to foreign countries",
+   "Increase in marriages"
+  ],
+  "answer": "Sex-selective abortion",
+  "explanation": "Sex-selective abortion, driven by preference for sons, has led to a falling proportion of girl children."
+ },
+ {
+  "chapterId": "gender-religion-caste",
+  "prompt": "In which group of countries is women's participation in public life very high?",
+  "options": [
+   "India, Pakistan and Sri Lanka",
+   "Sweden, Norway and Finland",
+   "Saudi Arabia, Iran and Iraq",
+   "China, Nepal and Bhutan"
+  ],
+  "answer": "Sweden, Norway and Finland",
+  "explanation": "NCERT notes that in Scandinavian countries like Sweden, Norway and Finland, women's participation in public life is very high."
+ },
+ {
+  "chapterId": "gender-religion-caste",
+  "prompt": "Women's organisations have demanded reservation of what share of seats for women in Parliament and State Assemblies?",
+  "options": [
+   "One-third",
+   "One-fourth",
+   "One-half",
+   "One-tenth"
+  ],
+  "answer": "One-third",
+  "explanation": "Women's organisations demand one-third reservation in legislatures, similar to the reservation in local bodies."
+ },
+ {
+  "chapterId": "gender-religion-caste",
+  "prompt": "Communalism is based on the belief that:",
+  "options": [
+   "All religions should be treated alike by the state",
+   "Caste should decide who can vote",
+   "Religion is the principal basis of social community",
+   "Language is the basis of a nation"
+  ],
+  "answer": "Religion is the principal basis of social community",
+  "explanation": "Communalism holds that religion is the main basis of social community, and followers of different religions cannot live as equals."
+ },
+ {
+  "chapterId": "gender-religion-caste",
+  "prompt": "What is the most common expression of communalism in everyday life?",
+  "options": [
+   "Religious prejudices, stereotypes and belief in the superiority of one's religion",
+   "Violent riots between communities",
+   "Formation of separate religious states",
+   "Banning of religious festivals"
+  ],
+  "answer": "Religious prejudices, stereotypes and belief in the superiority of one's religion",
+  "explanation": "NCERT says communalism is commonly seen in everyday beliefs such as prejudices and the belief that one's religion is superior."
+ },
+ {
+  "chapterId": "gender-religion-caste",
+  "prompt": "Some of the worst communal violence in the subcontinent took place during:",
+  "options": [
+   "The Quit India Movement",
+   "The Partition of India and Pakistan",
+   "The first general election of 1952",
+   "The framing of the Constitution"
+  ],
+  "answer": "The Partition of India and Pakistan",
+  "explanation": "NCERT cites the Partition as an example of communalism taking its most ugly form, in riots and massacres."
+ },
+ {
+  "chapterId": "gender-religion-caste",
+  "prompt": "Which country's Constitution gives Buddhism a special place?",
+  "options": [
+   "India",
+   "Pakistan",
+   "England",
+   "Sri Lanka"
+  ],
+  "answer": "Sri Lanka",
+  "explanation": "Sri Lanka gives Buddhism the foremost place, Pakistan favours Islam and England the Christian Church, unlike secular India."
+ },
+ {
+  "chapterId": "gender-religion-caste",
+  "prompt": "Which of the following is an example of the secular Indian state intervening in religious matters to ensure equality?",
+  "options": [
+   "Giving one religion the official status",
+   "Funding only one religion's festivals",
+   "The ban on untouchability",
+   "Banning all places of worship"
+  ],
+  "answer": "The ban on untouchability",
+  "explanation": "NCERT notes that the secular state can interfere in religion to ensure equality, such as banning untouchability."
+ },
+ {
+  "chapterId": "gender-religion-caste",
+  "prompt": "Which of the following leaders worked to establish a society free of caste discrimination?",
+  "options": [
+   "Jotiba Phule",
+   "Bal Gangadhar Tilak",
+   "Subhas Chandra Bose",
+   "Lala Lajpat Rai"
+  ],
+  "answer": "Jotiba Phule",
+  "explanation": "Jotiba Phule, Gandhiji, B.R. Ambedkar and Periyar Ramaswami Naicker worked to establish a society without caste inequalities."
+ },
+ {
+  "chapterId": "gender-religion-caste",
+  "prompt": "Which development has weakened the old notions of caste hierarchy in India?",
+  "options": [
+   "Rise of caste-based marriages only",
+   "Urbanisation, growth of literacy and occupational mobility",
+   "Decline of cities",
+   "Reduction in school education"
+  ],
+  "answer": "Urbanisation, growth of literacy and occupational mobility",
+  "explanation": "NCERT lists urbanisation, literacy, education and occupational mobility as factors that weakened caste hierarchy."
+ },
+ {
+  "chapterId": "gender-religion-caste",
+  "prompt": "How does caste influence electoral politics in India when parties choose candidates?",
+  "options": [
+   "Parties keep the caste composition of the electorate in mind to win support",
+   "Candidates must belong to the largest caste by law",
+   "Caste is ignored completely by every party",
+   "The Election Commission selects candidates by caste"
+  ],
+  "answer": "Parties keep the caste composition of the electorate in mind to win support",
+  "explanation": "When parties choose candidates, they consider the caste composition of the constituency and try to win the support of different castes."
+ },
+ {
+  "chapterId": "gender-religion-caste",
+  "prompt": "Which statement about caste and elections in India is correct?",
+  "options": [
+   "Every caste votes as a single bloc for one party",
+   "Every constituency has a clear majority of one caste",
+   "More than one party may get votes from the same caste or community",
+   "Voters never consider the performance of governments"
+  ],
+  "answer": "More than one party may get votes from the same caste or community",
+  "explanation": "NCERT points out that no caste votes as a single bloc, and many parties compete for the votes of the same caste."
+ },
+ {
+  "chapterId": "gender-religion-caste",
+  "prompt": "Which of these is an example of 'politics in caste' rather than 'caste in politics'?",
+  "options": [
+   "Caste groups trying to become larger by bringing in neighbouring castes or sub-castes",
+   "Parties choosing candidates by caste",
+   "Voters supporting a party because of caste",
+   "Leaders appealing to caste sentiments in campaigns"
+  ],
+  "answer": "Caste groups trying to become larger by bringing in neighbouring castes or sub-castes",
+  "explanation": "Politics in caste means caste groups enter the political arena, expanding their base and bargaining with other groups."
+ },
+ {
+  "chapterId": "gender-religion-caste",
+  "prompt": "Which evidence does NCERT give to show that caste is not the only factor deciding elections in India?",
+  "options": [
+   "Every winning candidate belongs to the largest caste",
+   "Ruling parties and sitting MPs or MLAs often lose elections",
+   "Voters have no attachment to any party",
+   "Elections are decided by religion alone"
+  ],
+  "answer": "Ruling parties and sitting MPs or MLAs often lose elections",
+  "explanation": "Frequent defeat of ruling parties and sitting representatives shows that voters weigh performance, party loyalty and economic conditions too."
+ },
+ {
+  "chapterId": "political-parties",
+  "prompt": "What role do parties that lose elections and do not form the government play?",
+  "options": [
+   "They act as the opposition",
+   "They make the laws alone",
+   "They run the Election Commission",
+   "They become the judiciary"
+  ],
+  "answer": "They act as the opposition",
+  "explanation": "Parties that lose play the role of opposition, voicing different views and criticising the government."
+ },
+ {
+  "chapterId": "political-parties",
+  "prompt": "Which country is an example of a one-party system?",
+  "options": [
+   "United States of America",
+   "China",
+   "United Kingdom",
+   "India"
+  ],
+  "answer": "China",
+  "explanation": "In China, only one party, the Communist Party, is allowed to control and run the government."
+ },
+ {
+  "chapterId": "political-parties",
+  "prompt": "When several parties join hands to contest elections or form a government, it is called:",
+  "options": [
+   "A pressure group",
+   "A one-party system",
+   "An alliance or a front",
+   "A defection"
+  ],
+  "answer": "An alliance or a front",
+  "explanation": "NCERT calls such multi-party combinations alliances or fronts, a feature of India's multi-party system."
+ },
+ {
+  "chapterId": "political-parties",
+  "prompt": "To be recognised as a State party, a party must secure at least 6% of votes in a State Assembly election and win at least how many seats?",
+  "options": [
+   "Two seats",
+   "One seat",
+   "Four seats",
+   "Ten seats"
+  ],
+  "answer": "Two seats",
+  "explanation": "A State party needs at least 6 per cent of votes and two seats in the State Legislative Assembly."
+ },
+ {
+  "chapterId": "political-parties",
+  "prompt": "What did the Supreme Court order in order to reduce the influence of money and criminals in elections?",
+  "options": [
+   "Candidates must belong to a recognised party",
+   "Candidates must file an affidavit giving details of their property and criminal cases",
+   "Parties must stop spending money on elections",
+   "Candidates with any education are barred"
+  ],
+  "answer": "Candidates must file an affidavit giving details of their property and criminal cases",
+  "explanation": "Under this order, every candidate has to declare property and pending criminal cases to the voters."
+ },
+ {
+  "chapterId": "political-parties",
+  "prompt": "Parties favouring family members for top posts is an example of which challenge?",
+  "options": [
+   "Meaningful choice",
+   "Defection",
+   "Dynastic succession",
+   "Coalition politics"
+  ],
+  "answer": "Dynastic succession",
+  "explanation": "NCERT lists dynastic succession as a result of the lack of internal democracy in many parties."
+ },
+ {
+  "chapterId": "political-parties",
+  "prompt": "Which situation shows the challenge of lack of meaningful choice for voters?",
+  "options": [
+   "Only one party contests elections",
+   "Candidates are not allowed to campaign",
+   "Voters cannot cast their votes in secret",
+   "Different parties follow similar policies, so voters find little real difference"
+  ],
+  "answer": "Different parties follow similar policies, so voters find little real difference",
+  "explanation": "When parties have similar policies and leaders move from party to party, voters have little real choice among them."
+ },
+ {
+  "chapterId": "political-parties",
+  "prompt": "Which of these is a suggested reform to reduce the role of money in politics?",
+  "options": [
+   "State funding of elections for political parties",
+   "Banning all political rallies",
+   "Giving tickets only to wealthy candidates",
+   "Removing the Election Commission"
+  ],
+  "answer": "State funding of elections for political parties",
+  "explanation": "NCERT mentions that the government could give parties money to meet election expenses as a way to reduce the role of money."
+ },
+ {
+  "chapterId": "political-parties",
+  "prompt": "Who led the founding of the Bahujan Samaj Party in 1984?",
+  "options": [
+   "Mamata Banerjee",
+   "Kanshi Ram",
+   "Sharad Pawar",
+   "Jayaprakash Narayan"
+  ],
+  "answer": "Kanshi Ram",
+  "explanation": "The BSP was founded in 1984 under Kanshi Ram to secure power for the Bahujan samaj, including Dalits and Adivasis."
+ },
+ {
+  "chapterId": "political-parties",
+  "prompt": "In which year was the Indian National Congress founded?",
+  "options": [
+   "1885",
+   "1857",
+   "1906",
+   "1925"
+  ],
+  "answer": "1885",
+  "explanation": "The Indian National Congress, one of the oldest parties in the world, was founded in 1885."
+ },
+ {
+  "chapterId": "political-parties",
+  "prompt": "Which party was formed in 1980 and stresses cultural nationalism?",
+  "options": [
+   "Bahujan Samaj Party",
+   "Communist Party of India",
+   "Bharatiya Janata Party",
+   "Nationalist Congress Party"
+  ],
+  "answer": "Bharatiya Janata Party",
+  "explanation": "The BJP was founded in 1980 and emphasises cultural nationalism (Hindutva) and integral humanism."
+ },
+ {
+  "chapterId": "political-parties",
+  "prompt": "A political party is best described as a group of people who:",
+  "options": [
+   "Come together to contest elections and hold power in government",
+   "Work only to pressure the government on one issue",
+   "Administer the law in courts",
+   "Conduct elections for the public"
+  ],
+  "answer": "Come together to contest elections and hold power in government",
+  "explanation": "A political party seeks power by winning elections and tries to promote the collective good as per its policies."
+ },
+ {
+  "chapterId": "outcomes-of-democracy",
+  "prompt": "What does NCERT say about economic growth under dictatorships and democracies between 1950 and 2000?",
+  "options": [
+   "Democracies grew far faster than dictatorships",
+   "Dictatorships grew twice as fast",
+   "Dictatorships had a slightly higher growth rate, but the difference was small",
+   "Both grew at exactly the same rate"
+  ],
+  "answer": "Dictatorships had a slightly higher growth rate, but the difference was small",
+  "explanation": "The evidence showed a small difference in growth; the gap is much larger between rich and poor countries than between regimes."
+ },
+ {
+  "chapterId": "outcomes-of-democracy",
+  "prompt": "Which statement about economic inequality in democracies is supported by NCERT?",
+  "options": [
+   "Democracies have not been able to eliminate inequalities and a small group often enjoys a large share of income",
+   "Democracies have removed all economic inequality",
+   "Inequality exists only in dictatorships",
+   "Inequality has no effect on voters"
+  ],
+  "answer": "Democracies have not been able to eliminate inequalities and a small group often enjoys a large share of income",
+  "explanation": "NCERT says democracies are not necessarily successful in reducing economic inequality, and the poor often get a small share."
+ },
+ {
+  "chapterId": "outcomes-of-democracy",
+  "prompt": "What does NCERT say about democracy and social diversity?",
+  "options": [
+   "It must end all social differences",
+   "It can handle social differences, divisions and conflicts",
+   "It works only in socially uniform societies",
+   "It gives all power to the largest group"
+  ],
+  "answer": "It can handle social differences, divisions and conflicts",
+  "explanation": "Democracy provides the best method of living with social diversity through the ability to accommodate differences."
+ },
+ {
+  "chapterId": "outcomes-of-democracy",
+  "prompt": "How did democracy strengthen the position of disadvantaged castes in India?",
+  "options": [
+   "It strengthened their claim to equal status and equal opportunity",
+   "It banned their participation in politics",
+   "It gave them permanent control of government",
+   "It made no difference to their condition"
+  ],
+  "answer": "It strengthened their claim to equal status and equal opportunity",
+  "explanation": "NCERT says democracy has strengthened the claims of discriminated castes for equal status and dignity."
+ },
+ {
+  "chapterId": "outcomes-of-democracy",
+  "prompt": "In which year was the Right to Information Act passed in India?",
+  "options": [
+   "1992",
+   "2001",
+   "2010",
+   "2005"
+  ],
+  "answer": "2005",
+  "explanation": "The Right to Information Act, 2005 allows citizens to seek information about the functioning of the government."
+ },
+ {
+  "chapterId": "outcomes-of-democracy",
+  "prompt": "A villager wants details of how money for a village road was spent. Which law helps in getting this information?",
+  "options": [
+   "Equal Wages Act",
+   "Right to Information Act",
+   "Anti-defection law",
+   "Official Languages Act"
+  ],
+  "answer": "Right to Information Act",
+  "explanation": "The RTI Act gives citizens the right to see government documents and records to ensure transparency and accountability."
+ },
+ {
+  "chapterId": "outcomes-of-democracy",
+  "prompt": "Why is a democratic government regarded as legitimate?",
+  "options": [
+   "Because it takes decisions very quickly",
+   "Because it never makes mistakes",
+   "Because it is the people's own government",
+   "Because it is run by experts alone"
+  ],
+  "answer": "Because it is the people's own government",
+  "explanation": "NCERT argues that democracy may be slow but is legitimate as it is the people's own government."
+ },
+ {
+  "chapterId": "outcomes-of-democracy",
+  "prompt": "Why can decision-making in a democracy take more time?",
+  "options": [
+   "It involves consultation and following procedures",
+   "Citizens are not interested in decisions",
+   "Judges decide every issue",
+   "There is no accountability"
+  ],
+  "answer": "It involves consultation and following procedures",
+  "explanation": "Democratic decisions require deliberation and procedures, which can cause delay, but this ensures decisions are acceptable."
+ },
+ {
+  "chapterId": "outcomes-of-democracy",
+  "prompt": "Which factor affects the economic growth of a country according to NCERT?",
+  "options": [
+   "The number of political parties",
+   "The date of its independence",
+   "The length of its Constitution",
+   "The economic priorities adopted by the country"
+  ],
+  "answer": "The economic priorities adopted by the country",
+  "explanation": "Growth depends on population size, global situation, cooperation from other countries and economic priorities."
+ },
+ {
+  "chapterId": "outcomes-of-democracy",
+  "prompt": "Why is democracy considered better than other forms of government in correcting its mistakes?",
+  "options": [
+   "It never makes mistakes",
+   "It allows public discussion and a chance to change rulers",
+   "Rulers cannot be questioned",
+   "Mistakes are kept secret"
+  ],
+  "answer": "It allows public discussion and a chance to change rulers",
+  "explanation": "A democracy provides methods of public debate and change of rulers, so errors can be corrected."
+ },
+ {
+  "chapterId": "outcomes-of-democracy",
+  "prompt": "What allows citizens in a democracy to change rulers who do not respond to their needs?",
+  "options": [
+   "Regular elections",
+   "Court orders only",
+   "Decisions of the army",
+   "Orders of the Prime Minister"
+  ],
+  "answer": "Regular elections",
+  "explanation": "If a government is unresponsive, citizens can vote it out in the next elections, making it accountable."
+ }
+]

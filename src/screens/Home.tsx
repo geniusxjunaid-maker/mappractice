@@ -1,17 +1,18 @@
 import React from 'react';
-import { ArrowRight, Globe2, Landmark, MapPin, ScrollText, ListChecks, BarChart3 } from 'lucide-react';
+import { ArrowRight, Globe2, Landmark, MapPin, ScrollText, ListChecks, BarChart3, Coins } from 'lucide-react';
 import { Brand } from '../components/Brand';
-import { SUBJECTS, countForSubject } from '../lib/practice';
+import { SUBJECTS, SUBJECT_ORDER, countsFor } from '../lib/practice';
 import type { SubjectId } from '../types';
 
 const ICONS: Record<SubjectId, React.ComponentType<{ className?: string }>> = {
   geography: Globe2,
   history: ScrollText,
   'political-science': Landmark,
+  economics: Coins,
 };
 
 export const Home: React.FC<{ onPick: (s: SubjectId) => void }> = ({ onPick }) => {
-  const order: SubjectId[] = ['geography', 'history', 'political-science'];
+  const order = SUBJECT_ORDER;
   return (
     <main className="mx-auto max-w-6xl px-4 sm:px-6 pb-16">
       <section className="py-10 sm:py-16 flex flex-col items-center text-center gap-5">
@@ -19,15 +20,15 @@ export const Home: React.FC<{ onPick: (s: SubjectId) => void }> = ({ onPick }) =
           <Brand size="lg" />
         </div>
         <h1 className="t-h1 max-w-3xl reveal" style={{ animationDelay: '80ms' }}>
-          Practise Class 10 SST maps. <span className="text-primary">No login, no history.</span>
+          Practise Class 10 SST maps and MCQs. <span className="text-primary">No login, no history.</span>
         </h1>
         <p className="t-body1 text-on-surface-muted max-w-xl reveal" style={{ animationDelay: '160ms' }}>
-          Pick a subject and chapter, mark places on the India map, and see your score. When you
-          close the page, everything is gone.
+          Pick a subject and chapter, mark places on the India map or answer MCQs, and see your score.
+          Every test has at least 10 questions. When you close the page, everything is gone.
         </p>
       </section>
 
-      <section aria-label="Subjects" className="grid grid-cols-1 md:grid-cols-3 gap-5">
+      <section aria-label="Subjects" className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
         {order.map((id, i) => {
           const s = SUBJECTS[id];
           const Icon = ICONS[id];
@@ -49,7 +50,10 @@ export const Home: React.FC<{ onPick: (s: SubjectId) => void }> = ({ onPick }) =
               <span className="t-body2 text-on-surface-muted flex-1">{s.description}</span>
               <span className="flex items-center justify-between">
                 <span className="t-mono text-on-surface-muted">
-                  {countForSubject(id)} {s.mode === 'map' ? 'map items' : 'questions'}
+                  {(() => {
+                    const n = countsFor(id, 'all');
+                    return [n.map ? `${n.map} map items` : '', `${n.quiz} MCQs`].filter(Boolean).join(' · ');
+                  })()}
                 </span>
                 <span className="inline-flex items-center gap-1 t-btn text-primary">
                   Start <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
@@ -62,7 +66,7 @@ export const Home: React.FC<{ onPick: (s: SubjectId) => void }> = ({ onPick }) =
 
       <section aria-label="How it works" className="mt-14 grid grid-cols-1 sm:grid-cols-3 gap-5">
         {[
-          { icon: ListChecks, title: '1. Choose', body: 'Subject, chapter, how many questions.' },
+          { icon: ListChecks, title: '1. Choose', body: 'Subject, chapter, map or quiz, how many questions.' },
           { icon: MapPin, title: '2. Practise', body: 'Tap the map to mark a place, or name the marked one.' },
           { icon: BarChart3, title: '3. Review', body: 'See your score and where each answer really is.' },
         ].map((step, i) => (
@@ -77,8 +81,8 @@ export const Home: React.FC<{ onPick: (s: SubjectId) => void }> = ({ onPick }) =
       </section>
 
       <p className="t-body2 text-on-surface-muted text-center mt-12">
-        Map items follow the CBSE Class 10 prescribed list. Locations are approximate on this
-        outline map; check your school’s latest list too.
+        Chapters and map items follow the CBSE Class X Social Science syllabus 2026-27. Crop and soil
+        answers use approximate state regions. Check your school’s latest list too.
       </p>
     </main>
   );

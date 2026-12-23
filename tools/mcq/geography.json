@@ -1,0 +1,1238 @@
+[
+ {
+  "chapterId": "resources-and-development",
+  "prompt": "Resources that are found in a region but have not yet been put to use, such as wind and solar energy potential in Rajasthan and Gujarat, are called",
+  "options": [
+   "Stock resources",
+   "Developed resources",
+   "Potential resources",
+   "Reserves"
+  ],
+  "answer": "Potential resources",
+  "explanation": "Potential resources exist in a region but remain unutilised."
+ },
+ {
+  "chapterId": "resources-and-development",
+  "prompt": "The Earth Summit of 1992, which stressed sustainable development, was held at",
+  "options": [
+   "Stockholm in Sweden",
+   "Kyoto in Japan",
+   "Johannesburg in South Africa",
+   "Rio de Janeiro in Brazil"
+  ],
+  "answer": "Rio de Janeiro in Brazil",
+  "explanation": "The 1992 United Nations Conference on Environment and Development took place in Rio de Janeiro, Brazil."
+ },
+ {
+  "chapterId": "resources-and-development",
+  "prompt": "Agenda 21, adopted at the Rio Earth Summit, aims at",
+  "options": [
+   "fixing quotas on greenhouse gas emissions for all developed countries",
+   "achieving global sustainable development by combating environmental damage, poverty and disease through global cooperation",
+   "creating a single global body to own and manage resources",
+   "banning trade in all minerals and fossil fuels across the world"
+  ],
+  "answer": "achieving global sustainable development by combating environmental damage, poverty and disease through global cooperation",
+  "explanation": "Agenda 21 is a declaration to achieve sustainable development through common interests, mutual needs and shared responsibilities."
+ },
+ {
+  "chapterId": "resources-and-development",
+  "prompt": "Which statement best defines sustainable development?",
+  "options": [
+   "Development that benefits only the present generation",
+   "Development that stops the use of all natural resources",
+   "Development that does not damage the environment and does not compromise the needs of future generations",
+   "Development that focuses only on the fastest possible economic growth"
+  ],
+  "answer": "Development that does not damage the environment and does not compromise the needs of future generations",
+  "explanation": "NCERT defines it as development without harming the environment while meeting present needs without compromising future generations."
+ },
+ {
+  "chapterId": "resources-and-development",
+  "prompt": "Land that has been left uncultivated for more than five agricultural years is classified as",
+  "options": [
+   "net sown area",
+   "culturable waste land",
+   "current fallow land",
+   "barren and waste land"
+  ],
+  "answer": "culturable waste land",
+  "explanation": "Land left uncultivated for more than five years is culturable waste; current fallow is left for one year or less."
+ },
+ {
+  "chapterId": "resources-and-development",
+  "prompt": "Which soil is the most widespread and important soil of India, deposited by the Indus, Ganga and Brahmaputra river systems?",
+  "options": [
+   "Red soil",
+   "Laterite soil",
+   "Alluvial soil",
+   "Black soil"
+  ],
+  "answer": "Alluvial soil",
+  "explanation": "Alluvial soil covers the northern plains and is brought down by the three Himalayan river systems."
+ },
+ {
+  "chapterId": "resources-and-development",
+  "prompt": "The newer, more fertile alluvium with finer particles found in river valleys is known as",
+  "options": [
+   "Bhangar",
+   "Kankar",
+   "Regur",
+   "Khadar"
+  ],
+  "answer": "Khadar",
+  "explanation": "Khadar is new alluvium; bhangar is older alluvium with a higher concentration of kankar nodules."
+ },
+ {
+  "chapterId": "resources-and-development",
+  "prompt": "Black soil is considered ideal for growing cotton mainly because it",
+  "options": [
+   "is formed from the deposits of rivers",
+   "is made of fine clay and retains moisture for a long time",
+   "drains water very quickly",
+   "is rich in humus and organic matter"
+  ],
+  "answer": "is made of fine clay and retains moisture for a long time",
+  "explanation": "Black soil, also called regur, is clayey and moisture-retentive, which suits cotton."
+ },
+ {
+  "chapterId": "resources-and-development",
+  "prompt": "Red soil develops its reddish colour because of",
+  "options": [
+   "a very high proportion of humus",
+   "the deposition of silt by rivers",
+   "the diffusion of iron in crystalline and metamorphic rocks",
+   "the presence of salt and kankar layers"
+  ],
+  "answer": "the diffusion of iron in crystalline and metamorphic rocks",
+  "explanation": "Red soil is reddish due to iron diffusion in crystalline and metamorphic rocks and looks yellow when hydrated."
+ },
+ {
+  "chapterId": "resources-and-development",
+  "prompt": "The word 'laterite' is derived from the Latin word 'later', which means",
+  "options": [
+   "leaching",
+   "stone",
+   "iron",
+   "brick"
+  ],
+  "answer": "brick",
+  "explanation": "Laterite soil becomes hard like brick when it gets dry."
+ },
+ {
+  "chapterId": "resources-and-development",
+  "prompt": "Laterite soil is formed as a result of intense leaching in regions with",
+  "options": [
+   "low temperature and heavy snowfall",
+   "high temperature and heavy rainfall",
+   "low temperature and low rainfall",
+   "high temperature and scanty rainfall"
+  ],
+  "answer": "high temperature and heavy rainfall",
+  "explanation": "Heavy rains wash away nutrients, leaving laterite soil that is suitable for tea, coffee and cashew."
+ },
+ {
+  "chapterId": "resources-and-development",
+  "prompt": "Arid soils are generally unsuitable for cultivation without irrigation because they",
+  "options": [
+   "are made only of fine alluvium",
+   "are very clayey and waterlogged",
+   "are rich in humus but very acidic",
+   "are sandy, saline and lack humus and moisture"
+  ],
+  "answer": "are sandy, saline and lack humus and moisture",
+  "explanation": "Arid soils are sandy and saline with low humus, and a kankar layer limits water infiltration."
+ },
+ {
+  "chapterId": "resources-and-development",
+  "prompt": "Ploughing across a slope along contour lines to slow down the flow of water down the slope is called",
+  "options": [
+   "shelter belt farming",
+   "terrace cultivation",
+   "contour ploughing",
+   "strip cropping"
+  ],
+  "answer": "contour ploughing",
+  "explanation": "Contour ploughing decelerates run-off and so helps check soil erosion."
+ },
+ {
+  "chapterId": "resources-and-development",
+  "prompt": "Planting rows of trees to check the wind movement and stabilise sand dunes, especially in western India, is known as",
+  "options": [
+   "contour barriers",
+   "strip cropping",
+   "shelter belts",
+   "terrace farming"
+  ],
+  "answer": "shelter belts",
+  "explanation": "Shelter belts of trees protect soil from wind erosion in dry regions."
+ },
+ {
+  "chapterId": "resources-and-development",
+  "prompt": "According to NCERT, the first step in resource planning in India is",
+  "options": [
+   "matching resource plans with national development plans",
+   "distributing resources equally among all states",
+   "evolving a planning structure with suitable technology and skill",
+   "identification and inventory of resources across the regions of the country"
+  ],
+  "answer": "identification and inventory of resources across the regions of the country",
+  "explanation": "The first step is identification and inventory, followed by a planning structure, then matching with national plans."
+ },
+ {
+  "chapterId": "resources-and-development",
+  "prompt": "Resources lying beyond the Exclusive Economic Zone of 200 nautical miles belong to",
+  "options": [
+   "no country and are managed by international institutions",
+   "the nearest coastal country",
+   "the Government of India",
+   "the local communities of coastal areas"
+  ],
+  "answer": "no country and are managed by international institutions",
+  "explanation": "Ocean resources beyond 200 nautical miles of the EEZ are international resources."
+ },
+ {
+  "chapterId": "resources-and-development",
+  "prompt": "Which of the following is an abiotic resource?",
+  "options": [
+   "Minerals",
+   "Livestock",
+   "Forests",
+   "Fisheries"
+  ],
+  "answer": "Minerals",
+  "explanation": "Abiotic resources are non-living, such as rocks and minerals; biotic resources come from the biosphere."
+ },
+ {
+  "chapterId": "resources-and-development",
+  "prompt": "Dividing large fields into strips and leaving strips of grass to grow between the crops to break the force of the wind is known as",
+  "options": [
+   "crop rotation",
+   "strip cropping",
+   "contour ploughing",
+   "shelter belt planting"
+  ],
+  "answer": "strip cropping",
+  "explanation": "Strip cropping reduces wind erosion by breaking the force of the wind."
+ },
+ {
+  "chapterId": "forest-and-wildlife",
+  "prompt": "India has nearly what share of the total number of species in the world?",
+  "options": [
+   "About 25 per cent",
+   "About 8 per cent",
+   "About 16 per cent",
+   "About 2 per cent"
+  ],
+  "answer": "About 8 per cent",
+  "explanation": "India is a mega-diversity country with nearly 8 per cent of the world's species."
+ },
+ {
+  "chapterId": "forest-and-wildlife",
+  "prompt": "According to the IUCN classification, species found only in particular areas and isolated by natural or geographical barriers are called",
+  "options": [
+   "extinct species",
+   "rare species",
+   "vulnerable species",
+   "endemic species"
+  ],
+  "answer": "endemic species",
+  "explanation": "Endemic species are confined to specific areas, such as the Andaman wild pig and Nicobar pigeon."
+ },
+ {
+  "chapterId": "forest-and-wildlife",
+  "prompt": "Which of the following is categorised as an extinct species in India according to NCERT?",
+  "options": [
+   "Asiatic cheetah",
+   "Indian rhino",
+   "Black buck",
+   "Gangetic dolphin"
+  ],
+  "answer": "Asiatic cheetah",
+  "explanation": "The Asiatic cheetah is no longer found in India, unlike the other animals listed."
+ },
+ {
+  "chapterId": "forest-and-wildlife",
+  "prompt": "In the IUCN classification, species whose population has been declining and which may move into the endangered category if negative factors continue are called",
+  "options": [
+   "rare species",
+   "vulnerable species",
+   "endemic species",
+   "normal species"
+  ],
+  "answer": "vulnerable species",
+  "explanation": "Vulnerable species are declining and likely to become endangered if threats continue."
+ },
+ {
+  "chapterId": "forest-and-wildlife",
+  "prompt": "Species with a small population that may move into the endangered or vulnerable category if negative factors continue to affect them are called",
+  "options": [
+   "normal species",
+   "extinct species",
+   "endemic species",
+   "rare species"
+  ],
+  "answer": "rare species",
+  "explanation": "Rare species have small populations and are at risk of moving into more threatened categories."
+ },
+ {
+  "chapterId": "forest-and-wildlife",
+  "prompt": "Species that are in danger of extinction, whose survival is difficult if the factors causing their decline continue, are classified as",
+  "options": [
+   "rare species",
+   "endangered species",
+   "normal species",
+   "vulnerable species"
+  ],
+  "answer": "endangered species",
+  "explanation": "Endangered species are in danger of extinction; examples include the black buck and Indian rhino."
+ },
+ {
+  "chapterId": "forest-and-wildlife",
+  "prompt": "The Indian Wildlife (Protection) Act was implemented in the year",
+  "options": [
+   "1988",
+   "1972",
+   "1952",
+   "1992"
+  ],
+  "answer": "1972",
+  "explanation": "The Act provided an all-India list of protected species and banned hunting."
+ },
+ {
+  "chapterId": "forest-and-wildlife",
+  "prompt": "Project Tiger, one of the well-publicised conservation projects, was launched in",
+  "options": [
+   "1992",
+   "1952",
+   "1980",
+   "1973"
+  ],
+  "answer": "1973",
+  "explanation": "Project Tiger was launched in 1973 after the tiger population fell sharply."
+ },
+ {
+  "chapterId": "forest-and-wildlife",
+  "prompt": "The Chipko Movement of the Himalayas is best known for",
+  "options": [
+   "villagers hugging trees to stop them from being felled",
+   "planting sacred groves around temples",
+   "reviving traditional seed varieties on farms",
+   "protecting tigers in reserves"
+  ],
+  "answer": "villagers hugging trees to stop them from being felled",
+  "explanation": "In Chipko, villagers embraced trees to prevent deforestation."
+ },
+ {
+  "chapterId": "forest-and-wildlife",
+  "prompt": "The first resolution on Joint Forest Management (JFM) in India was passed in 1988 by the state of",
+  "options": [
+   "Odisha",
+   "Rajasthan",
+   "Kerala",
+   "Assam"
+  ],
+  "answer": "Odisha",
+  "explanation": "JFM involves local communities in managing and restoring degraded forests; Odisha began it in 1988."
+ },
+ {
+  "chapterId": "forest-and-wildlife",
+  "prompt": "Sacred groves are",
+  "options": [
+   "areas reserved only for wildlife research",
+   "forests planted by the government near temples",
+   "plantations of commercial timber trees",
+   "patches of forest left untouched by local people because of religious beliefs"
+  ],
+  "answer": "patches of forest left untouched by local people because of religious beliefs",
+  "explanation": "Sacred groves are protected by communities as habitats of deities and spirits."
+ },
+ {
+  "chapterId": "forest-and-wildlife",
+  "prompt": "Which category makes up more than half of the total forest land in India and is regarded as most valuable for conservation?",
+  "options": [
+   "Protected forests",
+   "Reserved forests",
+   "Unclassed forests",
+   "Community forests"
+  ],
+  "answer": "Reserved forests",
+  "explanation": "More than half of the total forest land has been declared reserved forest."
+ },
+ {
+  "chapterId": "forest-and-wildlife",
+  "prompt": "Forests and wastelands belonging to the government, private individuals and communities are classified as",
+  "options": [
+   "sacred forests",
+   "reserved forests",
+   "protected forests",
+   "unclassed forests"
+  ],
+  "answer": "unclassed forests",
+  "explanation": "Unclassed forests are the remaining forests and wastelands of various owners."
+ },
+ {
+  "chapterId": "forest-and-wildlife",
+  "prompt": "Taxol, a drug used in the treatment of cancer, is extracted from the",
+  "options": [
+   "Himalayan yew",
+   "Deodar tree",
+   "Mahua tree",
+   "Neem tree"
+  ],
+  "answer": "Himalayan yew",
+  "explanation": "Taxol comes from the bark and needles of the Himalayan yew, which is declining in numbers."
+ },
+ {
+  "chapterId": "forest-and-wildlife",
+  "prompt": "The Beej Bachao Andolan in Tehri and Navdanya have demonstrated that",
+  "options": [
+   "wildlife reserves need not be protected",
+   "hybrid seeds always give higher yields",
+   "diverse crops can be grown successfully without chemical fertilisers",
+   "forests cannot coexist with farming"
+  ],
+  "answer": "diverse crops can be grown successfully without chemical fertilisers",
+  "explanation": "These efforts show that crop diversity and good yields are possible without chemicals."
+ },
+ {
+  "chapterId": "forest-and-wildlife",
+  "prompt": "Why is conservation of biodiversity important for human beings?",
+  "options": [
+   "It increases the area under commercial farming",
+   "It stops all use of forest products",
+   "It preserves ecological diversity and our life support systems of water, air and soil",
+   "It makes all species equal in population"
+  ],
+  "answer": "It preserves ecological diversity and our life support systems of water, air and soil",
+  "explanation": "Conservation protects the ecosystems that sustain life."
+ },
+ {
+  "chapterId": "water-resources",
+  "prompt": "Water scarcity in many parts of the world is largely a result of",
+  "options": [
+   "a very small volume of freshwater on Earth in all regions",
+   "low rainfall in every part of the world",
+   "over-exploitation, excessive use and unequal access to water among social groups",
+   "the absence of any dams on rivers"
+  ],
+  "answer": "over-exploitation, excessive use and unequal access to water among social groups",
+  "explanation": "NCERT attributes scarcity mainly to over-exploitation, excessive use and unequal access."
+ },
+ {
+  "chapterId": "water-resources",
+  "prompt": "Who described dams as the 'temples of modern India'?",
+  "options": [
+   "Mahatma Gandhi",
+   "Dr B.R. Ambedkar",
+   "Jawaharlal Nehru",
+   "Sardar Vallabhbhai Patel"
+  ],
+  "answer": "Jawaharlal Nehru",
+  "explanation": "Nehru believed dams would integrate agricultural and industrial development."
+ },
+ {
+  "chapterId": "water-resources",
+  "prompt": "Nehru considered dams 'temples of modern India' because they were expected to",
+  "options": [
+   "integrate agricultural and industrial development and the village economy with the urban",
+   "replace the use of groundwater entirely",
+   "preserve traditional worship sites on riverbanks",
+   "stop all rivers from flooding permanently"
+  ],
+  "answer": "integrate agricultural and industrial development and the village economy with the urban",
+  "explanation": "Dams were seen as drivers of overall national development."
+ },
+ {
+  "chapterId": "water-resources",
+  "prompt": "The Narmada Bachao Andolan is a non-governmental organisation that opposed",
+  "options": [
+   "the privatisation of Indian railways",
+   "the building of the Bhakra Dam",
+   "the cutting of trees in the Himalayas",
+   "the construction of the Sardar Sarovar Dam on the Narmada river"
+  ],
+  "answer": "the construction of the Sardar Sarovar Dam on the Narmada river",
+  "explanation": "The movement campaigned against displacement caused by the Sardar Sarovar Dam."
+ },
+ {
+  "chapterId": "water-resources",
+  "prompt": "Multipurpose river valley projects are so called because they",
+  "options": [
+   "serve irrigation, power generation, water supply, flood control and other uses together",
+   "are built by several states jointly",
+   "are built only for the storage of drinking water",
+   "use many different types of dam materials"
+  ],
+  "answer": "serve irrigation, power generation, water supply, flood control and other uses together",
+  "explanation": "One project serves several purposes such as irrigation, electricity and flood control."
+ },
+ {
+  "chapterId": "water-resources",
+  "prompt": "In the western Himalayas, the traditional diversion channels used for agriculture are called",
+  "options": [
+   "guls or kuls",
+   "johads",
+   "khadins",
+   "tankas"
+  ],
+  "answer": "guls or kuls",
+  "explanation": "Guls and kuls carry river water to fields in hill regions like Himachal Pradesh and Jammu and Kashmir."
+ },
+ {
+  "chapterId": "water-resources",
+  "prompt": "In the semi-arid regions of Rajasthan, underground tanks called 'tankas' were traditionally built to",
+  "options": [
+   "store rainwater for drinking",
+   "generate electricity",
+   "control floods in rivers",
+   "irrigate large paddy fields"
+  ],
+  "answer": "store rainwater for drinking",
+  "explanation": "Tankas are connected to sloping roofs and store rainwater for drinking."
+ },
+ {
+  "chapterId": "water-resources",
+  "prompt": "A 200-year-old system of using bamboo pipes to channel spring water to the plants, practised in Meghalaya, is called",
+  "options": [
+   "tank irrigation",
+   "inundation canal irrigation",
+   "bamboo drip irrigation",
+   "rooftop rainwater harvesting"
+  ],
+  "answer": "bamboo drip irrigation",
+  "explanation": "Bamboo drip irrigation diverts perennial spring water to lower areas through bamboo pipes."
+ },
+ {
+  "chapterId": "water-resources",
+  "prompt": "Which of the following is a drawback of large dams?",
+  "options": [
+   "Greater availability of natural spawning sites for fish",
+   "Increase in sediment flow to downstream areas",
+   "Sedimentation in the reservoir and displacement of local communities",
+   "Complete prevention of all floods"
+  ],
+  "answer": "Sedimentation in the reservoir and displacement of local communities",
+  "explanation": "Dams cause displacement, excessive sedimentation, and interfere with the natural flow of rivers."
+ },
+ {
+  "chapterId": "water-resources",
+  "prompt": "Which of the following is NOT a purpose of multipurpose river valley projects?",
+  "options": [
+   "Fish breeding",
+   "Flood control",
+   "Production of nuclear energy",
+   "Inland navigation"
+  ],
+  "answer": "Production of nuclear energy",
+  "explanation": "These projects serve irrigation, hydroelectricity, flood control, navigation and fisheries, not nuclear power."
+ },
+ {
+  "chapterId": "water-resources",
+  "prompt": "Which ruler is noted in NCERT for building dams, lakes and sophisticated irrigation works in ancient India?",
+  "options": [
+   "Chandragupta Maurya",
+   "Ashoka the Great",
+   "Shah Jahan",
+   "Akbar"
+  ],
+  "answer": "Chandragupta Maurya",
+  "explanation": "NCERT mentions dams, lakes and irrigation systems built during Chandragupta Maurya's time."
+ },
+ {
+  "chapterId": "water-resources",
+  "prompt": "About what share of the world's total water volume is freshwater, according to NCERT?",
+  "options": [
+   "25 per cent",
+   "10 per cent",
+   "50 per cent",
+   "2.5 per cent"
+  ],
+  "answer": "2.5 per cent",
+  "explanation": "About 96.5 per cent of water is in the oceans and only about 2.5 per cent is freshwater."
+ },
+ {
+  "chapterId": "water-resources",
+  "prompt": "In Gendathur village near Mysuru, about 200 households have installed",
+  "options": [
+   "rooftop rainwater harvesting systems",
+   "bamboo drip irrigation systems",
+   "tidal power units",
+   "khadin irrigation systems"
+  ],
+  "answer": "rooftop rainwater harvesting systems",
+  "explanation": "Gendathur in Karnataka is cited as a success story of rooftop rainwater harvesting."
+ },
+ {
+  "chapterId": "water-resources",
+  "prompt": "Dams that were built to control floods have sometimes triggered floods because",
+  "options": [
+   "they dry up all tributaries",
+   "sedimentation in the reservoir reduces its capacity",
+   "they increase the speed of river flow downstream",
+   "they reduce the amount of rainfall"
+  ],
+  "answer": "sedimentation in the reservoir reduces its capacity",
+  "explanation": "Excessive sediment can leave the reservoir unable to hold flood water."
+ },
+ {
+  "chapterId": "agriculture",
+  "prompt": "In Mexico and Central America, the primitive 'slash and burn' farming is known as",
+  "options": [
+   "milpa",
+   "ladang",
+   "conuco",
+   "roca"
+  ],
+  "answer": "milpa",
+  "explanation": "Jhumming in India is known as milpa in Mexico and Central America."
+ },
+ {
+  "chapterId": "agriculture",
+  "prompt": "Intensive subsistence farming is practised in areas of",
+  "options": [
+   "high population pressure on land",
+   "only the arid desert regions",
+   "low population and large land holdings",
+   "only hilly forest areas"
+  ],
+  "answer": "high population pressure on land",
+  "explanation": "It is labour-intensive with high doses of biochemical inputs and irrigation, to feed dense populations."
+ },
+ {
+  "chapterId": "agriculture",
+  "prompt": "Which type of farming grows a single crop on a large area using capital-intensive methods and migrant labour, with produce used as industrial raw material?",
+  "options": [
+   "Mixed farming",
+   "Intensive subsistence farming",
+   "Primitive subsistence farming",
+   "Plantation farming"
+  ],
+  "answer": "Plantation farming",
+  "explanation": "Tea, coffee, rubber and banana are examples of plantation crops."
+ },
+ {
+  "chapterId": "agriculture",
+  "prompt": "Which of the following is a rabi crop?",
+  "options": [
+   "Jute",
+   "Bajra",
+   "Cotton",
+   "Mustard"
+  ],
+  "answer": "Mustard",
+  "explanation": "Rabi crops such as wheat, barley, peas, gram and mustard are sown in winter."
+ },
+ {
+  "chapterId": "agriculture",
+  "prompt": "Which of the following is a zaid crop?",
+  "options": [
+   "Paddy",
+   "Watermelon",
+   "Cotton",
+   "Wheat"
+  ],
+  "answer": "Watermelon",
+  "explanation": "Zaid is a short season between rabi and kharif when crops like watermelon, cucumber and fodder are grown."
+ },
+ {
+  "chapterId": "agriculture",
+  "prompt": "Rice requires an annual rainfall of more than",
+  "options": [
+   "50 cm",
+   "75 cm",
+   "25 cm",
+   "100 cm"
+  ],
+  "answer": "100 cm",
+  "explanation": "Rice needs high temperature, high humidity and annual rainfall above 100 cm."
+ },
+ {
+  "chapterId": "agriculture",
+  "prompt": "Wheat needs a cool growing season and annual rainfall of about",
+  "options": [
+   "10 to 20 cm in the dry season",
+   "100 to 150 cm during the monsoon",
+   "200 cm or more throughout the year",
+   "50 to 75 cm evenly distributed over the growing season"
+  ],
+  "answer": "50 to 75 cm evenly distributed over the growing season",
+  "explanation": "Wheat is a rabi crop that thrives in moderate rainfall and bright sunshine at ripening."
+ },
+ {
+  "chapterId": "agriculture",
+  "prompt": "Which millet is very rich in iron, calcium and other micronutrients?",
+  "options": [
+   "Bajra",
+   "Maize",
+   "Jowar",
+   "Ragi"
+  ],
+  "answer": "Ragi",
+  "explanation": "Ragi is a coarse grain with high nutritional value."
+ },
+ {
+  "chapterId": "agriculture",
+  "prompt": "Maize is a crop that is used",
+  "options": [
+   "only for oil extraction",
+   "only as a cash crop for export",
+   "only as a fibre",
+   "both as food and as fodder"
+  ],
+  "answer": "both as food and as fodder",
+  "explanation": "Maize is a kharif crop used as food and fodder; it grows well at 21 to 27 degrees Celsius."
+ },
+ {
+  "chapterId": "agriculture",
+  "prompt": "Pulses help to restore soil fertility because they",
+  "options": [
+   "are leguminous crops that fix nitrogen in the soil",
+   "require waterlogged conditions",
+   "need heavy doses of chemical fertilisers",
+   "add large amounts of potash to the soil"
+  ],
+  "answer": "are leguminous crops that fix nitrogen in the soil",
+  "explanation": "Leguminous pulses fix nitrogen from the air, except for arhar."
+ },
+ {
+  "chapterId": "agriculture",
+  "prompt": "India is the world's second largest producer of sugarcane after",
+  "options": [
+   "Brazil",
+   "China",
+   "Thailand",
+   "the United States"
+  ],
+  "answer": "Brazil",
+  "explanation": "Sugarcane is the main source of sugar, gur, khandsari and molasses."
+ },
+ {
+  "chapterId": "agriculture",
+  "prompt": "Which oilseed accounts for about half of the major oilseeds produced in India?",
+  "options": [
+   "Mustard",
+   "Soyabean",
+   "Groundnut",
+   "Sesamum"
+  ],
+  "answer": "Groundnut",
+  "explanation": "Groundnut is a kharif crop and a leading oilseed in India."
+ },
+ {
+  "chapterId": "agriculture",
+  "prompt": "The variety of coffee grown in India, originally brought from Yemen, is",
+  "options": [
+   "Arabica",
+   "Liberica",
+   "Robusta",
+   "Excelsa"
+  ],
+  "answer": "Arabica",
+  "explanation": "Arabica coffee, brought from Yemen, is known for its high quality."
+ },
+ {
+  "chapterId": "agriculture",
+  "prompt": "Jute is called the 'golden fibre' and grows well on",
+  "options": [
+   "black soils of the Deccan plateau",
+   "well-drained fertile soils of flood plains renewed every year",
+   "dry sandy soils of deserts",
+   "red soils of the hilly regions"
+  ],
+  "answer": "well-drained fertile soils of flood plains renewed every year",
+  "explanation": "Jute needs high temperature and fertile flood-plain soil, as in the Ganga-Brahmaputra delta."
+ },
+ {
+  "chapterId": "agriculture",
+  "prompt": "Rubber is an equatorial crop that needs a moist, humid climate with annual rainfall of more than",
+  "options": [
+   "75 cm",
+   "100 cm",
+   "200 cm",
+   "50 cm"
+  ],
+  "answer": "200 cm",
+  "explanation": "Rubber needs rainfall above 200 cm and temperature above 25 degrees Celsius."
+ },
+ {
+  "chapterId": "agriculture",
+  "prompt": "The Bhoodan-Gramdan movement is associated with",
+  "options": [
+   "Sardar Patel",
+   "Vinoba Bhave",
+   "Mahatma Gandhi",
+   "Jawaharlal Nehru"
+  ],
+  "answer": "Vinoba Bhave",
+  "explanation": "Vinoba Bhave led the voluntary donation of land to landless farmers."
+ },
+ {
+  "chapterId": "agriculture",
+  "prompt": "The government announces the Minimum Support Price (MSP) mainly to",
+  "options": [
+   "reduce the area under farming",
+   "raise the prices consumers pay for food grains",
+   "discourage the use of high yielding varieties",
+   "protect farmers from exploitation by speculators and middlemen"
+  ],
+  "answer": "protect farmers from exploitation by speculators and middlemen",
+  "explanation": "MSP ensures farmers get a fair price for important crops."
+ },
+ {
+  "chapterId": "agriculture",
+  "prompt": "Rice is a commercial crop in Punjab and Haryana, but a subsistence crop in Odisha. This shows that",
+  "options": [
+   "subsistence crops are never sold",
+   "the same crop can be commercial or subsistence depending on how it is grown and used",
+   "commercial farming never uses irrigation",
+   "rice cannot be grown commercially in eastern India"
+  ],
+  "answer": "the same crop can be commercial or subsistence depending on how it is grown and used",
+  "explanation": "Whether a crop is commercial or subsistence depends on the region and the purpose of cultivation."
+ },
+ {
+  "chapterId": "agriculture",
+  "prompt": "Which crop is both a kharif crop and requires a temperature above 25 degrees Celsius with high humidity?",
+  "options": [
+   "Wheat",
+   "Rice",
+   "Mustard",
+   "Gram"
+  ],
+  "answer": "Rice",
+  "explanation": "Rice is sown in kharif and needs high temperature and humidity."
+ },
+ {
+  "chapterId": "agriculture",
+  "prompt": "The Green Revolution of the 1960s and 1970s relied mainly on",
+  "options": [
+   "high yielding variety seeds, fertilisers and irrigation",
+   "large-scale land redistribution only",
+   "expansion of the plantation sector",
+   "a ban on chemical fertilisers"
+  ],
+  "answer": "high yielding variety seeds, fertilisers and irrigation",
+  "explanation": "Package technology of HYV seeds, chemical inputs and irrigation raised food grain output."
+ },
+ {
+  "chapterId": "minerals-and-energy",
+  "prompt": "Which iron ore is the finest, with an iron content of up to 70 per cent and excellent magnetic qualities?",
+  "options": [
+   "Limonite",
+   "Magnetite",
+   "Siderite",
+   "Haematite"
+  ],
+  "answer": "Magnetite",
+  "explanation": "Magnetite is the finest iron ore with very high iron content."
+ },
+ {
+  "chapterId": "minerals-and-energy",
+  "prompt": "Which mineral is mainly used in making steel, and about 10 kg of it is needed to make one tonne of steel?",
+  "options": [
+   "Bauxite",
+   "Manganese",
+   "Copper",
+   "Mica"
+  ],
+  "answer": "Manganese",
+  "explanation": "Manganese is essential for steel and ferro-manganese alloy."
+ },
+ {
+  "chapterId": "minerals-and-energy",
+  "prompt": "Bauxite is the main ore of which metal?",
+  "options": [
+   "Zinc",
+   "Lead",
+   "Aluminium",
+   "Copper"
+  ],
+  "answer": "Aluminium",
+  "explanation": "Aluminium is obtained from bauxite, a clay-like substance."
+ },
+ {
+  "chapterId": "minerals-and-energy",
+  "prompt": "Mica is widely used in electrical and electronic industries because of its",
+  "options": [
+   "magnetic properties",
+   "very high melting point and conductivity",
+   "excellent insulating properties and resistance to high voltage",
+   "very high density and strength"
+  ],
+  "answer": "excellent insulating properties and resistance to high voltage",
+  "explanation": "Mica has excellent dielectric strength and low power loss."
+ },
+ {
+  "chapterId": "minerals-and-energy",
+  "prompt": "Coal and gypsum are generally found as",
+  "options": [
+   "veins and lodes in igneous rocks",
+   "beds or layers in sedimentary rocks",
+   "residual mass in decomposed rocks",
+   "placer deposits in river sands"
+  ],
+  "answer": "beds or layers in sedimentary rocks",
+  "explanation": "Sedimentary minerals occur in horizontal strata formed by deposition."
+ },
+ {
+  "chapterId": "minerals-and-energy",
+  "prompt": "Which type of coal is the highest quality hard coal?",
+  "options": [
+   "Bituminous",
+   "Peat",
+   "Lignite",
+   "Anthracite"
+  ],
+  "answer": "Anthracite",
+  "explanation": "Anthracite has the highest carbon content and is the best quality coal."
+ },
+ {
+  "chapterId": "minerals-and-energy",
+  "prompt": "Petroleum refineries are called a 'nodal industry' because they",
+  "options": [
+   "use coal as their only raw material",
+   "are located only in the nodes of rail lines",
+   "supply raw materials to synthetic textile, fertiliser and chemical industries",
+   "are owned by many private companies"
+  ],
+  "answer": "supply raw materials to synthetic textile, fertiliser and chemical industries",
+  "explanation": "Many industries depend on refinery products."
+ },
+ {
+  "chapterId": "minerals-and-energy",
+  "prompt": "Natural gas is considered a preferred fuel mainly because of its",
+  "options": [
+   "low carbon dioxide emissions",
+   "low cost of transport",
+   "high ash content",
+   "abundance in all regions"
+  ],
+  "answer": "low carbon dioxide emissions",
+  "explanation": "NCERT calls it an environment-friendly fuel for the present century."
+ },
+ {
+  "chapterId": "minerals-and-energy",
+  "prompt": "Which minerals are used for generating nuclear energy in India?",
+  "options": [
+   "Coal and lignite",
+   "Mica and limestone",
+   "Uranium and thorium",
+   "Manganese and bauxite"
+  ],
+  "answer": "Uranium and thorium",
+  "explanation": "Uranium and thorium are the main atomic minerals; thorium comes from monazite sands."
+ },
+ {
+  "chapterId": "minerals-and-energy",
+  "prompt": "Biogas plants in rural India mainly use which raw material?",
+  "options": [
+   "Uranium",
+   "Natural gas",
+   "Coal dust",
+   "Cattle dung and farm waste"
+  ],
+  "answer": "Cattle dung and farm waste",
+  "explanation": "Biogas from dung and organic waste is a cheap fuel for cooking and lighting."
+ },
+ {
+  "chapterId": "minerals-and-energy",
+  "prompt": "Solar energy is converted directly into electricity by",
+  "options": [
+   "tidal barrages",
+   "photovoltaic technology",
+   "steam turbines using coal",
+   "geothermal wells"
+  ],
+  "answer": "photovoltaic technology",
+  "explanation": "Photovoltaic cells convert sunlight into electricity."
+ },
+ {
+  "chapterId": "minerals-and-energy",
+  "prompt": "Geothermal energy is obtained from",
+  "options": [
+   "the movement of ocean tides",
+   "heat from the interior of the Earth",
+   "burning of organic waste",
+   "the force of blowing winds"
+  ],
+  "answer": "heat from the interior of the Earth",
+  "explanation": "Hot underground water and steam can be used to generate power."
+ },
+ {
+  "chapterId": "minerals-and-energy",
+  "prompt": "Which of the following is a non-metallic mineral?",
+  "options": [
+   "Mica",
+   "Manganese",
+   "Copper",
+   "Lead"
+  ],
+  "answer": "Mica",
+  "explanation": "Mica is non-metallic; manganese is ferrous and copper and lead are non-ferrous."
+ },
+ {
+  "chapterId": "minerals-and-energy",
+  "prompt": "Which of the following is a ferrous mineral?",
+  "options": [
+   "Copper",
+   "Mica",
+   "Bauxite",
+   "Iron ore"
+  ],
+  "answer": "Iron ore",
+  "explanation": "Ferrous minerals contain iron, such as iron ore and manganese."
+ },
+ {
+  "chapterId": "minerals-and-energy",
+  "prompt": "Why is conservation of minerals necessary?",
+  "options": [
+   "They are replaced quickly by natural processes",
+   "They are finite and non-renewable, and their rate of replenishment is extremely slow compared to consumption",
+   "They are found everywhere in equal amounts",
+   "They are always cheap to extract"
+  ],
+  "answer": "They are finite and non-renewable, and their rate of replenishment is extremely slow compared to consumption",
+  "explanation": "Minerals take millions of years to form, so they should be used carefully."
+ },
+ {
+  "chapterId": "minerals-and-energy",
+  "prompt": "Which is an example of an energy conservation measure?",
+  "options": [
+   "Using more private vehicles",
+   "Leaving appliances on standby for convenience",
+   "Using public transport instead of personal vehicles",
+   "Replacing power saving devices with older ones"
+  ],
+  "answer": "Using public transport instead of personal vehicles",
+  "explanation": "Using public transport and power saving devices reduce energy consumption."
+ },
+ {
+  "chapterId": "minerals-and-energy",
+  "prompt": "Which of the following is a conventional source of energy?",
+  "options": [
+   "Wind energy",
+   "Solar energy",
+   "Coal",
+   "Tidal energy"
+  ],
+  "answer": "Coal",
+  "explanation": "Coal, petroleum, natural gas and electricity are conventional sources."
+ },
+ {
+  "chapterId": "minerals-and-energy",
+  "prompt": "Limestone is found in association with rocks composed of",
+  "options": [
+   "aluminium silicates",
+   "calcium carbonates",
+   "iron oxides",
+   "sodium chloride"
+  ],
+  "answer": "calcium carbonates",
+  "explanation": "Limestone is the basic raw material for the cement industry."
+ },
+ {
+  "chapterId": "manufacturing-industries",
+  "prompt": "SAIL, which operates steel plants, belongs to which sector?",
+  "options": [
+   "Co-operative sector",
+   "Joint sector",
+   "Public sector",
+   "Private sector"
+  ],
+  "answer": "Public sector",
+  "explanation": "SAIL and BHEL are examples of public sector industries."
+ },
+ {
+  "chapterId": "manufacturing-industries",
+  "prompt": "The first successful modern cotton textile mill in India was set up in 1854 at",
+  "options": [
+   "Kolkata",
+   "Ahmedabad",
+   "Chennai",
+   "Mumbai"
+  ],
+  "answer": "Mumbai",
+  "explanation": "The first successful cotton mill was established in Mumbai."
+ },
+ {
+  "chapterId": "manufacturing-industries",
+  "prompt": "India stands second after which country as an exporter of jute goods?",
+  "options": [
+   "Bangladesh",
+   "Thailand",
+   "Brazil",
+   "China"
+  ],
+  "answer": "Bangladesh",
+  "explanation": "India is the largest producer of raw jute and jute goods and second largest exporter after Bangladesh."
+ },
+ {
+  "chapterId": "manufacturing-industries",
+  "prompt": "Sugar mills have been shifting to Maharashtra and the south mainly because the region has",
+  "options": [
+   "lower transport costs to northern markets",
+   "abundant iron ore reserves",
+   "higher sucrose content in sugarcane and a cooler climate giving a longer crushing season",
+   "a greater number of cooperatives in the north"
+  ],
+  "answer": "higher sucrose content in sugarcane and a cooler climate giving a longer crushing season",
+  "explanation": "Higher sucrose content and a longer crushing season favour the southern and western states."
+ },
+ {
+  "chapterId": "manufacturing-industries",
+  "prompt": "Iron and steel is called a basic industry because",
+  "options": [
+   "it needs very little capital",
+   "its products are light in weight",
+   "it is run only by the government",
+   "all other industries depend on it for their machinery"
+  ],
+  "answer": "all other industries depend on it for their machinery",
+  "explanation": "Steel is the raw material for machinery and tools used by other industries."
+ },
+ {
+  "chapterId": "manufacturing-industries",
+  "prompt": "Aluminium is widely used as a substitute for steel and copper because it is",
+  "options": [
+   "cheaper than all other metals",
+   "light, resistant to corrosion and a good conductor",
+   "magnetic and rust-prone",
+   "heavy and brittle"
+  ],
+  "answer": "light, resistant to corrosion and a good conductor",
+  "explanation": "Aluminium is light, corrosion-resistant, a good conductor and malleable."
+ },
+ {
+  "chapterId": "manufacturing-industries",
+  "prompt": "Which of the following is a bulky raw material for the cement industry?",
+  "options": [
+   "Mica",
+   "Cotton",
+   "Limestone",
+   "Bauxite"
+  ],
+  "answer": "Limestone",
+  "explanation": "Cement uses limestone, silica, alumina and gypsum."
+ },
+ {
+  "chapterId": "manufacturing-industries",
+  "prompt": "Which of the following is an inorganic chemical?",
+  "options": [
+   "Plastics",
+   "Soda ash",
+   "Dye-stuffs",
+   "Synthetic rubber"
+  ],
+  "answer": "Soda ash",
+  "explanation": "Sulphuric acid, nitric acid, alkalies and soda ash are inorganic chemicals."
+ },
+ {
+  "chapterId": "manufacturing-industries",
+  "prompt": "Which city is called the electronic capital of India?",
+  "options": [
+   "Bangalore",
+   "Chennai",
+   "Hyderabad",
+   "Pune"
+  ],
+  "answer": "Bangalore",
+  "explanation": "Bangalore is regarded as the electronic capital of India."
+ },
+ {
+  "chapterId": "manufacturing-industries",
+  "prompt": "Thermal pollution of water is caused when",
+  "options": [
+   "plastic waste is recycled",
+   "fly ash is stored in dry pits",
+   "hot water from factories and power plants is drained into rivers and ponds before cooling",
+   "sewage is treated before being released"
+  ],
+  "answer": "hot water from factories and power plants is drained into rivers and ponds before cooling",
+  "explanation": "Releasing hot water raises temperatures and harms aquatic life."
+ },
+ {
+  "chapterId": "manufacturing-industries",
+  "prompt": "Which device fitted to factory chimneys helps reduce particulate matter in air?",
+  "options": [
+   "Electrostatic precipitator",
+   "Silencer",
+   "Water cooler",
+   "Solar panel"
+  ],
+  "answer": "Electrostatic precipitator",
+  "explanation": "Electrostatic precipitators, scrubbers and filters reduce particulates."
+ },
+ {
+  "chapterId": "manufacturing-industries",
+  "prompt": "Industries tend to cluster in the same urban area to benefit from",
+  "options": [
+   "import duties",
+   "agglomeration economies",
+   "income tax exemption",
+   "subsistence farming"
+  ],
+  "answer": "agglomeration economies",
+  "explanation": "Clusters share infrastructure, markets and services."
+ },
+ {
+  "chapterId": "manufacturing-industries",
+  "prompt": "Dumping of industrial effluents and wastes on land mainly causes",
+  "options": [
+   "thermal pollution",
+   "reduction in sunlight",
+   "noise pollution",
+   "soil pollution that can also contaminate groundwater"
+  ],
+  "answer": "soil pollution that can also contaminate groundwater",
+  "explanation": "Pollutants percolate through soil into groundwater."
+ },
+ {
+  "chapterId": "manufacturing-industries",
+  "prompt": "Agriculture and industry are described as complementary because",
+  "options": [
+   "farmers do not need industrial products",
+   "industries do not use farm products",
+   "industry only grows at the expense of agriculture",
+   "agro-industries boost agricultural productivity while farms supply raw materials to industries"
+  ],
+  "answer": "agro-industries boost agricultural productivity while farms supply raw materials to industries",
+  "explanation": "The two sectors move hand in hand."
+ },
+ {
+  "chapterId": "manufacturing-industries",
+  "prompt": "Which of the following is a step taken by NTPC to protect the environment?",
+  "options": [
+   "Burning fly ash in the open",
+   "Massive tree plantation around power stations",
+   "Using only old technology",
+   "Releasing untreated hot water into rivers"
+  ],
+  "answer": "Massive tree plantation around power stations",
+  "explanation": "NTPC adopted afforestation and waste utilisation to reduce its ecological footprint."
+ },
+ {
+  "chapterId": "manufacturing-industries",
+  "prompt": "Export of manufactured goods benefits a country mainly by",
+  "options": [
+   "closing small industries",
+   "increasing imports only",
+   "reducing the need for agriculture",
+   "expanding trade and bringing in foreign exchange"
+  ],
+  "answer": "expanding trade and bringing in foreign exchange",
+  "explanation": "Manufacturing exports earn foreign exchange."
+ },
+ {
+  "chapterId": "manufacturing-industries",
+  "prompt": "Which industry is classified as a mineral-based industry?",
+  "options": [
+   "Cotton textiles",
+   "Sugar",
+   "Jute",
+   "Cement"
+  ],
+  "answer": "Cement",
+  "explanation": "Cement uses limestone, whereas cotton, jute and sugar are agro-based."
+ }
+]

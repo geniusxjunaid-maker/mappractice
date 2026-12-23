@@ -1,0 +1,950 @@
+[
+ {
+  "chapterId": "rise-of-nationalism-europe",
+  "prompt": "In 1848, Frederic Sorrieu prepared a series of four prints. What did they visualise?",
+  "options": [
+   "A world made up of democratic and social Republics",
+   "A Europe ruled by one hereditary emperor",
+   "A continent divided into rival military alliances",
+   "A union of all European monarchies under the Pope"
+  ],
+  "answer": "A world made up of democratic and social Republics",
+  "explanation": "Sorrieu, a French artist, portrayed his dream of a world of democratic and social Republics, with peoples marching past the Statue of Liberty."
+ },
+ {
+  "chapterId": "rise-of-nationalism-europe",
+  "prompt": "Which female figure was used as the allegory of the German nation?",
+  "options": [
+   "Marianne",
+   "Germania",
+   "Helvetia",
+   "Liberty"
+  ],
+  "answer": "Germania",
+  "explanation": "Germania symbolised the German nation and wore a crown of oak leaves, standing for heroism; Marianne represented France."
+ },
+ {
+  "chapterId": "rise-of-nationalism-europe",
+  "prompt": "Which of the following was a feature of the Civil Code of 1804 introduced by Napoleon?",
+  "options": [
+   "Feudal dues were restored for the landed nobility",
+   "Guild restrictions were strengthened in all towns",
+   "Privileges based on birth were abolished and equality before the law was established",
+   "Only the clergy were allowed to own property"
+  ],
+  "answer": "Privileges based on birth were abolished and equality before the law was established",
+  "explanation": "The Napoleonic Code did away with birth-based privilege, established equality before the law and secured the right to property."
+ },
+ {
+  "chapterId": "rise-of-nationalism-europe",
+  "prompt": "Who hosted the 1815 Congress of Vienna, which met to settle Europe after Napoleon's defeat?",
+  "options": [
+   "The British Duke of Wellington",
+   "The Prussian King William I",
+   "The French statesman Talleyrand",
+   "The Austrian Chancellor Duke Metternich"
+  ],
+  "answer": "The Austrian Chancellor Duke Metternich",
+  "explanation": "Representatives of Britain, Russia, Prussia and Austria met at Vienna under the hospitality of the Austrian Chancellor Duke Metternich."
+ },
+ {
+  "chapterId": "rise-of-nationalism-europe",
+  "prompt": "Under the Treaty of Vienna of 1815, what happened to France?",
+  "options": [
+   "It lost the territories it had annexed under Napoleon",
+   "It was made to give up its Bourbon monarchy",
+   "It was divided among Prussia and Austria",
+   "It gained control over the Kingdom of Poland"
+  ],
+  "answer": "It lost the territories it had annexed under Napoleon",
+  "explanation": "The settlement of 1815 took away France's Napoleonic conquests and restored the Bourbon dynasty."
+ },
+ {
+  "chapterId": "rise-of-nationalism-europe",
+  "prompt": "Where did Giuseppe Mazzini found his secret society Young Italy?",
+  "options": [
+   "Berne",
+   "Marseilles",
+   "Genoa",
+   "Turin"
+  ],
+  "answer": "Marseilles",
+  "explanation": "Mazzini founded Young Italy in Marseilles and later Young Europe in Berne, to spread the ideal of a unified republic."
+ },
+ {
+  "chapterId": "rise-of-nationalism-europe",
+  "prompt": "Who led the armed volunteers known as the Red Shirts in the 1860 campaign in southern Italy?",
+  "options": [
+   "Count Cavour",
+   "Giuseppe Mazzini",
+   "Giuseppe Garibaldi",
+   "Victor Emmanuel II"
+  ],
+  "answer": "Giuseppe Garibaldi",
+  "explanation": "Garibaldi's Red Shirts marched into South Italy and the Kingdom of the Two Sicilies, winning the support of local peasants."
+ },
+ {
+  "chapterId": "rise-of-nationalism-europe",
+  "prompt": "Where was the Prussian king William I proclaimed German Emperor in January 1871?",
+  "options": [
+   "The Frankfurt Parliament",
+   "The Congress of Vienna",
+   "The Reichstag in Berlin",
+   "The Palace of Versailles"
+  ],
+  "answer": "The Palace of Versailles",
+  "explanation": "After Prussia's victory over France, the new German Empire was proclaimed in the Hall of Mirrors at Versailles."
+ },
+ {
+  "chapterId": "rise-of-nationalism-europe",
+  "prompt": "Which treaty of 1832 recognised Greece as an independent nation?",
+  "options": [
+   "The Treaty of Constantinople",
+   "The Treaty of Vienna",
+   "The Treaty of Versailles",
+   "The Treaty of Paris"
+  ],
+  "answer": "The Treaty of Constantinople",
+  "explanation": "The Greek struggle for independence from the Ottoman Empire began in 1821 and was recognised by the Treaty of Constantinople of 1832."
+ },
+ {
+  "chapterId": "rise-of-nationalism-europe",
+  "prompt": "What was the effect of the customs union called Zollverein, formed in 1834 at the initiative of Prussia?",
+  "options": [
+   "It united all German states under a single king",
+   "It abolished tariff barriers and reduced the number of currencies in the German states",
+   "It banned trade between German states and Austria",
+   "It created a common army for the German states"
+  ],
+  "answer": "It abolished tariff barriers and reduced the number of currencies in the German states",
+  "explanation": "The Zollverein removed tariff barriers and cut the currencies in use from over thirty to two, aiding economic nationalism."
+ },
+ {
+  "chapterId": "rise-of-nationalism-europe",
+  "prompt": "Which empire controlled most of the Balkans, a region of great ethnic variety, in the early nineteenth century?",
+  "options": [
+   "The Russian Empire",
+   "The Habsburg Empire",
+   "The Ottoman Empire",
+   "The Prussian Empire"
+  ],
+  "answer": "The Ottoman Empire",
+  "explanation": "The Balkans were largely under the Ottoman Empire, whose weakening gave rise to nationalist tensions there."
+ },
+ {
+  "chapterId": "rise-of-nationalism-europe",
+  "prompt": "Which symbol replaced the royal standard as the new French flag after the French Revolution of 1789?",
+  "options": [
+   "The fleur-de-lis",
+   "The double-headed eagle",
+   "The oak-leaf crown",
+   "The tricolour"
+  ],
+  "answer": "The tricolour",
+  "explanation": "The revolutionaries introduced the tricolour as a symbol of the French nation, along with ideas like la patrie and le citoyen."
+ },
+ {
+  "chapterId": "rise-of-nationalism-europe",
+  "prompt": "What happened to the crown offered by the Frankfurt Parliament in 1848?",
+  "options": [
+   "It was rejected by the Prussian king Frederick William IV",
+   "It was accepted by the Austrian emperor",
+   "It was accepted by Frederick William IV",
+   "It was given to Victor Emmanuel II"
+  ],
+  "answer": "It was rejected by the Prussian king Frederick William IV",
+  "explanation": "The Frankfurt Parliament offered the crown of a constitutional German monarchy to Frederick William IV of Prussia, who rejected it."
+ },
+ {
+  "chapterId": "rise-of-nationalism-europe",
+  "prompt": "Which best describes the conservative outlook that dominated Europe after 1815?",
+  "options": [
+   "Demand for universal male suffrage and republics",
+   "Support for traditional institutions such as monarchy, the Church and the family",
+   "Belief in free markets without any state role",
+   "Support for the abolition of all social hierarchies"
+  ],
+  "answer": "Support for traditional institutions such as monarchy, the Church and the family",
+  "explanation": "Conservatives wanted to preserve established institutions, though many accepted that modernisation could strengthen the monarchy."
+ },
+ {
+  "chapterId": "rise-of-nationalism-europe",
+  "prompt": "Which of these best explains why the Zollverein is seen as a step towards German unity?",
+  "options": [
+   "It gave Austria control over Prussian trade",
+   "It forced Germans to adopt a single religion",
+   "It created economic ties that strengthened nationalist sentiment among German states",
+   "It made Prussia a colony of Britain"
+  ],
+  "answer": "It created economic ties that strengthened nationalist sentiment among German states",
+  "explanation": "By binding the states in one economic area, the Zollverein built a sense of common interest that fed nationalism."
+ },
+ {
+  "chapterId": "rise-of-nationalism-europe",
+  "prompt": "Who was Cavour, in the story of Italian unification?",
+  "options": [
+   "A republican who founded Young Italy",
+   "The leader of the Red Shirts",
+   "The Pope who opposed the Kingdom of Italy",
+   "The chief minister of Sardinia-Piedmont who led the movement through diplomacy"
+  ],
+  "answer": "The chief minister of Sardinia-Piedmont who led the movement through diplomacy",
+  "explanation": "Cavour was neither a revolutionary nor a democrat; he engineered a diplomatic alliance with France that helped defeat Austria in 1859."
+ },
+ {
+  "chapterId": "nationalism-in-india",
+  "prompt": "Which feature of the Rowlatt Act of 1919 angered Indians?",
+  "options": [
+   "It allowed detention of political prisoners without trial for two years",
+   "It banned Indians from holding government jobs",
+   "It imposed a new tax on salt",
+   "It abolished the Imperial Legislative Council"
+  ],
+  "answer": "It allowed detention of political prisoners without trial for two years",
+  "explanation": "The Rowlatt Act gave the government enormous powers to repress political activities and detain people without trial, and was passed despite the opposition of Indian members."
+ },
+ {
+  "chapterId": "nationalism-in-india",
+  "prompt": "The Jallianwala Bagh massacre of 13 April 1919 took place in which city?",
+  "options": [
+   "Lahore",
+   "Amritsar",
+   "Delhi",
+   "Ahmedabad"
+  ],
+  "answer": "Amritsar",
+  "explanation": "General Dyer's troops fired on a crowd gathered in the enclosed Jallianwala Bagh in Amritsar, many of them there for the Baisakhi fair."
+ },
+ {
+  "chapterId": "nationalism-in-india",
+  "prompt": "The Khilafat Committee formed in Bombay in March 1919 was concerned mainly with what?",
+  "options": [
+   "The ban on Indian newspapers in Bengal",
+   "The partition of Bengal",
+   "The harsh treatment of the Ottoman Emperor after the First World War",
+   "The demand for separate electorates for Muslims"
+  ],
+  "answer": "The harsh treatment of the Ottoman Emperor after the First World War",
+  "explanation": "The Khilafat issue was about the Ottoman Caliph, spiritual head of the Islamic world, and Gandhi saw it as a chance to unite Hindus and Muslims."
+ },
+ {
+  "chapterId": "nationalism-in-india",
+  "prompt": "The peasant satyagraha in Champaran in 1917 was against which system?",
+  "options": [
+   "The zamindari revenue demand",
+   "Forced liquor sales",
+   "The salt tax",
+   "The oppressive indigo plantation system"
+  ],
+  "answer": "The oppressive indigo plantation system",
+  "explanation": "Gandhi inspired the peasants of Champaran in Bihar to struggle against the planters who forced them to grow indigo."
+ },
+ {
+  "chapterId": "nationalism-in-india",
+  "prompt": "Gandhi's 1918 satyagraha in Ahmedabad involved which group?",
+  "options": [
+   "Cotton mill workers",
+   "Indigo farmers",
+   "Plantation labourers in Assam",
+   "Tribal forest dwellers"
+  ],
+  "answer": "Cotton mill workers",
+  "explanation": "In Ahmedabad Gandhi supported the cotton mill workers in their dispute with mill owners over wages."
+ },
+ {
+  "chapterId": "nationalism-in-india",
+  "prompt": "At which Congress session in December 1920 was the Non-Cooperation programme adopted?",
+  "options": [
+   "Lahore",
+   "Nagpur",
+   "Calcutta",
+   "Madras"
+  ],
+  "answer": "Nagpur",
+  "explanation": "After a compromise was worked out at the Nagpur session of December 1920, the Non-Cooperation programme was adopted."
+ },
+ {
+  "chapterId": "nationalism-in-india",
+  "prompt": "What happened at Chauri Chaura in February 1922?",
+  "options": [
+   "Police fired on a peaceful crowd at a fair",
+   "Gandhi broke the salt law",
+   "A crowd attacked a police station and Gandhi then called off the Non-Cooperation Movement",
+   "The Congress declared Purna Swaraj"
+  ],
+  "answer": "A crowd attacked a police station and Gandhi then called off the Non-Cooperation Movement",
+  "explanation": "Violence at Chauri Chaura in Gorakhpur convinced Gandhi that the movement was turning violent, so he withdrew it."
+ },
+ {
+  "chapterId": "nationalism-in-india",
+  "prompt": "Who formed the Swaraj Party within the Congress to argue for a return to council politics?",
+  "options": [
+   "Subhas Chandra Bose and Jawaharlal Nehru",
+   "Lala Lajpat Rai and Bal Gangadhar Tilak",
+   "Muhammad Ali and Shaukat Ali",
+   "C. R. Das and Motilal Nehru"
+  ],
+  "answer": "C. R. Das and Motilal Nehru",
+  "explanation": "Some leaders wanted to participate in the provincial councils and so formed the Swaraj Party under C. R. Das and Motilal Nehru."
+ },
+ {
+  "chapterId": "nationalism-in-india",
+  "prompt": "Why was the Simon Commission, which arrived in India in 1928, greeted with the slogan 'Go back Simon'?",
+  "options": [
+   "It had no Indian member",
+   "It proposed to abolish the Congress",
+   "It recommended an increase in the salt tax",
+   "It was headed by Dyer"
+  ],
+  "answer": "It had no Indian member",
+  "explanation": "The Commission set up to look into the working of the constitutional system had only British members, which Indians saw as an insult."
+ },
+ {
+  "chapterId": "nationalism-in-india",
+  "prompt": "What was demanded in the Lahore Congress session of December 1929 under Jawaharlal Nehru?",
+  "options": [
+   "Dominion status within the empire",
+   "Purna Swaraj, or complete independence",
+   "Separate electorates for depressed classes",
+   "Repeal of the Rowlatt Act"
+  ],
+  "answer": "Purna Swaraj, or complete independence",
+  "explanation": "The Lahore session formalised the demand of Purna Swaraj, and 26 January 1930 was to be celebrated as Independence Day."
+ },
+ {
+  "chapterId": "nationalism-in-india",
+  "prompt": "Where did Gandhi's Salt March of 1930 end?",
+  "options": [
+   "Sabarmati",
+   "Champaran",
+   "Dandi",
+   "Bardoli"
+  ],
+  "answer": "Dandi",
+  "explanation": "Gandhi led the march of about 240 miles from Sabarmati Ashram to Dandi, where he broke the salt law on 6 April."
+ },
+ {
+  "chapterId": "nationalism-in-india",
+  "prompt": "What was agreed in the Gandhi-Irwin Pact of March 1931?",
+  "options": [
+   "Gandhi agreed to stop all satyagrahas for ever",
+   "The salt tax was doubled",
+   "Separate electorates for depressed classes were granted",
+   "Gandhi would attend the Second Round Table Conference and political prisoners would be released"
+  ],
+  "answer": "Gandhi would attend the Second Round Table Conference and political prisoners would be released",
+  "explanation": "Gandhi agreed to call off Civil Disobedience and join the Round Table Conference in London, while the government released political prisoners."
+ },
+ {
+  "chapterId": "nationalism-in-india",
+  "prompt": "The Poona Pact of 1932 was an agreement between which two leaders?",
+  "options": [
+   "Gandhi and Ambedkar",
+   "Gandhi and Irwin",
+   "Nehru and Jinnah",
+   "Motilal Nehru and C. R. Das"
+  ],
+  "answer": "Gandhi and Ambedkar",
+  "explanation": "It gave the depressed classes reserved seats in the legislative councils, though to be voted by the general electorate."
+ },
+ {
+  "chapterId": "nationalism-in-india",
+  "prompt": "Why did Gandhi begin a fast unto death in 1932?",
+  "options": [
+   "To protest against the Rowlatt Act",
+   "To oppose separate electorates for the depressed classes",
+   "To support the Khilafat cause",
+   "To demand a ban on foreign cloth"
+  ],
+  "answer": "To oppose separate electorates for the depressed classes",
+  "explanation": "Gandhi felt separate electorates would slow the integration of the depressed classes into society, which led to the Poona Pact."
+ },
+ {
+  "chapterId": "nationalism-in-india",
+  "prompt": "How did the First World War affect India's economy?",
+  "options": [
+   "Prices fell sharply and exports increased",
+   "Taxes were abolished for the poor",
+   "Defence expenditure rose, financed by war loans and higher taxes, and prices doubled",
+   "Government spending on the army was cut"
+  ],
+  "answer": "Defence expenditure rose, financed by war loans and higher taxes, and prices doubled",
+  "explanation": "Customs duties were raised, income tax introduced, and prices doubled between 1913 and 1918, causing hardship to the common people."
+ },
+ {
+  "chapterId": "nationalism-in-india",
+  "prompt": "Who painted the famous image of Bharat Mata in the Swadeshi era, showing her as a calm, divine figure?",
+  "options": [
+   "Raja Ravi Varma",
+   "Bankim Chandra Chattopadhyay",
+   "Rabindranath Tagore",
+   "Abanindranath Tagore"
+  ],
+  "answer": "Abanindranath Tagore",
+  "explanation": "Abanindranath Tagore's image portrayed Bharat Mata as an ascetic figure, helping to give the nation a visible form."
+ },
+ {
+  "chapterId": "nationalism-in-india",
+  "prompt": "Which novel by Bankim Chandra Chattopadhyay contained the hymn Vande Mataram?",
+  "options": [
+   "Anandamath",
+   "Gora",
+   "Devdas",
+   "Kapalkundala"
+  ],
+  "answer": "Anandamath",
+  "explanation": "Bankim Chandra wrote Vande Mataram in the 1870s, included it in Anandamath, and it was widely sung during the Swadeshi movement in Bengal."
+ },
+ {
+  "chapterId": "nationalism-in-india",
+  "prompt": "Which industrial body was formed in 1927 by Indian business leaders such as G. D. Birla and Purshottamdas Thakurdas?",
+  "options": [
+   "The Indian National Congress",
+   "The Federation of Indian Chambers of Commerce and Industries",
+   "The Swaraj Party",
+   "The Servants of India Society"
+  ],
+  "answer": "The Federation of Indian Chambers of Commerce and Industries",
+  "explanation": "Indian industrialists organised themselves to protect their interests and gave support to the Civil Disobedience Movement."
+ },
+ {
+  "chapterId": "nationalism-in-india",
+  "prompt": "How did women take part in the Civil Disobedience Movement?",
+  "options": [
+   "They led the Round Table Conference delegations",
+   "They refused to pay any land revenue",
+   "They joined protest marches, made salt and picketed liquor and foreign cloth shops",
+   "They formed the first Indian army units"
+  ],
+  "answer": "They joined protest marches, made salt and picketed liquor and foreign cloth shops",
+  "explanation": "Large numbers of women took part, though many saw service to the nation as a sacred duty without changing their domestic status."
+ },
+ {
+  "chapterId": "nationalism-in-india",
+  "prompt": "Who first used folk tales as a way of building national identity in Madras by publishing 'The Folklore of Southern India'?",
+  "options": [
+   "Rabindranath Tagore",
+   "Bankim Chandra",
+   "Abanindranath Tagore",
+   "Natesa Sastri"
+  ],
+  "answer": "Natesa Sastri",
+  "explanation": "Natesa Sastri compiled Tamil folk tales as part of the movement to recover an authentic national culture."
+ },
+ {
+  "chapterId": "nationalism-in-india",
+  "prompt": "When did Mahatma Gandhi return to India from South Africa?",
+  "options": [
+   "January 1915",
+   "April 1919",
+   "March 1930",
+   "August 1920"
+  ],
+  "answer": "January 1915",
+  "explanation": "Gandhi returned in January 1915 after developing satyagraha in South Africa."
+ },
+ {
+  "chapterId": "making-of-a-global-world",
+  "prompt": "Why were the ancient trade routes linking Asia with Europe and Africa called silk routes?",
+  "options": [
+   "They were built from silk",
+   "Chinese silk was a major item carried along them",
+   "They were owned by silk merchants of India",
+   "They ran only through silk-producing villages"
+  ],
+  "answer": "Chinese silk was a major item carried along them",
+  "explanation": "The name comes from the Chinese silk cargoes that travelled westward on these routes."
+ },
+ {
+  "chapterId": "making-of-a-global-world",
+  "prompt": "Which religion spread from eastern India to many parts of Asia along the silk routes?",
+  "options": [
+   "Sikhism",
+   "Zoroastrianism",
+   "Buddhism",
+   "Jainism"
+  ],
+  "answer": "Buddhism",
+  "explanation": "Buddhism, along with Christian missionaries and Muslim preachers, travelled through the intersecting points of the silk routes."
+ },
+ {
+  "chapterId": "making-of-a-global-world",
+  "prompt": "According to the NCERT text, to which island did Arab traders possibly take pasta?",
+  "options": [
+   "Crete",
+   "Cyprus",
+   "Sardinia",
+   "Sicily"
+  ],
+  "answer": "Sicily",
+  "explanation": "One story says noodles went west from China to become spaghetti, another that Arab traders took pasta to Sicily."
+ },
+ {
+  "chapterId": "making-of-a-global-world",
+  "prompt": "Which of these foods was unknown in Europe and Asia before Columbus reached the Americas?",
+  "options": [
+   "The potato",
+   "Wheat",
+   "Rice",
+   "Barley"
+  ],
+  "answer": "The potato",
+  "explanation": "Potatoes, maize, tomatoes, chillies and sweet potatoes were Americas foods that spread worldwide after Europeans arrived there."
+ },
+ {
+  "chapterId": "making-of-a-global-world",
+  "prompt": "Which navigator's voyage of 1492 led Europeans to the Americas?",
+  "options": [
+   "Vasco da Gama",
+   "Christopher Columbus",
+   "Ferdinand Magellan",
+   "Marco Polo"
+  ],
+  "answer": "Christopher Columbus",
+  "explanation": "Columbus sailed west from Spain in 1492 searching for a route to Asia and reached the Americas."
+ },
+ {
+  "chapterId": "making-of-a-global-world",
+  "prompt": "What was the most powerful weapon in the Spanish conquest of the Americas in the sixteenth century?",
+  "options": [
+   "Steel armour",
+   "Large cannons",
+   "Germs such as smallpox",
+   "Naval blockades"
+  ],
+  "answer": "Germs such as smallpox",
+  "explanation": "Native Americans had no immunity to diseases like smallpox, which killed vast numbers and helped the conquerors."
+ },
+ {
+  "chapterId": "making-of-a-global-world",
+  "prompt": "The silver mined in present-day Peru and Mexico helped Europe in which way?",
+  "options": [
+   "It ended Europe's trade with the Ottomans",
+   "It reduced the demand for Asian goods",
+   "It was used to repay Indian debts",
+   "It enhanced Europe's wealth and financed its trade with Asia"
+  ],
+  "answer": "It enhanced Europe's wealth and financed its trade with Asia",
+  "explanation": "Precious metals, especially silver, from American mines added to European wealth and paid for Asian goods."
+ },
+ {
+  "chapterId": "making-of-a-global-world",
+  "prompt": "What was El Dorado, which lured Europeans in the sixteenth century?",
+  "options": [
+   "A legendary city of gold in America",
+   "A silk trading port in China",
+   "A Spanish silver mine",
+   "A route to India across the Pacific"
+  ],
+  "answer": "A legendary city of gold in America",
+  "explanation": "Stories of El Dorado, a fabled city of gold, drove many expeditions into South America."
+ },
+ {
+  "chapterId": "making-of-a-global-world",
+  "prompt": "In return for Asian goods, what flowed from Europe to Asia along the old trade routes?",
+  "options": [
+   "Silk and spices",
+   "Precious metals such as gold and silver",
+   "Cotton and tea",
+   "Potatoes and maize"
+  ],
+  "answer": "Precious metals such as gold and silver",
+  "explanation": "Chinese pottery and Indian textiles and spices went west, while gold and silver flowed east."
+ },
+ {
+  "chapterId": "making-of-a-global-world",
+  "prompt": "Which Chinese product, besides silk, travelled along the silk routes?",
+  "options": [
+   "Rubber",
+   "Tobacco",
+   "Pottery",
+   "Sugar"
+  ],
+  "answer": "Pottery",
+  "explanation": "Chinese pottery travelled the same routes, as did textiles and spices from India and South-East Asia."
+ },
+ {
+  "chapterId": "age-of-industrialisation",
+  "prompt": "What does the term proto-industrialisation describe?",
+  "options": [
+   "Production in modern factories with machines",
+   "Making goods only for the family's use",
+   "Production by the state for the army",
+   "Large-scale industrial production for an international market before factories"
+  ],
+  "answer": "Large-scale industrial production for an international market before factories",
+  "explanation": "In this phase, merchants had goods produced by rural peasants and artisans in homes, before the arrival of factories."
+ },
+ {
+  "chapterId": "age-of-industrialisation",
+  "prompt": "Why did merchants in Europe move to the countryside to have goods produced in the proto-industrial phase?",
+  "options": [
+   "Urban trade and craft guilds were powerful and restricted new entrants",
+   "Villages had cheaper machines",
+   "Towns were destroyed by war",
+   "Peasants refused to work in towns"
+  ],
+  "answer": "Urban trade and craft guilds were powerful and restricted new entrants",
+  "explanation": "Guilds in towns controlled production and trade, so merchants turned to peasants and artisans in the countryside."
+ },
+ {
+  "chapterId": "age-of-industrialisation",
+  "prompt": "Who invented the Spinning Jenny in 1764?",
+  "options": [
+   "Richard Arkwright",
+   "James Hargreaves",
+   "James Watt",
+   "Matthew Boulton"
+  ],
+  "answer": "James Hargreaves",
+  "explanation": "The Spinning Jenny, invented by James Hargreaves, speeded up the spinning process and reduced labour."
+ },
+ {
+  "chapterId": "age-of-industrialisation",
+  "prompt": "Which inventor set up the cotton mill in England?",
+  "options": [
+   "James Hargreaves",
+   "Thomas Newcomen",
+   "Richard Arkwright",
+   "James Watt"
+  ],
+  "answer": "Richard Arkwright",
+  "explanation": "Arkwright's cotton mill brought the costly new machines under a single roof under supervision."
+ },
+ {
+  "chapterId": "age-of-industrialisation",
+  "prompt": "Who improved the steam engine designed by Newcomen so that it could be used in industry?",
+  "options": [
+   "Richard Arkwright",
+   "James Hargreaves",
+   "John Kay",
+   "James Watt"
+  ],
+  "answer": "James Watt",
+  "explanation": "James Watt's improvements, with Matthew Boulton, made the steam engine widely usable in factories."
+ },
+ {
+  "chapterId": "age-of-industrialisation",
+  "prompt": "What was the main job of a gomastha in the East India Company's system?",
+  "options": [
+   "To supervise weavers and check the quality of cloth",
+   "To collect land revenue",
+   "To command company ships",
+   "To make loans to the government"
+  ],
+  "answer": "To supervise weavers and check the quality of cloth",
+  "explanation": "Gomasthas, paid servants of the Company, supervised weavers, collected supplies and examined cloth quality."
+ },
+ {
+  "chapterId": "age-of-industrialisation",
+  "prompt": "Which ports became the new centres of trade as the Surat and Hooghly ports declined from the 1750s?",
+  "options": [
+   "Madras and Cochin",
+   "Bombay and Calcutta",
+   "Delhi and Lahore",
+   "Goa and Pondicherry"
+  ],
+  "answer": "Bombay and Calcutta",
+  "explanation": "As European companies gained power, trade shifted to ports controlled by them, such as Bombay and Calcutta."
+ },
+ {
+  "chapterId": "age-of-industrialisation",
+  "prompt": "What problem did Indian cotton weavers face by the early nineteenth century?",
+  "options": [
+   "Cotton cloth was banned in India",
+   "Too much demand for their cloth",
+   "The export market collapsed and the local market was flooded with Manchester imports",
+   "A shortage of weavers in cities"
+  ],
+  "answer": "The export market collapsed and the local market was flooded with Manchester imports",
+  "explanation": "Cheap machine-made cloth from Manchester shrank the markets for handloom cloth."
+ },
+ {
+  "chapterId": "age-of-industrialisation",
+  "prompt": "Which Indian entrepreneur set up the first iron and steel works at Jamshedpur in 1912?",
+  "options": [
+   "G. D. Birla",
+   "Dwarkanath Tagore",
+   "Seth Hukumchand",
+   "J. N. Tata"
+  ],
+  "answer": "J. N. Tata",
+  "explanation": "Jamsetji Tata's family founded the iron and steel works at Jamshedpur."
+ },
+ {
+  "chapterId": "age-of-industrialisation",
+  "prompt": "Which Indian entrepreneur of Bengal made his fortune in the China trade before 1840s?",
+  "options": [
+   "Dwarkanath Tagore",
+   "J. N. Tata",
+   "Seth Hukumchand",
+   "Dinshaw Petit"
+  ],
+  "answer": "Dwarkanath Tagore",
+  "explanation": "Dwarkanath Tagore set up joint-stock companies but they collapsed in the 1840s."
+ },
+ {
+  "chapterId": "age-of-industrialisation",
+  "prompt": "What was the role of a jobber in Indian factories?",
+  "options": [
+   "A British manager who fixed prices",
+   "An old trusted worker who got people from his village jobs and helped them settle in the city",
+   "An accountant who kept the company records",
+   "A trader who bought finished cloth"
+  ],
+  "answer": "An old trusted worker who got people from his village jobs and helped them settle in the city",
+  "explanation": "Jobbers recruited workers, but also gained power by demanding money and gifts for their favours."
+ },
+ {
+  "chapterId": "age-of-industrialisation",
+  "prompt": "Why did manufacturers print images of Indian gods and goddesses on their labels?",
+  "options": [
+   "To reduce the cost of printing",
+   "To avoid duties",
+   "To give the goods divine approval and make them acceptable to Indian buyers",
+   "To promote the temple trade"
+  ],
+  "answer": "To give the goods divine approval and make them acceptable to Indian buyers",
+  "explanation": "Such images were used to make foreign-made goods appear familiar and respectable to Indian buyers."
+ },
+ {
+  "chapterId": "age-of-industrialisation",
+  "prompt": "Why did many industrialists in Victorian Britain prefer hand labour to machines?",
+  "options": [
+   "Machines were illegal",
+   "Workers refused all wages",
+   "The government banned factories",
+   "There was plenty of cheap labour and demand was seasonal"
+  ],
+  "answer": "There was plenty of cheap labour and demand was seasonal",
+  "explanation": "Abundant workers kept wages low, and hand-made goods carried prestige for the aristocracy and the bourgeoisie."
+ },
+ {
+  "chapterId": "age-of-industrialisation",
+  "prompt": "The first cotton mill in Bombay was set up in which year?",
+  "options": [
+   "1854",
+   "1912",
+   "1920",
+   "1780"
+  ],
+  "answer": "1854",
+  "explanation": "The first cotton mill in Bombay came up in 1854 and went into production after two years."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Where was the earliest kind of print technology, hand printing with woodblocks, developed?",
+  "options": [
+   "Italy",
+   "China, Japan and Korea",
+   "Germany",
+   "England"
+  ],
+  "answer": "China, Japan and Korea",
+  "explanation": "The earliest print technology was developed in China, Japan and Korea."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "The oldest Japanese book printed in AD 868 was which text?",
+  "options": [
+   "The Gulamgiri",
+   "The Bible",
+   "The Buddhist Diamond Sutra",
+   "The Ramayana"
+  ],
+  "answer": "The Buddhist Diamond Sutra",
+  "explanation": "The Buddhist Diamond Sutra of 868 is the oldest Japanese printed book mentioned in the chapter."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Who brought knowledge of woodblock printing to Italy from China in the thirteenth century?",
+  "options": [
+   "Gutenberg",
+   "Martin Luther",
+   "Vasco da Gama",
+   "Marco Polo"
+  ],
+  "answer": "Marco Polo",
+  "explanation": "Marco Polo returned to Italy in 1295 with the knowledge of woodblock printing."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "In which German town did Johann Gutenberg develop the printing press?",
+  "options": [
+   "Strasbourg",
+   "Rome",
+   "Wittenberg",
+   "Venice"
+  ],
+  "answer": "Strasbourg",
+  "explanation": "Gutenberg developed the press at Strasbourg, based on the olive press and the moulds for casting metal type."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "What was the first major book that Gutenberg printed?",
+  "options": [
+   "The Quran",
+   "The Bible",
+   "The Vedas",
+   "The Ramayana"
+  ],
+  "answer": "The Bible",
+  "explanation": "Gutenberg printed about 180 copies of the Bible in three years."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Which religious reformer's Ninety-Five Theses of 1517 were widely printed and criticised the Roman Catholic Church?",
+  "options": [
+   "Menocchio",
+   "John Calvin",
+   "Martin Luther",
+   "Erasmus"
+  ],
+  "answer": "Martin Luther",
+  "explanation": "Luther's writings were printed and read widely, helping the Protestant Reformation."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "What was Menocchio's occupation?",
+  "options": [
+   "A priest",
+   "A printer",
+   "A teacher",
+   "A miller"
+  ],
+  "answer": "A miller",
+  "explanation": "Menocchio was a miller in Italy who read books and reinterpreted the Bible, and was executed after a trial."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "What were penny chapbooks?",
+  "options": [
+   "Cheap pocket-sized books sold by travelling pedlars",
+   "Newspapers for the rich",
+   "Government gazettes",
+   "Religious banned books"
+  ],
+  "answer": "Cheap pocket-sized books sold by travelling pedlars",
+  "explanation": "Chapbooks were sold by petty pedlars called chapmen and were cheap enough for the poor."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Who brought the first printing press to India, to Goa, in the mid-sixteenth century?",
+  "options": [
+   "British traders",
+   "Portuguese missionaries",
+   "Dutch merchants",
+   "Mughal officers"
+  ],
+  "answer": "Portuguese missionaries",
+  "explanation": "Portuguese missionaries brought the press to Goa and printed Konkani books."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Who started the weekly Bengal Gazette?",
+  "options": [
+   "Raja Ram Mohan Roy",
+   "Gangadhar Bhattacharya",
+   "James Augustus Hickey",
+   "Jyotiba Phule"
+  ],
+  "answer": "James Augustus Hickey",
+  "explanation": "Hickey's Bengal Gazette was a private English enterprise and an early Indian periodical."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Which of these was published by Raja Ram Mohan Roy in 1821?",
+  "options": [
+   "Bengal Gazette",
+   "Gulamgiri",
+   "Chhote Aur Bade Ka Sawal",
+   "Sambad Kaumudi"
+  ],
+  "answer": "Sambad Kaumudi",
+  "explanation": "Roy used the Sambad Kaumudi to promote his reformist ideas."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "What did the Vernacular Press Act of 1878 do?",
+  "options": [
+   "Gave the government the right to censor reports and editorials in vernacular papers",
+   "Gave freedom to Indian newspapers",
+   "Banned all English newspapers",
+   "Provided funds to the press"
+  ],
+  "answer": "Gave the government the right to censor reports and editorials in vernacular papers",
+  "explanation": "The Act was modelled on the Irish Press Laws to control criticism of British policies."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Which book of 1871 by Jyotiba Phule discussed the injustices of the caste system?",
+  "options": [
+   "Sambad Kaumudi",
+   "Gulamgiri",
+   "Anandamath",
+   "Amar Jiban"
+  ],
+  "answer": "Gulamgiri",
+  "explanation": "Phule wrote on the oppression of the lower castes in Gulamgiri."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Which work by Kashibaba, a Kanpur mill worker, in 1938 showed the links between caste and class exploitation?",
+  "options": [
+   "Gulamgiri",
+   "Sambad Kaumudi",
+   "Chhote Aur Bade Ka Sawal",
+   "Amar Jiban"
+  ],
+  "answer": "Chhote Aur Bade Ka Sawal",
+  "explanation": "Kashibaba's work argued the two were connected."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Who wrote Amar Jiban, the first full-length autobiography published in Bengali?",
+  "options": [
+   "Kailashbashini Debi",
+   "Pandita Ramabai",
+   "Jyotiba Phule",
+   "Rashsundari Debi"
+  ],
+  "answer": "Rashsundari Debi",
+  "explanation": "Rashsundari Debi, a woman from an orthodox household, secretly learnt to read and wrote about her life."
+ },
+ {
+  "chapterId": "making-of-a-global-world",
+  "prompt": "What name is given to the ancient trade and cultural links that joined Asia with Europe and northern Africa?",
+  "options": [
+   "The Silk Routes",
+   "The Grand Trunk Road",
+   "The Cape Route",
+   "The Royal Road"
+  ],
+  "answer": "The Silk Routes",
+  "explanation": "The Silk Routes linked distant parts of the world; silk from China, textiles and spices from India and goods from the west travelled along them."
+ },
+ {
+  "chapterId": "making-of-a-global-world",
+  "prompt": "Which disease, carried by the Europeans, killed a large part of the native population of the Americas?",
+  "options": [
+   "Smallpox",
+   "Malaria",
+   "Typhoid",
+   "Tuberculosis"
+  ],
+  "answer": "Smallpox",
+  "explanation": "The original inhabitants of the Americas had no immunity against European germs like smallpox, which became a deadly killer."
+ },
+ {
+  "chapterId": "making-of-a-global-world",
+  "prompt": "Introduction of which food crop from the Americas helped poor people in Europe eat better and live longer?",
+  "options": [
+   "Potato",
+   "Rice",
+   "Soyabean",
+   "Tea"
+  ],
+  "answer": "Potato",
+  "explanation": "Europe’s poor began to eat better and live longer once the potato was introduced, as the NCERT text notes."
+ }
+]

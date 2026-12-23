@@ -1,6 +1,6 @@
 import React from 'react';
 import { ArrowLeft, ArrowRight, Layers } from 'lucide-react';
-import { SUBJECTS, chaptersOf, countFor, countForSubject } from '../lib/practice';
+import { SUBJECTS, chaptersOf, countsFor } from '../lib/practice';
 import type { SubjectId } from '../types';
 
 interface Props {
@@ -12,7 +12,10 @@ interface Props {
 export const Chapters: React.FC<Props> = ({ subject, onBack, onPick }) => {
   const meta = SUBJECTS[subject];
   const chapters = chaptersOf(subject);
-  const unit = meta.mode === 'map' ? 'map items' : 'questions';
+  const label = (id: string | 'all') => {
+    const n = countsFor(subject, id);
+    return [n.map ? `${n.map} map items` : '', n.quiz ? `${n.quiz} MCQs` : ''].filter(Boolean).join(' · ');
+  };
   return (
     <main className="mx-auto max-w-6xl px-4 sm:px-6 py-8 pb-16 flex flex-col gap-8">
       <div className="flex flex-col gap-3 reveal">
@@ -34,7 +37,7 @@ export const Chapters: React.FC<Props> = ({ subject, onBack, onPick }) => {
               <Layers className="w-5 h-5" />
             </span>
             <span className="t-h3">All chapters mixed</span>
-            <span className="chip chip-primary ml-auto">{countForSubject(subject)} {unit}</span>
+            <span className="chip chip-primary ml-auto">{label('all')}</span>
           </span>
           <span className="t-body2 text-on-surface-muted">
             Full revision: random questions from every {meta.name} chapter.
@@ -51,7 +54,7 @@ export const Chapters: React.FC<Props> = ({ subject, onBack, onPick }) => {
           >
             <span className="flex items-start justify-between gap-3">
               <span className="t-h3">{c.title}</span>
-              <span className="chip shrink-0">{countFor(c)} {unit}</span>
+              <span className="chip shrink-0">{label(c.id)}</span>
             </span>
             <span className="t-body2 text-on-surface-muted flex-1">{c.description}</span>
             <span className="inline-flex items-center gap-1 t-btn text-primary">

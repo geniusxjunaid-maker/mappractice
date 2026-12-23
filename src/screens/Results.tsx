@@ -11,7 +11,7 @@ import {
   XCircle,
 } from 'lucide-react';
 import { MapView } from '../components/MapView';
-import { chapterById, correctText, formatDuration, questionTitle, zonesOf } from '../lib/practice';
+import { chapterById, correctText, formatDuration, questionTitle, regionsOf, zonesOf } from '../lib/practice';
 import type { Answer, Question, SessionResult } from '../types';
 
 interface Props {
@@ -169,15 +169,16 @@ export const Results: React.FC<Props> = ({ result, onRetrySame, onRetryMistakes,
                   {hasMap && (
                     <div className="flex flex-col gap-2">
                       <MapView
-                        className="h-[440px] max-w-sm w-full mx-auto"
+                        className="h-[420px] max-w-sm w-full mx-auto"
                         userPoint={a?.userPoint}
                         userState={ok ? 'correct' : near ? 'near' : 'wrong'}
                         zones={zonesOf((q as Exclude<Question, { kind: 'mcq' }>).item)}
+                        regions={regionsOf((q as Exclude<Question, { kind: 'mcq' }>).item)}
                         showLine={!!a?.userPoint && !ok}
                         ariaLabel="Review map: green is the correct zone"
                       />
                       <p className="t-body2 text-on-surface-muted text-center">
-                        Green zone = correct place{a?.userPoint ? ' · Coloured dot = your marker' : ''}
+                        Green = correct place{a?.userPoint ? ' · Coloured dot = your marker' : ''}
                       </p>
                     </div>
                   )}
