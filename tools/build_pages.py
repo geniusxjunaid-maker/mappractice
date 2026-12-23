@@ -43,7 +43,7 @@ PAGES = {
 <h2>Analytics</h2>
 <p>At the time of writing we do not run an analytics tool on the site. If that changes, this policy will be updated.</p>
 <h2>Advertising</h2>
-<p>MAPpractice may show ads served by Google AdSense in the future, to help cover the cost of running the site. If ads are shown:</p>
+<p>MAPpractice includes Google AdSense code and may show ads served by Google, to help cover the cost of running the site. When ads are shown:</p>
 <ul>
 <li>Third-party vendors, including Google, use cookies or similar technologies to serve ads based on your previous visits to this and other websites.</li>
 <li>Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and other sites on the internet.</li>
@@ -73,7 +73,7 @@ PAGES = {
 <h2>No warranty and limitation of liability</h2>
 <p>The site is provided "as is" and "as available". To the fullest extent allowed by law, we are not liable for any loss arising from your use of the site, including exam results.</p>
 <h2>Advertising and third-party services</h2>
-<p>The site may display ads from Google AdSense and uses third-party services such as Cloudflare and Google Fonts. Their own terms and privacy policies apply. See our <a href="/privacy">Privacy Policy</a>.</p>
+<p>The site includes Google AdSense and uses third-party services such as Cloudflare and Google Fonts. Their own terms and privacy policies apply. See our <a href="/privacy">Privacy Policy</a>.</p>
 <h2>Intellectual property</h2>
 <p>The text, questions and design of MAPpractice belong to the site owner unless stated otherwise. Names such as CBSE and NCERT belong to their respective owners and are used only to describe the syllabus.</p>
 <h2>Changes</h2>
@@ -115,11 +115,12 @@ TEMPLATE = '''<!doctype html>
 <meta property="og:image" content="{site}/og.png" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" href="/favicon.ico" sizes="any" />
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9633105642686647" crossorigin="anonymous"></script>
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 <style>
-:root {{ --bg:#101210; --card:#1a1d18; --text:#f3f5ef; --muted:#b9bfb0; --line:#33382f; --accent:#b6ff3b; --link:#b6ff3b; }}
-@media (prefers-color-scheme: light) {{ :root {{ --bg:#f5f6f2; --card:#ffffff; --text:#1a1d18; --muted:#4b5045; --line:#cfd3c7; --accent:#3f7a00; --link:#2f5f00; }} }}
+:root {{ --bg:#101210; --card:#1a1d18; --text:#f3f5ef; --muted:#b9bfb0; --line:#33382f; --accent:#b6ff3b; --link:#b6ff3b; --btnfg:#101210; }}
+@media (prefers-color-scheme: light) {{ :root {{ --bg:#f5f6f2; --card:#ffffff; --text:#1a1d18; --muted:#4b5045; --line:#cfd3c7; --accent:#3f7a00; --link:#2f5f00; --btnfg:#ffffff; }} }}
 * {{ box-sizing:border-box; }}
 body {{ margin:0; background:var(--bg); color:var(--text); font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }}
 header, footer {{ max-width:46rem; margin:0 auto; padding:1.25rem 1rem; display:flex; flex-wrap:wrap; gap:.75rem 1.5rem; align-items:center; justify-content:space-between; }}
@@ -135,7 +136,15 @@ p {{ margin:.5rem 0 1rem; }}
 li {{ margin:.35rem 0; }}
 a {{ color:var(--link); text-underline-offset:3px; }}
 nav a {{ color:var(--muted); font-size:.9375rem; }}
-.btn {{ display:inline-block; padding:.7rem 1.1rem; border-radius:.75rem; background:var(--accent); color:#101210; font-weight:600; text-decoration:none; }}
+.btn {{ display:inline-block; padding:.7rem 1.1rem; border-radius:.75rem; background:var(--accent); color:var(--btnfg); font-weight:600; text-decoration:none; }}
+table {{ width:100%; border-collapse:collapse; font-size:.9375rem; margin:.5rem 0 1.25rem; }}
+th, td {{ text-align:left; vertical-align:top; padding:.55rem .6rem; border-bottom:1px solid var(--line); }}
+th {{ color:var(--muted); font-weight:600; }}
+.scroll {{ overflow-x:auto; }}
+.cards {{ display:grid; gap:.75rem; grid-template-columns:repeat(auto-fit,minmax(15rem,1fr)); padding:0; list-style:none; }}
+.cards a {{ display:block; padding:1rem; border:1px solid var(--line); border-radius:.75rem; text-decoration:none; color:var(--text); }}
+.cards a:hover {{ border-color:var(--accent); }}
+.cards small {{ display:block; color:var(--muted); }}
 footer {{ border-top:1px solid var(--line); margin-top:2rem; color:var(--muted); font-size:.875rem; justify-content:center; text-align:center; }}
 </style>
 </head>
@@ -151,14 +160,94 @@ footer {{ border-top:1px solid var(--line); margin-top:2rem; color:var(--muted);
 </article>
 </main>
 <footer>
-<nav aria-label="Site information"><a href="/about">About</a> &nbsp; <a href="/privacy">Privacy Policy</a> &nbsp; <a href="/terms">Terms</a> &nbsp; <a href="/contact">Contact</a></nav>
+<nav aria-label="Site information"><a href="/map-work">Map work guides</a> &nbsp; <a href="/about">About</a> &nbsp; <a href="/privacy">Privacy Policy</a> &nbsp; <a href="/terms">Terms</a> &nbsp; <a href="/contact">Contact</a></nav>
 <p>MAPpractice is an independent study aid and is not affiliated with CBSE.</p>
 </footer>
 </body>
 </html>
 '''
 for slug, (h1, title, desc, body) in PAGES.items():
+    os.makedirs(os.path.dirname(f'{ROOT}/public/{slug}.html'), exist_ok=True)
     open(f'{ROOT}/public/{slug}.html', 'w').write(TEMPLATE.format(title=title, desc=desc, slug=slug, site=SITE, h1=h1, body=body.strip()))
+    print('wrote', slug)
+
+# ---------------- chapter map-work guides (generated from the app's own map data) ----------------
+import json, re, html
+items = json.loads(re.search(r'MapItem\[\] = (\[.*\]);', open(f'{ROOT}/src/data/mapData.ts').read(), re.S).group(1))
+GUIDES = [
+ ('resources-and-development', 'Geography', 'Chapter 1: Resources and Development', 'Soil types of India',
+  'Identify the major soil types of India on the map: alluvial, black, red and yellow, laterite, arid, and forest and mountain soil.',
+  ['In this chapter the board paper asks you to <strong>identify</strong> the major soil types, not to point at a single town. Learn which part of India each soil covers.',
+   'The soil regions on this site are approximate state regions, which is fine for revision. In the exam, follow the shading in your textbook map.'],
+  ['Alluvial soil is the widest: the northern plains and the eastern coastal plains.', 'Black soil sits on the Deccan lava plateau and suits cotton.', 'Laterite soil goes with heavy rain (Kerala, Meghalaya), arid soil with the Thar desert (Rajasthan), forest and mountain soil with the Himalayas.']),
+ ('water-resources', 'Geography', 'Chapter 3: Water Resources', 'Dams and multipurpose projects',
+  'Locate the eight dams in the CBSE list: Salal, Bhakra Nangal, Tehri, Rana Pratap Sagar, Sardar Sarovar, Hirakud, Nagarjuna Sagar and Tungabhadra.',
+  ['Every dam on the list sits on a named river, so the river is your best clue. Mark each dam with a small symbol on the river line, not in the middle of a state.',
+   'Learn the dams from north to south. That order also helps you place them on the map.'],
+  ['North to south: Salal, Bhakra Nangal, Tehri, Rana Pratap Sagar, Sardar Sarovar, Hirakud, Nagarjuna Sagar, Tungabhadra.', 'Rivers in the same order: Chenab, Satluj, Bhagirathi, Chambal, Narmada, Mahanadi, Krishna, Tungabhadra.', 'Hirakud is in western Odisha, not on the coast.']),
+ ('agriculture', 'Geography', 'Chapter 4: Agriculture', 'Crop-growing areas and top producer states',
+  'Identify the major rice and wheat areas, and the largest producer states of sugarcane, tea, coffee, rubber, cotton and jute.',
+  ['Agriculture map questions are for <strong>identification</strong>. You may be asked to name the crop shown on a shaded map, or to mark the leading states of a crop.',
+   'Pair every crop with its top state first, then learn the other states.'],
+  ['Rice: eastern and southern plains and deltas. Wheat: the north and north-west plains.', 'Tea: Assam and West Bengal. Coffee: Karnataka (also Kerala, Tamil Nadu). Rubber: Kerala.', 'Cotton: Gujarat and Maharashtra (black soil). Jute: West Bengal. Sugarcane: Uttar Pradesh, then Maharashtra and Karnataka.']),
+ ('minerals-and-energy', 'Geography', 'Chapter 5: Minerals and Energy Resources', 'Mines, oil fields and power plants',
+  'Locate iron ore mines, coal mines, oil fields, thermal power plants and nuclear power plants from the CBSE list.',
+  ['This chapter has the longest list: 22 places in five groups. Learn one group at a time, and note the state of each place.',
+   'Several places are in the same region (for example the Damodar valley coal mines), so grouping them makes them easy to remember.'],
+  ['Mumbai High and Bassein are offshore: mark them in the sea, not on land.', 'Nuclear plants from north to south: Narora, Kakrapara, Tarapur, Kalpakkam.', 'Digboi and Naharkatia are oil fields in Assam, close to each other.']),
+ ('manufacturing-industries', 'Geography', 'Chapter 6: Manufacturing Industries', 'Cotton textile, iron and steel, software parks',
+  'Locate cotton textile centres, iron and steel plants and software technology parks from the CBSE list.',
+  ['Industries follow raw material, power and markets. Cotton textile centres lie near cotton-growing black soil, and iron and steel plants lie near iron ore and coal.',
+   'Software technology parks are mostly in big cities and state capitals. Learn them as one city list.'],
+  ['Iron and steel plants: Durgapur, Bokaro, Jamshedpur, Bhilai, Vijayanagar, Salem.', 'Cotton textile: Mumbai, Indore, Surat, Kanpur, Coimbatore.', 'Software parks include Noida, Gandhinagar, Pune, Hyderabad, Bengaluru, Chennai and Thiruvananthapuram, along with Mumbai.']),
+ ('lifelines', 'Geography', 'Chapter 7: Lifelines of National Economy', 'Sea ports and international airports',
+  'Locate the major sea ports and international airports from the CBSE list. This chapter is assessed through map pointing only.',
+  ['Chapter 7 has no theory questions in the board paper; only map pointing is evaluated. That makes the ports and airports list worth learning well.',
+   'Go round the coast: west coast ports first, then the east coast. Airports are named after leaders, so learn the city and the airport name together.'],
+  ['West coast: Kandla, Mumbai, Marmagao, New Mangalore, Kochi. South tip: Tuticorin.', 'East coast: Chennai, Visakhapatnam, Paradip, Haldia.', 'Airports: Amritsar, Delhi, Mumbai, Chennai, Kolkata, Hyderabad.']),
+ ('nationalism-in-india', 'History', 'Nationalism in India', 'Congress sessions and Gandhian movements',
+  'Locate the Congress sessions at Calcutta, Nagpur and Madras and the places of the Kheda, Champaran and Ahmedabad Satyagrahas, Jallianwala Bagh and the Dandi March.',
+  ['History map work in Class 10 covers eight places. Pair each place with its year and what happened there.',
+   'The three Satyagrahas of 1917-18 were Champaran (indigo), Kheda (revenue) and Ahmedabad (mill workers). Jallianwala Bagh (1919) is in Amritsar and Dandi (1930) is on the Gujarat coast.'],
+  ['Congress sessions: Calcutta (Sept 1920), Nagpur (Dec 1920), Madras (1927).', 'Champaran is in Bihar. Kheda and Ahmedabad are in Gujarat.', 'Dandi is on the coast of Gujarat, the end of the Salt March.']),
+]
+def e(s): return html.escape(s)
+def guide_body(slug, subject, kicker, sub, desc, intro, tips):
+    its = [i for i in items if i['chapterId'] == slug]
+    groups = {}
+    for i in its: groups.setdefault(i['kind'], []).append(i)
+    out = [f'<p><strong>{e(subject)} · {e(kicker)}</strong></p>']
+    out += [f'<p>{t}</p>' for t in intro]
+    out.append('<h2>Quick tips</h2><ul>' + ''.join(f'<li>{e(t)}</li>' for t in tips) + '</ul>')
+    out.append(f'<h2>All {len(its)} map items</h2>')
+    for kind, gl in groups.items():
+        out.append(f'<h3>{e(kind)}</h3><div class="scroll"><table><thead><tr><th>Name</th><th>Where</th><th>Remember</th></tr></thead><tbody>')
+        for i in gl:
+            nm = i['name'].replace(': major producing states', '')
+            out.append(f'<tr><td><strong>{e(nm)}</strong></td><td>{e(i["hint"])}</td><td>{e(i["fact"])}</td></tr>')
+        out.append('</tbody></table></div>')
+    out.append('<h2>Practise this chapter</h2><p>Test yourself on this chapter with the interactive map. Every test has at least 10 questions.</p><p><a class="btn" href="/">Start practising</a></p>')
+    out.append('<p>More: <a href="/map-work">all Class 10 SST map work guides</a>.</p>')
+    return '\n'.join(out)
+
+for slug, subject, kicker, sub, desc, intro, tips in GUIDES:
+    path = f'map-work/{slug}'
+    n = len([i for i in items if i['chapterId'] == slug])
+    title = f'{kicker.split(": ")[-1]} Map Work, CBSE Class 10 SST | MapPractice'
+    PAGES[path] = (f'{kicker.split(": ")[-1]}: {sub}', title, desc, guide_body(slug, subject, kicker, sub, desc, intro, tips))
+hub = ['<p>This is the CBSE Class X Social Science map work list for 2026-27, chapter by chapter. Each guide lists every place with its location and a short fact, and links to interactive practice.</p>',
+       '<p>In the board paper, map items are worth a few marks, and they come from the official list in the syllabus. Geography has 5 chapters with map work and History has one. Political Science and Economics have no map work.</p>',
+       '<ul class="cards">']
+for slug, subject, kicker, sub, desc, intro, tips in GUIDES:
+    n = len([i for i in items if i['chapterId'] == slug])
+    hub.append(f'<li><a href="/map-work/{slug}"><strong>{e(kicker)}</strong><small>{e(subject)} · {n} items · {e(sub)}</small></a></li>')
+hub.append('</ul><p>Always cross-check with your school and the latest CBSE circular. <a href="/">Start practising</a>.</p>')
+PAGES['map-work'] = ('CBSE Class 10 SST Map Work 2026-27', 'CBSE Class 10 SST Map Work List 2026-27 | MapPractice',
+  'Chapter-wise CBSE Class 10 Social Science map work for 2026-27: soils, dams, crops, minerals, industries, ports, airports and Nationalism in India.', '\n'.join(hub))
+for slug in ['map-work'] + [f'map-work/{g[0]}' for g in GUIDES]:
+    h1, title, desc, body = PAGES[slug]
+    os.makedirs(os.path.dirname(f'{ROOT}/public/{slug}.html'), exist_ok=True)
+    open(f'{ROOT}/public/{slug}.html', 'w').write(TEMPLATE.format(title=title, desc=desc, slug=slug, site=SITE, h1=h1, body=body))
     print('wrote', slug)
 urls = [f'{SITE}/'] + [f'{SITE}/{s}' for s in PAGES]
 with open(f'{ROOT}/public/sitemap.xml', 'w') as f:

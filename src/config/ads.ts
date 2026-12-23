@@ -2,7 +2,7 @@
  * Google AdSense configuration (the ONE place to edit).
  *
  * To turn ads on after Google approves the site:
- *  1. Paste your publisher ID below (looks like "ca-pub-1234567890123456").
+ *  1. Publisher ID is already set below.
  *  2. Create display ad units in AdSense and paste each unit's numeric slot ID into SLOTS.
  *  3. Set ADS_ENABLED to true, rebuild and deploy.
  *  4. Put your ads.txt line in public/ads.txt.
@@ -12,7 +12,7 @@
  */
 export const ADS_ENABLED = false;
 
-export const ADSENSE_PUBLISHER_ID = 'YOUR_ADSENSE_PUBLISHER_ID';
+export const ADSENSE_PUBLISHER_ID = 'ca-pub-9633105642686647';
 
 export const SLOTS = {
   /** Home page, between the subject cards and the "How it works" steps */

@@ -1,6 +1,7 @@
 import React from 'react';
 
 const LINKS = [
+  { href: '/map-work', label: 'Map work guides' },
   { href: '/about', label: 'About' },
   { href: '/privacy', label: 'Privacy Policy' },
   { href: '/terms', label: 'Terms' },

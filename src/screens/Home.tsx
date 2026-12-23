@@ -118,6 +118,13 @@ export const Home: React.FC<{ onPick: (s: SubjectId) => void }> = ({ onPick }) =
             </article>
           ))}
         </div>
+        <p className="t-body1 mt-6">
+          Want to revise before you practise? Read the{' '}
+          <a href="/map-work" className="text-primary underline underline-offset-4">
+            chapter-wise Class 10 SST map work guides
+          </a>
+          .
+        </p>
       </section>
 
       <p className="t-body2 text-on-surface-muted text-center mt-12">

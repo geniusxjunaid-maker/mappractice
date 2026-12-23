@@ -1,10 +1,2 @@
 # ads.txt for mappractice.pages.dev
-#
-# Add your official Google AdSense line below AFTER Google approves your site.
-# AdSense shows it in: AdSense > Sites > (your site) > ads.txt snippet.
-# It looks like this (replace the pub number with YOUR publisher ID, without "ca-"):
-#
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
-#
-# Remove the leading "# " only on the real line you copy from AdSense.
-# Keep every line in this file when you add more ad partners.
+google.com, pub-9633105642686647, DIRECT, f08c47fec0942fa0

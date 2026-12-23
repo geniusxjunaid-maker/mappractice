@@ -15,11 +15,12 @@
 <meta property="og:image" content="https://mappractice.pages.dev/og.png" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" href="/favicon.ico" sizes="any" />
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9633105642686647" crossorigin="anonymous"></script>
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 <style>
-:root { --bg:#101210; --card:#1a1d18; --text:#f3f5ef; --muted:#b9bfb0; --line:#33382f; --accent:#b6ff3b; --link:#b6ff3b; }
-@media (prefers-color-scheme: light) { :root { --bg:#f5f6f2; --card:#ffffff; --text:#1a1d18; --muted:#4b5045; --line:#cfd3c7; --accent:#3f7a00; --link:#2f5f00; } }
+:root { --bg:#101210; --card:#1a1d18; --text:#f3f5ef; --muted:#b9bfb0; --line:#33382f; --accent:#b6ff3b; --link:#b6ff3b; --btnfg:#101210; }
+@media (prefers-color-scheme: light) { :root { --bg:#f5f6f2; --card:#ffffff; --text:#1a1d18; --muted:#4b5045; --line:#cfd3c7; --accent:#3f7a00; --link:#2f5f00; --btnfg:#ffffff; } }
 * { box-sizing:border-box; }
 body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
 header, footer { max-width:46rem; margin:0 auto; padding:1.25rem 1rem; display:flex; flex-wrap:wrap; gap:.75rem 1.5rem; align-items:center; justify-content:space-between; }
@@ -35,7 +36,15 @@ p { margin:.5rem 0 1rem; }
 li { margin:.35rem 0; }
 a { color:var(--link); text-underline-offset:3px; }
 nav a { color:var(--muted); font-size:.9375rem; }
-.btn { display:inline-block; padding:.7rem 1.1rem; border-radius:.75rem; background:var(--accent); color:#101210; font-weight:600; text-decoration:none; }
+.btn { display:inline-block; padding:.7rem 1.1rem; border-radius:.75rem; background:var(--accent); color:var(--btnfg); font-weight:600; text-decoration:none; }
+table { width:100%; border-collapse:collapse; font-size:.9375rem; margin:.5rem 0 1.25rem; }
+th, td { text-align:left; vertical-align:top; padding:.55rem .6rem; border-bottom:1px solid var(--line); }
+th { color:var(--muted); font-weight:600; }
+.scroll { overflow-x:auto; }
+.cards { display:grid; gap:.75rem; grid-template-columns:repeat(auto-fit,minmax(15rem,1fr)); padding:0; list-style:none; }
+.cards a { display:block; padding:1rem; border:1px solid var(--line); border-radius:.75rem; text-decoration:none; color:var(--text); }
+.cards a:hover { border-color:var(--accent); }
+.cards small { display:block; color:var(--muted); }
 footer { border-top:1px solid var(--line); margin-top:2rem; color:var(--muted); font-size:.875rem; justify-content:center; text-align:center; }
 </style>
 </head>
@@ -62,7 +71,7 @@ footer { border-top:1px solid var(--line); margin-top:2rem; color:var(--muted); 
 </article>
 </main>
 <footer>
-<nav aria-label="Site information"><a href="/about">About</a> &nbsp; <a href="/privacy">Privacy Policy</a> &nbsp; <a href="/terms">Terms</a> &nbsp; <a href="/contact">Contact</a></nav>
+<nav aria-label="Site information"><a href="/map-work">Map work guides</a> &nbsp; <a href="/about">About</a> &nbsp; <a href="/privacy">Privacy Policy</a> &nbsp; <a href="/terms">Terms</a> &nbsp; <a href="/contact">Contact</a></nav>
 <p>MAPpractice is an independent study aid and is not affiliated with CBSE.</p>
 </footer>
 </body>

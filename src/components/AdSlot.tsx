@@ -11,7 +11,8 @@ const SCRIPT_ID = 'adsense-script';
 
 /** Adds Google's ad script once. Does nothing when ads are disabled or not configured. */
 function loadAdsScript(): void {
-  if (!adsReady() || document.getElementById(SCRIPT_ID)) return;
+  // index.html already carries Google's snippet (needed for AdSense site review): never add a second one
+  if (!adsReady() || document.getElementById(SCRIPT_ID) || document.querySelector('script[src*="adsbygoogle.js"]')) return;
   const s = document.createElement('script');
   s.id = SCRIPT_ID;
   s.async = true;
