@@ -58,7 +58,7 @@ D = json.load(open(f'{ROOT}/tools/items.json'))
 CHMAP = {'minerals-energy': 'minerals-and-energy', 'manufacturing': 'manufacturing-industries', 'nationalism': 'nationalism-in-india'}
 DROP = {'mov-chauri', 'ind-kolkata', 'port-kolkata'}
 CROPS = {
- 'crop-rice': ('Rice', ['West Bengal','Odisha','Andhra Pradesh','Telangana','Punjab','Uttar Pradesh','Bihar','Assam','Chhattisgarh','Tamil Nadu'], 'Mark a major rice-growing state'),
+ 'crop-rice': ('Rice', ['West Bengal','Odisha','Andhra Pradesh','Telangana','Punjab','Uttar Pradesh','Bihar','Assam','Chhattisgarh','Tamil Nadu','Haryana'], 'Mark a major rice-growing state'),
  'crop-wheat': ('Wheat', ['Uttar Pradesh','Punjab','Haryana','Madhya Pradesh','Rajasthan','Bihar'], 'Mark a major wheat-growing state'),
  'crop-sugarcane': ('Sugarcane', ['Uttar Pradesh','Maharashtra','Karnataka'], 'Mark a major sugarcane-producing state'),
  'crop-tea': ('Tea', ['Assam','West Bengal'], 'Mark a major tea-producing state'),

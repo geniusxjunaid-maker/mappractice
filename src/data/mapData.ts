@@ -130,7 +130,7 @@ export const MAP_ITEMS: MapItem[] = [
    "rice"
   ],
   "hint": "Plains and deltas with high rainfall or irrigation",
-  "fact": "Rice grows in the Ganga plains, the eastern and southern coastal plains and deltas, Assam and irrigated Punjab. Accepted states on this map: West Bengal, Odisha, Andhra Pradesh, Telangana, Punjab, Uttar Pradesh, Bihar, Assam, Chhattisgarh, Tamil Nadu.",
+  "fact": "Rice grows in the Ganga plains, the eastern and southern coastal plains and deltas, Assam and irrigated Punjab. Accepted states on this map: West Bengal, Odisha, Andhra Pradesh, Telangana, Punjab, Uttar Pradesh, Bihar, Assam, Chhattisgarh, Tamil Nadu, Haryana.",
   "states": [
    "West Bengal",
    "Odisha",
@@ -141,7 +141,8 @@ export const MAP_ITEMS: MapItem[] = [
    "Bihar",
    "Assam",
    "Chhattisgarh",
-   "Tamil Nadu"
+   "Tamil Nadu",
+   "Haryana"
   ],
   "ask": "Mark a major rice-growing state",
   "askIdentify": "Which crop is grown in the shaded states?"
