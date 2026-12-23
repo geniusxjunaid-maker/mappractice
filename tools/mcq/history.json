@@ -946,5 +946,293 @@
   ],
   "answer": "Potato",
   "explanation": "Europe’s poor began to eat better and live longer once the potato was introduced, as the NCERT text notes."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Which Japanese artist is known for ukiyo (pictures of the floating world) woodblock prints?",
+  "options": [
+   "Hokusai Tanaka",
+   "Kitagawa Utamaro",
+   "Marco Polo",
+   "Kashibaba"
+  ],
+  "answer": "Kitagawa Utamaro",
+  "explanation": "Kitagawa Utamaro was a famous artist of ukiyo prints, which depicted urban culture and the lives of courtesans and artists in Edo."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "What was the Diamond Sutra, printed in 868 CE?",
+  "options": [
+   "A Chinese book of folk tales",
+   "A Buddhist text printed by Buddhist missionaries",
+   "A Japanese book of woodblock pictures",
+   "A Korean book on science"
+  ],
+  "answer": "A Buddhist text printed by Buddhist missionaries",
+  "explanation": "The Diamond Sutra is the oldest Japanese-linked Buddhist text; Buddhist missionaries from China brought printing technology to Japan, and it dates to 868 CE."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "What is the Jikji, linked to Korea?",
+  "options": [
+   "A collection of Korean folk songs",
+   "The oldest known book printed with movable metal type",
+   "A Korean newspaper of the 19th century",
+   "A Buddhist epic written in Japan"
+  ],
+  "answer": "The oldest known book printed with movable metal type",
+  "explanation": "Jikji, a Korean Buddhist text, is regarded as the world's oldest surviving book printed with movable metal type."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Who took the knowledge of woodblock printing from China to Italy in 1295?",
+  "options": [
+   "Johann Gutenberg",
+   "Martin Luther",
+   "Marco Polo",
+   "Erasmus"
+  ],
+  "answer": "Marco Polo",
+  "explanation": "Marco Polo, the great explorer, returned to Italy in 1295 with the knowledge of woodblock printing from China."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Which German goldsmith developed the first printing press in the 1430s?",
+  "options": [
+   "Richard Hoe",
+   "Johann Gutenberg",
+   "Thomas Paine",
+   "Jean Jacques Rousseau"
+  ],
+  "answer": "Johann Gutenberg",
+  "explanation": "Johann Gutenberg, who grew up on a large agricultural estate, perfected the printing press at Strasbourg in the 1430s."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "What is the first book Gutenberg printed with his press?",
+  "options": [
+   "The Diamond Sutra",
+   "The Bible",
+   "Gulamgiri",
+   "The Ninety-Five Theses"
+  ],
+  "answer": "The Bible",
+  "explanation": "The first book Gutenberg printed was the Bible; about 180 copies were produced in three years."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Who wrote the Ninety-Five Theses criticising the practices and rituals of the Roman Catholic Church?",
+  "options": [
+   "Erasmus",
+   "Menocchio",
+   "Martin Luther",
+   "Louis-Sebastien Mercier"
+  ],
+  "answer": "Martin Luther",
+  "explanation": "Martin Luther wrote the Ninety-Five Theses in 1517, and his writings, in print, started the Protestant Reformation."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Menocchio, a miller of sixteenth-century Italy, is known because he:",
+  "options": [
+   "Invented the rotary press",
+   "Reinterpreted the message of the Bible, which angered the Roman Catholic Church",
+   "Compiled German folk tales",
+   "Ruled the Roman Catholic Church"
+  ],
+  "answer": "Reinterpreted the message of the Bible, which angered the Roman Catholic Church",
+  "explanation": "Menocchio read books and formed his own views of God and Creation, which enraged the Roman Catholic Church; he was hauled up and executed."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Which Latin scholar and Catholic reformer criticised the excesses of Catholicism but had deep anxieties about printing?",
+  "options": [
+   "Erasmus",
+   "Thomas Paine",
+   "Martin Luther",
+   "Voltaire"
+  ],
+  "answer": "Erasmus",
+  "explanation": "Erasmus criticised the Church but worried about printed books, saying some were of little value or dangerous to the scholar."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Who said, 'The printing press is the most powerful engine of progress and public opinion is the force that will sweep despotism away'?",
+  "options": [
+   "Louise-Sebastien Mercier",
+   "Jean Jacques Rousseau",
+   "Martin Luther",
+   "Richard Hoe"
+  ],
+  "answer": "Louise-Sebastien Mercier",
+  "explanation": "Mercier, a novelist of eighteenth-century France, believed print would end despotism and bring enlightenment."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Richard M. Hoe is remembered for perfecting which invention?",
+  "options": [
+   "The first woodblock",
+   "The power-driven cylindrical press",
+   "The offset press",
+   "The Linotype machine"
+  ],
+  "answer": "The power-driven cylindrical press",
+  "explanation": "Richard M. Hoe of New York perfected the power-driven cylindrical press in the mid-nineteenth century; it could print 8,000 sheets per hour."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Which weekly magazine was started by James Augustus Hickey in 1780?",
+  "options": [
+   "Bengal Gazette",
+   "Sambad Kaumudi",
+   "Kesari",
+   "Bombay Samachar"
+  ],
+  "answer": "Bengal Gazette",
+  "explanation": "James Augustus Hickey started the Bengal Gazette, a commercial enterprise that was open to all but influenced by none. Warren Hastings persecuted him."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Who started the Sambad Kaumudi in 1821?",
+  "options": [
+   "Raja Ram Mohan Roy",
+   "Bal Gangadhar Tilak",
+   "Jyotiba Phule",
+   "Pandita Ramabai"
+  ],
+  "answer": "Raja Ram Mohan Roy",
+  "explanation": "Ram Mohan Roy's Sambad Kaumudi promoted social reform; Hindu orthodoxy replied with the Samachar Chandrika."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Which Gujarati newspaper began publication in 1822?",
+  "options": [
+   "Bombay Samachar",
+   "Jam-i-Jahan Nama",
+   "Kesari",
+   "Samachar Chandrika"
+  ],
+  "answer": "Bombay Samachar",
+  "explanation": "Bombay Samachar began in 1822; Persian papers Jam-i-Jahan Nama and Shamsul Akhbar started the same year."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Which Indian women author wrote Amar Jiban, one of the first full-length autobiographies in Bengali, published in 1876?",
+  "options": [
+   "Tarabai Shinde",
+   "Rashsundari Debi",
+   "Pandita Ramabai",
+   "Kailashbashini Debi"
+  ],
+  "answer": "Rashsundari Debi",
+  "explanation": "Rashsundari Debi, a young married girl, learnt to read in secret in her kitchen and wrote Amar Jiban."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Who wrote Istri Dharm Vichar, a book that taught women how to be obedient wives?",
+  "options": [
+   "Ram Chaddha",
+   "Jyotiba Phule",
+   "Kashibaba",
+   "Lakshminath Bezbaruah"
+  ],
+  "answer": "Ram Chaddha",
+  "explanation": "Ram Chaddha published Istri Dharm Vichar in the early twentieth century to teach women to be obedient wives."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Which book by Jyotiba Phule wrote about the injustices of the caste system?",
+  "options": [
+   "Gulamgiri",
+   "Chhote Aur Bade Ka Sawal",
+   "Kesari",
+   "Burhi Aair Sadhu"
+  ],
+  "answer": "Gulamgiri",
+  "explanation": "Jyotiba Phule's Gulamgiri (1871) wrote about the injustices of the caste system."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Which Kanpur mill worker wrote Chhote Aur Bade Ka Sawal in 1938 to show the links between caste and class exploitation?",
+  "options": [
+   "Kashibaba",
+   "Sudarshan Chakra",
+   "Bal Gangadhar Tilak",
+   "Jyotiba Phule"
+  ],
+  "answer": "Kashibaba",
+  "explanation": "Kashibaba, a Kanpur mill worker, wrote and published Chhote Aur Bade Ka Sawal; Sudarshan Chakra's Sacchi Kavitayan was also a worker's writing."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Who edited the newspaper Kesari, which strongly criticised colonial rule?",
+  "options": [
+   "Bal Gangadhar Tilak",
+   "Raja Ram Mohan Roy",
+   "Lakshminath Bezbaruah",
+   "Ram Chaddha"
+  ],
+  "answer": "Bal Gangadhar Tilak",
+  "explanation": "Bal Gangadhar Tilak's Kesari criticised colonial rule, leading to his imprisonment in 1908."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Which Assamese author wrote Burhi Aair Sadhu (Grandma's Tales)?",
+  "options": [
+   "Lakshminath Bezbaruah",
+   "Kashibaba",
+   "Gangadhar Bhattacharya",
+   "Sudarshan Chakra"
+  ],
+  "answer": "Lakshminath Bezbaruah",
+  "explanation": "Lakshminath Bezbaruah is a pioneer of Assamese literature and wrote Burhi Aair Sadhu."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Who agreed to revise the press laws in the 1820s, and who later formulated rules that restored the earlier press freedoms?",
+  "options": [
+   "Bentinck agreed; Thomas Macaulay formulated the new rules",
+   "Warren Hastings agreed; Hickey formulated the new rules",
+   "Macaulay agreed; Bentinck formulated the new rules",
+   "Lord Canning agreed; Tilak formulated the new rules"
+  ],
+  "answer": "Bentinck agreed; Thomas Macaulay formulated the new rules",
+  "explanation": "Governor-General Bentinck agreed to revise press laws, and Thomas Macaulay, a colonial official, formulated new rules that restored the earlier freedoms."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Which two German brothers compiled traditional folk tales from peasants in the nineteenth century?",
+  "options": [
+   "Grimm Brothers",
+   "Gutenberg Brothers",
+   "Hoe Brothers",
+   "Wright Brothers"
+  ],
+  "answer": "Grimm Brothers",
+  "explanation": "The Grimm Brothers collected folk tales in Germany; printing helped spread such tales widely."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "What was the Battala in Calcutta known for?",
+  "options": [
+   "A Muslim seminary",
+   "An area devoted to printing popular books",
+   "A women's school",
+   "A press law"
+  ],
+  "answer": "An area devoted to printing popular books",
+  "explanation": "Battala in central Calcutta was devoted to the printing of popular books, often with cheap woodcut illustrations."
+ },
+ {
+  "chapterId": "print-culture",
+  "prompt": "Which seminary, established in 1867, published fatwas telling Muslims how to conduct themselves in everyday life?",
+  "options": [
+   "Deoband Seminary",
+   "Khalsa College",
+   "Battala Seminary",
+   "Banaras Seminary"
+  ],
+  "answer": "Deoband Seminary",
+  "explanation": "The Deoband Seminary, founded in 1867, published thousands of fatwas telling Muslim readers how to conduct themselves."
  }
 ]
