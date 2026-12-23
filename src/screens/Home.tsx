@@ -2,6 +2,7 @@ import React from 'react';
 import { ArrowRight, Globe2, Landmark, MapPin, ScrollText, ListChecks, BarChart3, Coins } from 'lucide-react';
 import { Brand } from '../components/Brand';
 import { SUBJECTS, SUBJECT_ORDER, countsFor } from '../lib/practice';
+import { AdSlot } from '../components/AdSlot';
 import type { SubjectId } from '../types';
 
 const ICONS: Record<SubjectId, React.ComponentType<{ className?: string }>> = {
@@ -63,6 +64,8 @@ export const Home: React.FC<{ onPick: (s: SubjectId) => void }> = ({ onPick }) =
           );
         })}
       </section>
+
+      <AdSlot name="home" className="mt-10" />
 
       <section aria-label="How it works" className="mt-14 grid grid-cols-1 sm:grid-cols-3 gap-5">
         {[

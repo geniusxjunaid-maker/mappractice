@@ -1,4 +1,5 @@
 import React, { useMemo, useState } from 'react';
+import { AdSlot } from '../components/AdSlot';
 import {
   CheckCircle2,
   ChevronDown,
@@ -188,6 +189,8 @@ export const Results: React.FC<Props> = ({ result, onRetrySame, onRetryMistakes,
           );
         })}
       </section>
+
+      <AdSlot name="results" />
 
       <p className="t-body2 text-on-surface-muted flex items-center justify-center gap-2 text-center">
         <ShieldCheck className="w-4 h-4 text-primary shrink-0" />

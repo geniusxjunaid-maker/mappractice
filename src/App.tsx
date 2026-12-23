@@ -7,6 +7,7 @@ import { Practice } from './screens/Practice';
 import { Results } from './screens/Results';
 import { buildQuestions } from './lib/practice';
 import { enterFullscreen } from './lib/fullscreen';
+import { Footer } from './components/Footer';
 import type { Question, SessionConfig, SessionResult, SubjectId } from './types';
 
 type Screen =
@@ -138,6 +139,8 @@ export default function App() {
           onHome={goHome}
         />
       )}
+
+      {screen.name !== 'practice' && <Footer />}
     </div>
   );
 }

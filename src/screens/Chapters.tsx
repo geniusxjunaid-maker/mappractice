@@ -1,6 +1,7 @@
 import React from 'react';
 import { ArrowLeft, ArrowRight, Layers } from 'lucide-react';
 import { SUBJECTS, chaptersOf, countsFor } from '../lib/practice';
+import { AdSlot } from '../components/AdSlot';
 import type { SubjectId } from '../types';
 
 interface Props {
@@ -63,6 +64,8 @@ export const Chapters: React.FC<Props> = ({ subject, onBack, onPick }) => {
           </button>
         ))}
       </section>
+
+      <AdSlot name="chapters" className="mt-10" />
     </main>
   );
 };
