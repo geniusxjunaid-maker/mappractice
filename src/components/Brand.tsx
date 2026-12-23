@@ -6,6 +6,8 @@ export const Brand: React.FC<{ size?: 'sm' | 'lg' }> = ({ size = 'sm' }) => (
     <img
       src={logoSrc}
       alt=""
+      width={256}
+      height={197}
       className={`${size === 'lg' ? 'h-16' : 'h-10'} w-auto object-contain`}
       draggable={false}
     />

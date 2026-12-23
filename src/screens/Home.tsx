@@ -80,6 +80,43 @@ export const Home: React.FC<{ onPick: (s: SubjectId) => void }> = ({ onPick }) =
         ))}
       </section>
 
+      <section aria-labelledby="about-title" className="mt-16">
+        <h2 id="about-title" className="t-h2 mb-6">About MAPpractice</h2>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+          {[
+            {
+              title: 'What is MAPpractice?',
+              body: 'A free website where CBSE Class 10 students practise Social Science map work and chapter MCQs. It works in the browser on phones, tablets and computers. There is no account, and nothing you do is saved.',
+            },
+            {
+              title: 'Who is it for?',
+              body: 'Students preparing for the CBSE Class X Social Science board exam, and teachers or parents who want a quick way to revise map pointing and objective questions.',
+            },
+            {
+              title: 'How do I practise Geography maps?',
+              body: 'Choose Geography, then a chapter. Tap the India map to mark soil types, dams, crops, minerals, power plants, industries, ports and airports. Or choose Identify to name the marked place. Zoom and drag the map for accuracy.',
+            },
+            {
+              title: 'How do I practise History maps?',
+              body: 'Choose History, then Nationalism in India. Mark the Congress session cities and the places of the Kheda, Champaran and Ahmedabad Satyagrahas, Jallianwala Bagh and the Dandi March.',
+            },
+            {
+              title: 'How does the quiz work?',
+              body: 'Every test has at least 10 questions with instant feedback. Map and MCQ questions can be mixed. At the end you see your score and the correct answer for each question, and you can practise your mistakes again.',
+            },
+            {
+              title: 'What will I learn?',
+              body: 'Where the places in the CBSE map list are, plus key facts about each one. MCQs cover Geography, History, Political Science and Economics chapters from the 2026-27 syllabus.',
+            },
+          ].map((c) => (
+            <article key={c.title} className="card flex flex-col gap-2">
+              <h3 className="t-h4">{c.title}</h3>
+              <p className="t-body2 text-on-surface-muted">{c.body}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
       <p className="t-body2 text-on-surface-muted text-center mt-12">
         Chapters and map items follow the CBSE Class X Social Science syllabus 2026-27. Crop and soil
         answers use approximate state regions. Check your school’s latest list too.
