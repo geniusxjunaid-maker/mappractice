@@ -160,7 +160,7 @@ footer {{ border-top:1px solid var(--line); margin-top:2rem; color:var(--muted);
 </article>
 </main>
 <footer>
-<nav aria-label="Site information"><a href="/map-work">Map work guides</a> &nbsp; <a href="/about">About</a> &nbsp; <a href="/privacy">Privacy Policy</a> &nbsp; <a href="/terms">Terms</a> &nbsp; <a href="/contact">Contact</a></nav>
+<nav aria-label="Site information"><a href="/map-work">Map work guides</a> &nbsp; <a href="/syllabus">Syllabus</a> &nbsp; <a href="/faq">FAQ</a> &nbsp; <a href="/about">About</a> &nbsp; <a href="/privacy">Privacy Policy</a> &nbsp; <a href="/terms">Terms</a> &nbsp; <a href="/contact">Contact</a></nav>
 <p>MAPpractice is an independent study aid and is not affiliated with CBSE.</p>
 </footer>
 </body>
@@ -241,10 +241,82 @@ hub = ['<p>This is the CBSE Class X Social Science map work list for 2026-27, ch
 for slug, subject, kicker, sub, desc, intro, tips in GUIDES:
     n = len([i for i in items if i['chapterId'] == slug])
     hub.append(f'<li><a href="/map-work/{slug}"><strong>{e(kicker)}</strong><small>{e(subject)} · {n} items · {e(sub)}</small></a></li>')
-hub.append('</ul><p>Always cross-check with your school and the latest CBSE circular. <a href="/">Start practising</a>.</p>')
+hub.append('</ul><p>New to map work? Read our <a href="/map-work-tips">study tips</a> and the <a href="/syllabus">syllabus overview</a>. Always cross-check with your school and the latest CBSE circular. <a href="/">Start practising</a>.</p>')
 PAGES['map-work'] = ('CBSE Class 10 SST Map Work 2026-27', 'CBSE Class 10 SST Map Work List 2026-27 | MapPractice',
   'Chapter-wise CBSE Class 10 Social Science map work for 2026-27: soils, dams, crops, minerals, industries, ports, airports and Nationalism in India.', '\n'.join(hub))
-for slug in ['map-work'] + [f'map-work/{g[0]}' for g in GUIDES]:
+
+# ---------------- extra pages: syllabus, map-work tips, FAQ ----------------
+chap = json.loads(re.search(r'CHAPTERS: Chapter\[\] = (\[.*\]);', open(f'{ROOT}/src/data/chapters.ts').read(), re.S).group(1))
+SUBJ_NAMES = {'geography': 'Geography', 'history': 'History', 'political-science': 'Political Science', 'economics': 'Economics'}
+NOTES = {
+ 'making-of-a-global-world': 'For the board paper, only the pre-modern world part (sub-topics 1 to 1.3) is assessed.',
+ 'age-of-industrialisation': 'Assessed through periodic assessment, not the board paper.',
+ 'globalisation': 'Only "What is globalisation?" and the factors that enabled globalisation are covered; the rest is an interdisciplinary project.',
+ 'lifelines': 'Only map pointing is evaluated for this chapter.',
+}
+quiz = json.loads(re.search(r'QUIZ_QUESTIONS: QuizQuestion\[\] = (\[.*\]);', open(f'{ROOT}/src/data/quizData.ts').read(), re.S).group(1))
+syl = ['<p>MAPpractice follows the CBSE Class X Social Science syllabus for 2026-27. This page lists the chapters and what you can practise for each. Always confirm details with your school and the latest CBSE circular.</p>']
+for sid, sname in SUBJ_NAMES.items():
+    syl.append(f'<h2>{sname}</h2><ul>')
+    for c in [c for c in chap if c['subject'] == sid]:
+        m = len([i for i in items if i['chapterId'] == c['id']]); q = len([x for x in quiz if x['chapterId'] == c['id']])
+        parts = ([f'<a href="/map-work/{c["id"]}">{m} map items</a>'] if m else []) + ([f'{q} MCQs'] if q else [])
+        note = f' <em>{e(NOTES[c["id"]])}</em>' if c['id'] in NOTES else ''
+        syl.append(f'<li><strong>{e(c["title"])}</strong>: {e(c["description"])} ({", ".join(parts)}).{note}</li>')
+    syl.append('</ul>')
+syl.append('<p>Consumer Rights (Economics) is project work in the syllabus, so it has no quiz here.</p><p><a class="btn" href="/">Start practising</a></p>')
+PAGES['syllabus'] = ('CBSE Class 10 SST Syllabus 2026-27: Chapters and Practice', 'CBSE Class 10 SST Syllabus 2026-27 Chapter List | MapPractice',
+  'Chapter list of the CBSE Class X Social Science syllabus 2026-27 for Geography, History, Political Science and Economics, with map work and MCQ practice for each.', '\n'.join(syl))
+
+PAGES['map-work-tips'] = ('How to Practise Map Work for Class 10 SST', 'How to Practise CBSE Class 10 SST Map Work: Study Tips | MapPractice',
+  'Simple, practical tips to learn and remember CBSE Class 10 SST map work: group places, use rivers and coasts as clues, and practise until you can mark without hints.', """
+<p>Map work is easy marks if you practise it the right way. These tips come from how the places on the list are connected.</p>
+<h2>1. Learn in groups, not one by one</h2>
+<p>Do one group at a time: the eight dams, then the coal mines, then the ports. A group of 5 to 8 places is easy to hold in your head.</p>
+<h2>2. Use rivers and coasts as clues</h2>
+<p>Every dam sits on a river. Ports sit on the west or east coast. Mines and plants cluster in regions such as the Damodar valley. If you know the river or the coast, you know roughly where to mark.</p>
+<h2>3. Go north to south</h2>
+<p>Learn each list from the top of the map to the bottom. It gives you a fixed order, and it stops you from skipping places.</p>
+<h2>4. Pair every place with its state</h2>
+<p>If you forget the exact spot, the state still gets you close. Revise place and state together, for example "Bailadila: Chhattisgarh".</p>
+<h2>5. Practise both ways</h2>
+<p>Practise <strong>Locate</strong> (mark the place) and <strong>Identify</strong> (name the marked place). Board papers can ask either way. In MAPpractice, choose Mixed to practise both.</p>
+<h2>6. Take small, repeated tests</h2>
+<p>Ten questions a day for a week beats one long session. Use the review at the end of each test and practise your mistakes again.</p>
+<h2>7. In the exam</h2>
+<ul>
+<li>Follow the instructions on your question paper for how to mark and label.</li>
+<li>Write the names with correct spelling and keep your marking neat.</li>
+<li>Offshore items such as Mumbai High and Bassein go in the sea, not on land.</li>
+</ul>
+<p>Ready? <a href="/map-work">Read the chapter guides</a> or <a href="/">start a practice test</a>.</p>
+""")
+
+PAGES['faq'] = ('Frequently Asked Questions', 'FAQ: MapPractice CBSE Class 10 SST Practice',
+  'Answers about MapPractice: is it free, do I need to log in, is my score saved, how many questions, does it work on a phone and is it official.', """
+<h2>Is MAPpractice free?</h2>
+<p>Yes. It is free to use. The site may show ads to cover its running costs.</p>
+<h2>Do I need to log in?</h2>
+<p>No. There is no login, sign-up or account.</p>
+<h2>Is my score or progress saved?</h2>
+<p>No. Everything stays in your browser only while the page is open. If you close or refresh the page, it is gone.</p>
+<h2>How many questions are in a test?</h2>
+<p>At least 10. You can choose more for chapters that have enough questions.</p>
+<h2>Why does the test open in full screen?</h2>
+<p>Full screen helps you focus. If you leave full screen or press the Back button, the test restarts from question 1 with the questions reshuffled. On some phones, such as iPhone Safari, full screen is not available, but Back still restarts the test.</p>
+<h2>Does it work on a phone?</h2>
+<p>Yes. On the map you can drag to move, pinch to zoom, and tap to place your marker. On a computer you can use the mouse wheel to zoom.</p>
+<h2>Does it have sound?</h2>
+<p>Yes, short sound effects play for correct and wrong answers. Use the speaker button at the top to turn sound off.</p>
+<h2>Which syllabus does it follow?</h2>
+<p>The CBSE Class X Social Science syllabus for 2026-27. See the <a href="/syllabus">syllabus page</a> for the chapter list.</p>
+<h2>Is MAPpractice official?</h2>
+<p>No. It is an independent study aid, not affiliated with CBSE or NCERT. Questions can contain mistakes, so check important facts with your textbook.</p>
+<h2>I found a mistake. What should I do?</h2>
+<p>Please tell us on the <a href="/contact">contact page</a>.</p>
+""")
+
+for slug in ['map-work', 'syllabus', 'map-work-tips', 'faq'] + [f'map-work/{g[0]}' for g in GUIDES]:
     h1, title, desc, body = PAGES[slug]
     os.makedirs(os.path.dirname(f'{ROOT}/public/{slug}.html'), exist_ok=True)
     open(f'{ROOT}/public/{slug}.html', 'w').write(TEMPLATE.format(title=title, desc=desc, slug=slug, site=SITE, h1=h1, body=body))

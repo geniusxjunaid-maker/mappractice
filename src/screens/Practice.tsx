@@ -22,6 +22,7 @@ import {
   regionsOf,
   zonesOf,
 } from '../lib/practice';
+import { sfx } from '../lib/sfx';
 import { enterFullscreen, isFullscreen, leaveFullscreen, onFullscreenChange } from '../lib/fullscreen';
 import type { Answer, Point, Question, SessionConfig, SessionResult } from '../types';
 
@@ -114,6 +115,7 @@ export const Practice: React.FC<Props> = ({
   };
 
   const record = useCallback((a: Answer) => {
+    if (!a.skipped) (a.correct ? sfx.correct : a.near ? sfx.near : sfx.wrong)();
     setAnswers((prev) => ({ ...prev, [a.questionId]: a }));
   }, []);
 
@@ -153,6 +155,7 @@ export const Practice: React.FC<Props> = ({
   const next = useCallback(() => {
     if (!answered) return;
     if (isLast) {
+      sfx.finish();
       leavingRef.current = true;
       leaveFullscreen();
       onFinish({
@@ -253,7 +256,7 @@ export const Practice: React.FC<Props> = ({
 
       {/* options (identify / mcq) */}
       {options.length > 0 && (
-        <div className="flex flex-col gap-3" role="group" aria-label="Answer options">
+        <div className="flex flex-col gap-3 stagger" role="group" aria-label="Answer options">
           {options.map((opt, i) => {
             const correctOpt = q.kind === 'identify' ? opt === q.item.short : opt === (q as Extract<Question, { kind: 'mcq' }>).quiz.answer;
             const picked = answer?.userOption === opt;
@@ -400,6 +403,7 @@ export const Practice: React.FC<Props> = ({
             className="aspect-[896/1014] max-h-[80vh] w-full max-w-[560px] mx-auto lg:max-w-none lg:aspect-auto lg:max-h-none lg:h-[calc(100vh-7rem)] lg:sticky lg:top-5"
             interactive={q.kind === 'locate' && !answered}
             onPlace={(p) => {
+              sfx.tap();
               setDraftPoint(p);
               setNotice(null);
             }}

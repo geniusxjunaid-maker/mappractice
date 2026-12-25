@@ -64,7 +64,7 @@ export const Results: React.FC<Props> = ({ result, onRetrySame, onRetryMistakes,
   return (
     <main className="mx-auto max-w-4xl px-4 sm:px-6 py-8 pb-16 flex flex-col gap-8">
       <section className="card flex flex-col sm:flex-row items-center gap-6 reveal">
-        <div className="relative w-36 h-36 shrink-0" role="img" aria-label={`Score ${score} out of ${total}, ${pct} percent`}>
+        <div className="relative w-36 h-36 shrink-0 score-bounce" role="img" aria-label={`Score ${score} out of ${total}, ${pct} percent`}>
           <svg viewBox="0 0 120 120" className="w-full h-full -rotate-90">
             <circle cx="60" cy="60" r={R} fill="none" stroke="var(--color-surface-elevated)" strokeWidth="10" />
             <circle
